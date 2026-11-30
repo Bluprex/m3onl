@@ -84,6 +84,9 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_Terrain();
 	RegisterModule_Terrain();
 
+	void RegisterModule_TerrainPhysics();
+	RegisterModule_TerrainPhysics();
+
 	void RegisterModule_TextRendering();
 	RegisterModule_TextRendering();
 
@@ -229,6 +232,7 @@ class Physics2DSettings; template <> void RegisterUnityClass<Physics2DSettings>(
 class Terrain; template <> void RegisterUnityClass<Terrain>(const char*);
 class TerrainData; template <> void RegisterUnityClass<TerrainData>(const char*);
 class TerrainLayer; template <> void RegisterUnityClass<TerrainLayer>(const char*);
+class TerrainCollider; template <> void RegisterUnityClass<TerrainCollider>(const char*);
 namespace TextRendering { class Font; } template <> void RegisterUnityClass<TextRendering::Font>(const char*);
 namespace TextRenderingPrivate { class TextMesh; } template <> void RegisterUnityClass<TextRenderingPrivate::TextMesh>(const char*);
 namespace UI { class Canvas; } template <> void RegisterUnityClass<UI::Canvas>(const char*);
@@ -248,7 +252,7 @@ void RegisterAllClasses()
 {
 void RegisterBuiltinTypes();
 RegisterBuiltinTypes();
-	//Total: 107 non stripped classes
+	//Total: 108 non stripped classes
 	//0. NavMeshData
 	RegisterUnityClass<NavMeshData>("AI");
 	//1. NavMeshProjectSettings
@@ -435,33 +439,35 @@ RegisterBuiltinTypes();
 	RegisterUnityClass<TerrainData>("Terrain");
 	//92. TerrainLayer
 	RegisterUnityClass<TerrainLayer>("Terrain");
-	//93. Font
+	//93. TerrainCollider
+	RegisterUnityClass<TerrainCollider>("TerrainPhysics");
+	//94. Font
 	RegisterUnityClass<TextRendering::Font>("TextRendering");
-	//94. TextMesh
+	//95. TextMesh
 	RegisterUnityClass<TextRenderingPrivate::TextMesh>("TextRendering");
-	//95. Canvas
+	//96. Canvas
 	RegisterUnityClass<UI::Canvas>("UI");
-	//96. CanvasGroup
+	//97. CanvasGroup
 	RegisterUnityClass<UI::CanvasGroup>("UI");
-	//97. CanvasRenderer
+	//98. CanvasRenderer
 	RegisterUnityClass<UI::CanvasRenderer>("UI");
-	//98. UIRenderer
+	//99. UIRenderer
 	RegisterUnityClass<UIRenderer>("UIElements");
-	//99. UnityConnectSettings
+	//100. UnityConnectSettings
 	RegisterUnityClass<UnityConnectSettings>("UnityConnect");
-	//100. VFXManager
+	//101. VFXManager
 	RegisterUnityClass<VFXManager>("VFX");
-	//101. VFXRenderer
+	//102. VFXRenderer
 	RegisterUnityClass<VFXRenderer>("VFX");
-	//102. VisualEffect
+	//103. VisualEffect
 	RegisterUnityClass<VisualEffect>("VFX");
-	//103. VisualEffectAsset
+	//104. VisualEffectAsset
 	RegisterUnityClass<VisualEffectAsset>("VFX");
-	//104. VisualEffectObject
+	//105. VisualEffectObject
 	RegisterUnityClass<VisualEffectObject>("VFX");
-	//105. VideoClip
+	//106. VideoClip
 	RegisterUnityClass<VideoClip>("Video");
-	//106. VideoPlayer
+	//107. VideoPlayer
 	RegisterUnityClass<VideoPlayer>("Video");
 
 }

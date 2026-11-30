@@ -137,7 +137,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Exception__ctor_m203319D1EA1274689B380A9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91092
+// Method Definition Index: 91098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HttpRequestException__ctor_m01B42384325BAF5F09AFC08E1DA5CB1CD4BDD0E4 (HttpRequestException_t4460572C60D2686D9713A867A73B238DB3C1BB40* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;

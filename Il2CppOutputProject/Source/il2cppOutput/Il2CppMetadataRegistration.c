@@ -17,15 +17,15 @@ extern const Il2CppTypeDefinitionSizes* g_Il2CppTypeDefinitionSizesTable[];
 IL2CPP_EXTERN_C const Il2CppMetadataRegistration g_MetadataRegistration;
 const Il2CppMetadataRegistration g_MetadataRegistration = 
 {
-	14827,
+	14829,
 	g_Il2CppGenericTypes,
 	10528,
 	g_Il2CppGenericInstTable,
 	136083,
 	g_Il2CppGenericMethodFunctions,
-	44414,
+	44416,
 	g_Il2CppTypeTable,
-	157043,
+	157047,
 	g_Il2CppMethodSpecTable,
 	12382,
 	g_FieldOffsetTable,
