@@ -183,6 +183,7 @@ struct Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F;
 struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
 struct AnimationTriggers_tA0DC06F89C5280C6DD972F6F4C8A56D7F4F79074;
 struct AnyKeyControl_t88E59A594CAF1E3A432C3BEC2634C0CA462D8A14;
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
 struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C;
 struct AxisEventData_t4AA742BC101B1AA300B16EE7F19E31B91F37A938;
 struct BaseEventData_tE03A848325C0AE8E76C6CA15FD86395EBF83364F;
@@ -206,6 +207,7 @@ struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D;
 struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0;
 struct DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A;
 struct DefaultInputActions_t8041965208E4C6952C7969FD33249007DE96F0A6;
+struct Delegate_t;
 struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
 struct Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB;
 struct EventSystem_t61C51380B105BE9D2C39C4F15B7E655659957707;
@@ -215,6 +217,7 @@ struct Font_tC95270EA3198038970422D78B74A7F2E218A96B6;
 struct FontData_tB8E562846C6CB59C43260F69AE346B9BF3157224;
 struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
 struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931;
+struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
 struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
 struct IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5;
 struct IEnumerable_t6331596D5DD37C462B1B8D49CF6B319B00AB7131;
@@ -414,11 +417,13 @@ IL2CPP_EXTERN_C RuntimeClass* Metin3TravelLoading_tE1A64E341044E0D8835ABE4A9FDF3
 IL2CPP_EXTERN_C RuntimeClass* Model_t0EAEF7E24CCA3A3F3029DC9A990CD2ECD4ACCFC8_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Nullable_1U5BU5D_t4BBED9A00EC2D72318A66049CDB2B0B2553D4B43_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Options_tC17E4BD1210F713300307AE81997DD27CC53C8E2_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Predicate_1_t3766FB87535E38215C83554CEB8FF9CD82B15784_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Predicate_1_t3AFD0C529FE5E509BF605467FE45AA56FB7D3886_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* SlotU5BU5D_tB3F2A337BF662421CD518094881551D615A43FE0_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Slot_t6D8D5F5DE85A08D732EFAD0CF8D5562A2BBA06C7_il2cpp_TypeInfo_var;
@@ -638,6 +643,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteralBE80C9F84DD6E50CE7240B5D39A893CC1CE30351
 IL2CPP_EXTERN_C String_t* _stringLiteralBE84420E757FE85016FA394C30359FB9FDF3ED5F;
 IL2CPP_EXTERN_C String_t* _stringLiteralC015ABEC138F3062B8232852FA5EDA0FF1727F11;
 IL2CPP_EXTERN_C String_t* _stringLiteralC1A398E2FAEDB49C9D3E3E816585C3629AA7F221;
+IL2CPP_EXTERN_C String_t* _stringLiteralC2EAB1AE6DC7991077AE6E7432D2D4E2C08D54AA;
 IL2CPP_EXTERN_C String_t* _stringLiteralC5BDB9DC5E92C9B06CC754212A16409C47416ED8;
 IL2CPP_EXTERN_C String_t* _stringLiteralC6B89C74BF717EB6F01E10AEF1D59AEAF33984D9;
 IL2CPP_EXTERN_C String_t* _stringLiteralC766AAF1AFBF630A2B6B0EA199D656D4D94CE87D;
@@ -826,6 +832,7 @@ IL2CPP_EXTERN_C const RuntimeMethod* Object_Instantiate_TisButton_t6786514A57F7A
 IL2CPP_EXTERN_C const RuntimeMethod* Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_mCE536F8736F04AC3C46EED6FD5FA02F5D22A84C6_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Resources_GetBuiltinResource_TisFont_tC95270EA3198038970422D78B74A7F2E218A96B6_m3B4545F25A016D36D9AE93723A3449804A127D73_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_0_m907A2D8B713A8251D7510F687C88415165743862_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_11_m558A35A0E52B2AAA35558CA2470EF596F5B75546_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_1_mD0943FA92ED12624B16C5ECD744FDADA40F983A6_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_2_m72D3D70936B9DFA503E7B94EA488EC8DBDC3B1E0_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_3_m23741DC2667889F661F4F31DD029FB8D8A8AA405_RuntimeMethod_var;
@@ -837,6 +844,7 @@ IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CBindMet3CharacterSelectionU3Eb__
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CContinueToCharactersU3Eb__92_0_m14A285023913DF16CFF25896C6EC91C01D21BF52_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CFillSelectionModelU3Eb__12_0_m0A6430EE34803EBF3FDF6BFFC4C6203F20BBE757_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CFillSelectionModelU3Eb__12_1_m123DF002D4610DF6BFA72B03805677C79F412ACF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CShowCharacterCreationU3Eb__109_5_m1CDE0E1C78F20AA96EC4485812B4E96A9342AA16_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CShowCharacterSelectionU3Eb__107_0_m2742AE5BCDE0A7F9DD0D9FFAF1AF50E1BCD9FAB6_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CTryShowDesignedCharacterScreenU3Eb__9_6_m84F0BBAA9A1C1493FC9912328CD47D683405E5F0_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CTryShowDesignedLoginU3Eb__160_7_mF88887C6F654BD5AB6076B58BA7F43D8F2955DD6_RuntimeMethod_var;
@@ -3084,6 +3092,9 @@ struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t
 struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7  : public MulticastDelegate_t
 {
 };
+struct OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B  : public MulticastDelegate_t
+{
+};
 struct InlinedArray_1_t6E2851F85C23093EDE233F71F5CE3D6D08FAE920 
 {
 	int32_t ___length;
@@ -3759,6 +3770,7 @@ struct U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields
 	Func_2_t891A2E9A194AEC6F80105519EAAF2DBE4A87270D* ___U3CU3E9__12_1;
 	Predicate_1_t3766FB87535E38215C83554CEB8FF9CD82B15784* ___U3CU3E9__92_0;
 	Predicate_1_t3766FB87535E38215C83554CEB8FF9CD82B15784* ___U3CU3E9__107_0;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* ___U3CU3E9__109_5;
 	Predicate_1_t3766FB87535E38215C83554CEB8FF9CD82B15784* ___U3CU3E9__115_3;
 	Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB* ___U3CU3E9__118_0;
 	Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB* ___U3CU3E9__118_1;
@@ -3766,6 +3778,7 @@ struct U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields
 	Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB* ___U3CU3E9__118_3;
 	Func_2_tE7B48BCEE2F78C885FD6E61A15E473ACC2A36017* ___U3CU3E9__118_4;
 	Func_2_tE7B48BCEE2F78C885FD6E61A15E473ACC2A36017* ___U3CU3E9__118_5;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* ___U3CU3E9__118_11;
 	Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB* ___U3CU3E9__121_0;
 	Func_1_t367387BB2C476D3F32DB12161B5FDC128DC3231C* ___U3CU3E9__160_7;
 	Predicate_1_t3766FB87535E38215C83554CEB8FF9CD82B15784* ___U3CU3E9__163_0;
@@ -4945,6 +4958,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_CeilToInt_mF2BF9F42
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass23_0__ctor_mFEF9D603521763CD7B2A8E91BEF01D02F4949140 (U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5 (String_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Regex_IsMatch_m66D13054C7992322810B0CFC6B46AF11A927C9AA (String_t* ___0_input, String_t* ___1_pattern, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) ;
 inline void Func_2__ctor_m6468BD9EAD2BF8CC0DE11B16AE21ABFD7BD28F58 (Func_2_tE7E5F8C5CF64F2DD13DA55B0CFDB55D6370BCB85* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
 {
@@ -5212,6 +5226,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass109_0__ctor_m81AD21
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCharacterCreation_mF8DF81E67D67642A340C68E1AC4E0EEE79107CE3 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_root, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass109_1__ctor_m27E7CA27F957CFC3720DC548658E125ACAF6B4ED (U3CU3Ec__DisplayClass109_1_tB6301C535F35CCF017E29E047EDBF692FBF8DE75* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputField_set_characterLimit_m98A2187FF493DB170821C39A6D069731F3AFFF2B (InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* InputField_get_onValidateInput_m370D93274B6040422092981DD3A34E4B88E96EBC_inline (InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnValidateInput__ctor_mDC0454BF264F87154EF8694821905B5A6A587A29 (OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00 (Delegate_t* ___0_a, Delegate_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputField_set_onValidateInput_m3A3FA74285B9BBA68325A91AA862201AF3A18CE4 (InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* __this, OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR OnChangeEvent_tE4829F88300B0E0E0D1B78B453AF25FC1AA55E2F* InputField_get_onValueChanged_mA9ABE178FE3EB05AEF3DC20C11349427C59916AE_inline (InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass110_0__ctor_m480FB8D68303E4D0CAA4E014B6E0A5E5B26BC9D3 (U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin3OnlineClient_get_Token_m2465BE0C210AF024F1A33653BB19B211AC75C978 (const RuntimeMethod* method) ;
@@ -5571,7 +5589,7 @@ inline void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 8319
+// Method Definition Index: 8324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_TryShowDesignedCharacterScreen_m1AA8A3E7CB1A10ACBC31CDFC60BFCEA07F82E435 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, bool ___0_creation, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6370,7 +6388,7 @@ IL_04c2:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 8320
+// Method Definition Index: 8325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_RevealFirst_mF507A782BDC5F16551428975BCEE9F77BB6EC16E (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin3CharacterDesignView_tDB76648211F0E0D910C9A0DBF26F3EF6E467E54C* ___0_view, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6394,7 +6412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_Revea
 		return L_2;
 	}
 }
-// Method Definition Index: 8321
+// Method Definition Index: 8326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowDesignedCharacter_m98005F3AF5D92C9EBBED6C7694CEA3C057866A84 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_cls, int32_t ___1_gender, Look_t20965EBB67B86C717E1ED0C0337A1BADD4739F7E ___2_look, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6450,7 +6468,7 @@ IL_0032:
 		return;
 	}
 }
-// Method Definition Index: 8322
+// Method Definition Index: 8327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_FillSelectionModel_m165B486D2A66A9992DACF91448C667B4980C7DA8 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Model_t0EAEF7E24CCA3A3F3029DC9A990CD2ECD4ACCFC8* ___0_model, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7184,7 +7202,7 @@ IL_03df:
 		return;
 	}
 }
-// Method Definition Index: 8323
+// Method Definition Index: 8328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* Metin2FrontendController_PortraitFor_m9AA509E873494C04611A17C21471F76E672C93A2 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* ___0_character, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7334,7 +7352,7 @@ IL_0093:
 		return L_31;
 	}
 }
-// Method Definition Index: 8324
+// Method Definition Index: 8329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Look_t20965EBB67B86C717E1ED0C0337A1BADD4739F7E Metin2FrontendController_LookFor_mA97FF74F32FDDD7304456DE2B05D4C611E563729 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_characterName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7557,7 +7575,7 @@ IL_009a:
 		return L_32;
 	}
 }
-// Method Definition Index: 8325
+// Method Definition Index: 8330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_LoadAppearances_m79FFA565832138E3E540983B444B50E79ACA2B09 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin3CharacterDesignView_tDB76648211F0E0D910C9A0DBF26F3EF6E467E54C* ___0_view, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7581,7 +7599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_LoadA
 		return L_2;
 	}
 }
-// Method Definition Index: 8326
+// Method Definition Index: 8331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_LoadBalances_m87F77EAE84EC1E0DEDCCBF7DD234162EB518AC47 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin3CharacterDesignView_tDB76648211F0E0D910C9A0DBF26F3EF6E467E54C* ___0_view, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7605,7 +7623,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_LoadB
 		return L_2;
 	}
 }
-// Method Definition Index: 8327
+// Method Definition Index: 8332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SelectRosterPosition_mDB063469EBF209777916715A4491459CB5F224D0 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_position, const RuntimeMethod* method) 
 {
 	{
@@ -7660,7 +7678,7 @@ IL_0020:
 		return;
 	}
 }
-// Method Definition Index: 8328
+// Method Definition Index: 8333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_SwitchCharacter_mA5863A76068647317D23E17BA7EF4F34F311C6C5 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_slot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7683,7 +7701,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_Switc
 		return L_2;
 	}
 }
-// Method Definition Index: 8329
+// Method Definition Index: 8334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_PlayThenLoad_m78B2B0D5F5C82C2B7064CDFAB48398ABAB3289E0 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7702,7 +7720,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_PlayT
 		return L_1;
 	}
 }
-// Method Definition Index: 8330
+// Method Definition Index: 8335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_OpenDeleteDialog_mA483C138135827546D311EBCDE4CBFD0CAB35F85 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7837,7 +7855,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 8331
+// Method Definition Index: 8336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_DeleteCharacterRoutine_mEFAE1130573064384D730781C1079CA2321DDB95 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin3CharacterDesignView_tDB76648211F0E0D910C9A0DBF26F3EF6E467E54C* ___0_view, DeleteDialog_t596042AED41FA9F290130422A194A21AD85172A3* ___1_dialog, int32_t ___2_slot, Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* ___3_character, String_t* ___4_code, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___5_finished, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7885,7 +7903,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_Delet
 		return L_12;
 	}
 }
-// Method Definition Index: 8332
+// Method Definition Index: 8337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin2FrontendController_DeleteErrorText_m56429CF6137CAB5CC4D7C63F8BBA122A63116A35 (String_t* ___0_error, int32_t ___1_retryAfter, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8175,7 +8193,7 @@ IL_014c:
 		return _stringLiteral2AA2CF997114C1FAEA601B054127E83A49CCD3E8;
 	}
 }
-// Method Definition Index: 8333
+// Method Definition Index: 8338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SubmitDesignedCreation_m1DA96EBC0EFA2A9921577DAD69776B5AAA382BCA (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8186,11 +8204,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SubmitDesignedC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Func_2_tE7E5F8C5CF64F2DD13DA55B0CFDB55D6370BCB85_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass23_0_U3CSubmitDesignedCreationU3Eb__0_m7263B035A508C851F8A8065906B24C829DD87DAA_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass23_0_U3CSubmitDesignedCreationU3Eb__1_mF35FCAC32997D55F1BCFFE1AC0296BC74376E8D8_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral045975A2CCB84E2C4804C687B4616976EEEBCC12);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5D2B1A3CA818DFD67103540CCA2C6CB4698F160F);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC2EAB1AE6DC7991077AE6E7432D2D4E2C08D54AA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDAF2BD03270A51BF9C135F3694DCAD2D3E66F465);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE287ECD069E956E3C502FE770E5E8FC49CDDF161);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -8200,9 +8221,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SubmitDesignedC
 	U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* G_B6_1 = NULL;
 	String_t* G_B5_0 = NULL;
 	U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* G_B5_1 = NULL;
-	Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* G_B16_0 = NULL;
-	Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* G_B15_0 = NULL;
-	Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* G_B17_0 = NULL;
+	Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* G_B20_0 = NULL;
+	Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* G_B19_0 = NULL;
+	Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* G_B21_0 = NULL;
 	{
 		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_0 = (U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass23_0__ctor_mFEF9D603521763CD7B2A8E91BEF01D02F4949140(L_0, NULL);
@@ -8290,189 +8311,226 @@ IL_0054:
 		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_17 = V_0;
 		NullCheck(L_17);
 		String_t* L_18 = L_17->___candidate;
-		NullCheck(L_18);
-		int32_t L_19;
-		L_19 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_18, NULL);
-		if ((((int32_t)L_19) >= ((int32_t)2)))
+		il2cpp_codegen_runtime_class_init_inline(Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
+		bool L_19;
+		L_19 = Regex_IsMatch_m66D13054C7992322810B0CFC6B46AF11A927C9AA(L_18, _stringLiteralDAF2BD03270A51BF9C135F3694DCAD2D3E66F465, NULL);
+		if (!L_19)
 		{
-			goto IL_0081;
+			goto IL_0085;
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:352>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:350>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_20 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_21;
 		L_21 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_20, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_21)
 		{
-			goto IL_0080;
+			goto IL_0084;
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:352>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:350>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_22 = V_1;
 		NullCheck(L_22);
-		VirtualActionInvoker1< String_t* >::Invoke(75, L_22, _stringLiteral045975A2CCB84E2C4804C687B4616976EEEBCC12);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_22, _stringLiteralC2EAB1AE6DC7991077AE6E7432D2D4E2C08D54AA);
 	}
 
-IL_0080:
+IL_0084:
+	{
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:350>
+		return;
+	}
+
+IL_0085:
+	{
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:351>
+		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_23 = V_0;
+		NullCheck(L_23);
+		String_t* L_24 = L_23->___candidate;
+		NullCheck(L_24);
+		int32_t L_25;
+		L_25 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_24, NULL);
+		if ((((int32_t)L_25) >= ((int32_t)2)))
+		{
+			goto IL_00a8;
+		}
+	}
 	{
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:353>
-		return;
-	}
-
-IL_0081:
-	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:355>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:356>
-		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_23 = __this->___saveData;
-		NullCheck(L_23);
-		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_24 = L_23->___characters;
-		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_25 = V_0;
-		Func_2_tE7E5F8C5CF64F2DD13DA55B0CFDB55D6370BCB85* L_26 = (Func_2_tE7E5F8C5CF64F2DD13DA55B0CFDB55D6370BCB85*)il2cpp_codegen_object_new(Func_2_tE7E5F8C5CF64F2DD13DA55B0CFDB55D6370BCB85_il2cpp_TypeInfo_var);
-		Func_2__ctor_m6468BD9EAD2BF8CC0DE11B16AE21ABFD7BD28F58(L_26, L_25, (intptr_t)((void*)U3CU3Ec__DisplayClass23_0_U3CSubmitDesignedCreationU3Eb__0_m7263B035A508C851F8A8065906B24C829DD87DAA_RuntimeMethod_var), NULL);
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_26 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_27;
-		L_27 = Enumerable_Any_TisMetin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907_mE296242CA7C8C8CEC8054467CF79DA1FB52D3468((RuntimeObject*)L_24, L_26, Enumerable_Any_TisMetin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907_mE296242CA7C8C8CEC8054467CF79DA1FB52D3468_RuntimeMethod_var);
+		L_27 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_26, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_27)
 		{
-			goto IL_00b4;
+			goto IL_00a7;
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:358>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:353>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_28 = V_1;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_29;
-		L_29 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_28, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_29)
-		{
-			goto IL_00b3;
-		}
-	}
-	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:358>
-		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_30 = V_1;
-		NullCheck(L_30);
-		VirtualActionInvoker1< String_t* >::Invoke(75, L_30, _stringLiteralE287ECD069E956E3C502FE770E5E8FC49CDDF161);
+		NullCheck(L_28);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_28, _stringLiteral045975A2CCB84E2C4804C687B4616976EEEBCC12);
 	}
 
-IL_00b3:
+IL_00a7:
+	{
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:354>
+		return;
+	}
+
+IL_00a8:
+	{
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:356>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:357>
+		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_29 = __this->___saveData;
+		NullCheck(L_29);
+		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_30 = L_29->___characters;
+		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_31 = V_0;
+		Func_2_tE7E5F8C5CF64F2DD13DA55B0CFDB55D6370BCB85* L_32 = (Func_2_tE7E5F8C5CF64F2DD13DA55B0CFDB55D6370BCB85*)il2cpp_codegen_object_new(Func_2_tE7E5F8C5CF64F2DD13DA55B0CFDB55D6370BCB85_il2cpp_TypeInfo_var);
+		Func_2__ctor_m6468BD9EAD2BF8CC0DE11B16AE21ABFD7BD28F58(L_32, L_31, (intptr_t)((void*)U3CU3Ec__DisplayClass23_0_U3CSubmitDesignedCreationU3Eb__0_m7263B035A508C851F8A8065906B24C829DD87DAA_RuntimeMethod_var), NULL);
+		bool L_33;
+		L_33 = Enumerable_Any_TisMetin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907_mE296242CA7C8C8CEC8054467CF79DA1FB52D3468((RuntimeObject*)L_30, L_32, Enumerable_Any_TisMetin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907_mE296242CA7C8C8CEC8054467CF79DA1FB52D3468_RuntimeMethod_var);
+		if (!L_33)
+		{
+			goto IL_00db;
+		}
+	}
 	{
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:359>
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_34 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_35;
+		L_35 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_34, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_35)
+		{
+			goto IL_00da;
+		}
+	}
+	{
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:359>
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_36 = V_1;
+		NullCheck(L_36);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_36, _stringLiteralE287ECD069E956E3C502FE770E5E8FC49CDDF161);
+	}
+
+IL_00da:
+	{
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:360>
 		return;
 	}
 
-IL_00b4:
+IL_00db:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:361>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:362>
-		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_31 = __this->___saveData;
-		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_32 = L_31;
-		if (L_32)
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:363>
+		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_37 = __this->___saveData;
+		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_38 = L_37;
+		if (L_38)
 		{
-			G_B16_0 = L_32;
-			goto IL_00c1;
+			G_B20_0 = L_38;
+			goto IL_00e8;
 		}
-		G_B15_0 = L_32;
+		G_B19_0 = L_38;
 	}
 	{
-		G_B17_0 = ((Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016*)(NULL));
-		goto IL_00c6;
+		G_B21_0 = ((Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016*)(NULL));
+		goto IL_00ed;
 	}
 
-IL_00c1:
+IL_00e8:
 	{
-		NullCheck(G_B16_0);
-		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_33 = G_B16_0->___characters;
-		G_B17_0 = L_33;
+		NullCheck(G_B20_0);
+		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_39 = G_B20_0->___characters;
+		G_B21_0 = L_39;
 	}
 
-IL_00c6:
+IL_00ed:
 	{
-		if (!G_B17_0)
+		if (!G_B21_0)
 		{
-			goto IL_00ff;
+			goto IL_0126;
 		}
 	}
 	{
-		int32_t L_34 = __this->___createSlot;
-		if ((((int32_t)L_34) < ((int32_t)0)))
-		{
-			goto IL_00ff;
-		}
-	}
-	{
-		int32_t L_35 = __this->___createSlot;
-		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_36 = __this->___saveData;
-		NullCheck(L_36);
-		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_37 = L_36->___characters;
-		NullCheck(L_37);
-		if ((((int32_t)L_35) >= ((int32_t)((int32_t)(((RuntimeArray*)L_37)->max_length)))))
-		{
-			goto IL_00ff;
-		}
-	}
-	{
-		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_38 = __this->___saveData;
-		NullCheck(L_38);
-		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_39 = L_38->___characters;
 		int32_t L_40 = __this->___createSlot;
-		NullCheck(L_39);
-		int32_t L_41 = L_40;
-		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_42 = (L_39)->GetAt(static_cast<il2cpp_array_size_t>(L_41));
+		if ((((int32_t)L_40) < ((int32_t)0)))
+		{
+			goto IL_0126;
+		}
+	}
+	{
+		int32_t L_41 = __this->___createSlot;
+		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_42 = __this->___saveData;
+		NullCheck(L_42);
+		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_43 = L_42->___characters;
+		NullCheck(L_43);
+		if ((((int32_t)L_41) >= ((int32_t)((int32_t)(((RuntimeArray*)L_43)->max_length)))))
+		{
+			goto IL_0126;
+		}
+	}
+	{
+		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_44 = __this->___saveData;
+		NullCheck(L_44);
+		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_45 = L_44->___characters;
+		int32_t L_46 = __this->___createSlot;
+		NullCheck(L_45);
+		int32_t L_47 = L_46;
+		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_48 = (L_45)->GetAt(static_cast<il2cpp_array_size_t>(L_47));
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
-		bool L_43;
-		L_43 = Metin2FrontendController_IsCreatedCharacter_m439FD03B3AA8AC55B8F3CD4B792960BF3DE9668C(L_42, NULL);
-		if (!L_43)
+		bool L_49;
+		L_49 = Metin2FrontendController_IsCreatedCharacter_m439FD03B3AA8AC55B8F3CD4B792960BF3DE9668C(L_48, NULL);
+		if (!L_49)
 		{
-			goto IL_0114;
+			goto IL_013b;
 		}
 	}
 
-IL_00ff:
-	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:364>
-		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_44 = V_1;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_45;
-		L_45 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_44, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_45)
-		{
-			goto IL_0113;
-		}
-	}
-	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:364>
-		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_46 = V_1;
-		NullCheck(L_46);
-		VirtualActionInvoker1< String_t* >::Invoke(75, L_46, _stringLiteral5D2B1A3CA818DFD67103540CCA2C6CB4698F160F);
-	}
-
-IL_0113:
+IL_0126:
 	{
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:365>
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_50 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_51;
+		L_51 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_50, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_51)
+		{
+			goto IL_013a;
+		}
+	}
+	{
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:365>
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_52 = V_1;
+		NullCheck(L_52);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_52, _stringLiteral5D2B1A3CA818DFD67103540CCA2C6CB4698F160F);
+	}
+
+IL_013a:
+	{
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:366>
 		return;
 	}
 
-IL_0114:
+IL_013b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:367>
-		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_47 = V_0;
-		int32_t L_48 = __this->___draftClass;
-		NullCheck(L_47);
-		L_47->___chosenClass = L_48;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:368>
-		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_49 = V_0;
-		int32_t L_50 = __this->___draftGender;
-		NullCheck(L_49);
-		L_49->___chosenGender = L_50;
+		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_53 = V_0;
+		int32_t L_54 = __this->___draftClass;
+		NullCheck(L_53);
+		L_53->___chosenClass = L_54;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:369>
-		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_51 = V_0;
-		int32_t L_52 = __this->___createSlot;
-		NullCheck(L_51);
-		L_51->___chosenSlot = L_52;
+		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_55 = V_0;
+		int32_t L_56 = __this->___draftGender;
+		NullCheck(L_55);
+		L_55->___chosenGender = L_56;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:370>
+		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_57 = V_0;
+		int32_t L_58 = __this->___createSlot;
+		NullCheck(L_57);
+		L_57->___chosenSlot = L_58;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:371>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:372>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:373>
@@ -8490,27 +8548,28 @@ IL_0114:
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:385>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:386>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:387>
-		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_53 = V_0;
-		NullCheck(L_53);
-		String_t* L_54 = L_53->___candidate;
-		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_55 = V_1;
-		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_56 = V_0;
-		NullCheck(L_56);
-		Metin3CharacterDesignView_tDB76648211F0E0D910C9A0DBF26F3EF6E467E54C* L_57 = L_56->___view;
-		NullCheck(L_57);
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_58 = L_57->___primaryButton;
-		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_59 = V_0;
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_60 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
-		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_60, L_59, (intptr_t)((void*)U3CU3Ec__DisplayClass23_0_U3CSubmitDesignedCreationU3Eb__1_mF35FCAC32997D55F1BCFFE1AC0296BC74376E8D8_RuntimeMethod_var), NULL);
-		RuntimeObject* L_61;
-		L_61 = Metin2FrontendController_CreateWithUniqueName_m494F89E2656A95E7428043075C8BC581B8BD40E6(__this, L_54, L_55, L_58, L_60, NULL);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_62;
-		L_62 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_61, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:388>
+		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_59 = V_0;
+		NullCheck(L_59);
+		String_t* L_60 = L_59->___candidate;
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_61 = V_1;
+		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_62 = V_0;
+		NullCheck(L_62);
+		Metin3CharacterDesignView_tDB76648211F0E0D910C9A0DBF26F3EF6E467E54C* L_63 = L_62->___view;
+		NullCheck(L_63);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_64 = L_63->___primaryButton;
+		U3CU3Ec__DisplayClass23_0_t675F4576F3374DF5FB9C59A644911ECB120673B6* L_65 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_66 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_66, L_65, (intptr_t)((void*)U3CU3Ec__DisplayClass23_0_U3CSubmitDesignedCreationU3Eb__1_mF35FCAC32997D55F1BCFFE1AC0296BC74376E8D8_RuntimeMethod_var), NULL);
+		RuntimeObject* L_67;
+		L_67 = Metin2FrontendController_CreateWithUniqueName_m494F89E2656A95E7428043075C8BC581B8BD40E6(__this, L_60, L_61, L_64, L_66, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_68;
+		L_68 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_67, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.CharacterDesign.cs:389>
 		return;
 	}
 }
-// Method Definition Index: 8334
+// Method Definition Index: 8339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_AfterCreation_mEC28AB3A484EC8BBF5E11B492881FD85F51E87E2 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin3CharacterDesignView_tDB76648211F0E0D910C9A0DBF26F3EF6E467E54C* ___0_view, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8534,7 +8593,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_After
 		return L_2;
 	}
 }
-// Method Definition Index: 8335
+// Method Definition Index: 8340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_RequestCharacterSelection_m2218DBEC00378D64462AA3C7EB7010F3DF17AA19 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8550,7 +8609,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_RequestCharacte
 		return;
 	}
 }
-// Method Definition Index: 8336
+// Method Definition Index: 8341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_RequestLoginScreen_m61234273ABE4547858F3A764BC2C09523EDC98D5 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8566,7 +8625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_RequestLoginScr
 		return;
 	}
 }
-// Method Definition Index: 8337
+// Method Definition Index: 8342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499FDA8840984F231BA1B* Metin2FrontendController_get_Config_m1893F8E75E1F3A12193552DFFE260C99D23B3788 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8575,7 +8634,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499F
 		return L_0;
 	}
 }
-// Method Definition Index: 8338
+// Method Definition Index: 8343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_Configure_mAA082B364E5593E911A8DCCD88926AD86B89C6C1 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499FDA8840984F231BA1B* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -8587,7 +8646,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_Configure_mAA08
 		return;
 	}
 }
-// Method Definition Index: 8339
+// Method Definition Index: 8344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_Awake_mE6B9625BC4FF96C000C1DBE895679684DE8B4E93 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8765,7 +8824,7 @@ IL_00fc:
 		return;
 	}
 }
-// Method Definition Index: 8340
+// Method Definition Index: 8345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_RefreshChannels_m0689C0A0DE9D1BDFD24EF1EB4C828DDEEFF13620 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8784,7 +8843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_Refre
 		return L_1;
 	}
 }
-// Method Definition Index: 8341
+// Method Definition Index: 8346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_RefreshChannelsOnce_m6F9ECC136551302687E351860356834BEBD8A8E5 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8803,7 +8862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_Refre
 		return L_1;
 	}
 }
-// Method Definition Index: 8342
+// Method Definition Index: 8347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SelectNextChannel_mAA50057F2DA870B921AECE49DE61A01A3CF3B1FA (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8874,7 +8933,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 8343
+// Method Definition Index: 8348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_ShowOpeningThenLogin_m4378F88723A63012669412B8597E34F9F10BD536 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8893,7 +8952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_ShowO
 		return L_1;
 	}
 }
-// Method Definition Index: 8344
+// Method Definition Index: 8349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_ApproveMobileDownload_mDF20AB98090ABD7BB4CABC3CA3ADB2363E155AC7 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int64_t ___0_bytes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8916,7 +8975,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_Appro
 		return L_2;
 	}
 }
-// Method Definition Index: 8345
+// Method Definition Index: 8350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_OnDestroy_m9E9C48996A626E431B451008CCD9896D58D2B009 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9014,7 +9073,7 @@ IL_0043:
 		return;
 	}
 }
-// Method Definition Index: 8346
+// Method Definition Index: 8351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_LoadLastAccountHint_m016B099C215B721DFDF9A942D380AD654926E399 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9048,7 +9107,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_LoadLastAccount
 		return;
 	}
 }
-// Method Definition Index: 8347
+// Method Definition Index: 8352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_LoadAccount_m84EED016B9E6A505178B983BE7963897EF439BBC (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_accountId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9167,7 +9226,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 8348
+// Method Definition Index: 8353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_Save_m5D18D21EDC8362344423861B5E8705B670AC5825 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9239,7 +9298,7 @@ IL_004d:
 		return;
 	}
 }
-// Method Definition Index: 8349
+// Method Definition Index: 8354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SaveLocalOnly_mE53A88866570F52B27F688708167CDA2DEAA8E84 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9275,7 +9334,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SaveLocalOnly_m
 		return;
 	}
 }
-// Method Definition Index: 8350
+// Method Definition Index: 8355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_RequestLogin_mA5FE8DCCB55E6EC3484EDC613A867021EFA1658C (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_id, String_t* ___1_password, Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___2_status, Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___3_loginButton, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9371,7 +9430,7 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 8351
+// Method Definition Index: 8356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_LoginWithFeedback_m52EE7128B66EFDF941D87BDB27988D2C00BF775A (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_id, String_t* ___1_password, Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___2_status, Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___3_button, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9410,7 +9469,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_Login
 		return L_8;
 	}
 }
-// Method Definition Index: 8352
+// Method Definition Index: 8357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_LoginEnterPressed_m47A5B2E7750383AADFC7FE9DFB42F0C586AEE45A (const RuntimeMethod* method) 
 {
 	Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* V_0 = NULL;
@@ -9460,7 +9519,7 @@ IL_0024:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 8353
+// Method Definition Index: 8358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* Metin2FrontendController_EnsureLoginFeedback_mDF99F9574673646A6D10973207E54AA5531EBCCC (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_root, Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___1_login, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9641,7 +9700,7 @@ IL_005f:
 		return L_45;
 	}
 }
-// Method Definition Index: 8354
+// Method Definition Index: 8359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_OpenRegistration_mD7E89AD4D81FDEF816F1BE4266660F8961D0396B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9665,7 +9724,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_OpenRegistratio
 		return;
 	}
 }
-// Method Definition Index: 8355
+// Method Definition Index: 8360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ExitAccount_mFE0E7746B942F0AA3EB1107A89B3218D479AE43A (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9678,7 +9737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ExitAccount_mFE
 		return;
 	}
 }
-// Method Definition Index: 8356
+// Method Definition Index: 8361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_ExitAccountRoutine_mD0539B720FC73F095B09D3CC565E14EBA9C953C0 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9697,7 +9756,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_ExitA
 		return L_1;
 	}
 }
-// Method Definition Index: 8357
+// Method Definition Index: 8362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_AuthenticateOnline_m7B8ADCF6291C2A723D59F0C35F02D088B3185101 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_id, String_t* ___1_password, Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___2_status, Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___3_loginButton, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9736,7 +9795,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_Authe
 		return L_8;
 	}
 }
-// Method Definition Index: 8358
+// Method Definition Index: 8363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Metin2FrontendController_FirstOccupiedSlot_m1EF38B306508CBB0CCBC5779407A27E2741B21AF (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9775,7 +9834,7 @@ IL_0023:
 		return L_5;
 	}
 }
-// Method Definition Index: 8359
+// Method Definition Index: 8364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_IsCreatedCharacter_m439FD03B3AA8AC55B8F3CD4B792960BF3DE9668C (Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* ___0_character, const RuntimeMethod* method) 
 {
 	{
@@ -9800,7 +9859,7 @@ IL_0012:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 8360
+// Method Definition Index: 8365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SanitizeCharacterSlots_m6BC23E59CF6E1542666CBFB56CBA00ED5E3D8727 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -9883,7 +9942,7 @@ IL_0049:
 		return;
 	}
 }
-// Method Definition Index: 8361
+// Method Definition Index: 8366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ContinueToCharacters_m50187DD1309B33BA8211F2404A5606DD26DBCFF8 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9992,7 +10051,7 @@ IL_0052:
 		return;
 	}
 }
-// Method Definition Index: 8362
+// Method Definition Index: 8367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ReturnFromCharacterCreation_mAAE6CA206CAADE2E2A8642B8F68079EA7CBFA5BB (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10018,7 +10077,7 @@ IL_0010:
 		return;
 	}
 }
-// Method Definition Index: 8363
+// Method Definition Index: 8368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin2FrontendController_NormalizeAccountId_mB1E437A9CCA974DFEEF65D909F2730CF580F5F90 (String_t* ___0_accountId, const RuntimeMethod* method) 
 {
 	String_t* G_B2_0 = NULL;
@@ -10050,7 +10109,7 @@ IL_000a:
 		return L_4;
 	}
 }
-// Method Definition Index: 8364
+// Method Definition Index: 8369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_IsolateFrontend_mCD287A6F74DEF9C2047968A631F8676D8C5BA039 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_frontendScene, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10179,7 +10238,7 @@ IL_0078:
 		return;
 	}
 }
-// Method Definition Index: 8365
+// Method Definition Index: 8370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateEventSystem_m8B9687B14CA25A79B2F95986944AC4EFB8728861 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10245,7 +10304,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 8366
+// Method Definition Index: 8371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCanvas_m14128FC399B107F907F449F981258F3750D091E7 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_canvasName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10341,7 +10400,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCanvas_m1
 		return;
 	}
 }
-// Method Definition Index: 8367
+// Method Definition Index: 8372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_InstallMobileDesktopLayout_mE09F5E3E1E64B71D0BADE31489ABC49F01BF25F7 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10557,7 +10616,7 @@ IL_010b:
 		return;
 	}
 }
-// Method Definition Index: 8368
+// Method Definition Index: 8373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_UseEditableHierarchy_m3F3AC164E63A361C9B1C58751CD191B1248D8A28 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_installedLayout, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10802,7 +10861,7 @@ IL_00da:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 8369
+// Method Definition Index: 8374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_TryShowEditableScreen_mE81F178DC640903CC6A9348A61D8F3941CDA53EC (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_name, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5** ___1_root, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11190,7 +11249,7 @@ IL_01b1:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 8370
+// Method Definition Index: 8375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_IsEditableScreenName_m5DE843F3CCE312719167D8506376F90E51917D8E (String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11210,7 +11269,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_IsEditableScree
 		return L_2;
 	}
 }
-// Method Definition Index: 8371
+// Method Definition Index: 8376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* Metin2FrontendController_BeginScreen_m41DD4291E1B71E53D068DB7C74CDB52BEC8F60D2 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_name, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___1_background, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11382,7 +11441,7 @@ IL_0100:
 		return L_36;
 	}
 }
-// Method Definition Index: 8372
+// Method Definition Index: 8377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowLogin_mA252C27CB0F9ED6579455BE8D234E635BAC655D4 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11809,7 +11868,7 @@ IL_026f:
 		return;
 	}
 }
-// Method Definition Index: 8373
+// Method Definition Index: 8378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowEmpireSelection_m938A7AA75BF0E96857C98893460067050B70F5D0 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12239,7 +12298,7 @@ IL_023a:
 		return;
 	}
 }
-// Method Definition Index: 8374
+// Method Definition Index: 8379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateEmpireMapButton_mF3E706FA8754C53EED5EAC0D981B4C507696E473 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_parent, int32_t ___1_empire, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_topLeft, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___3_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12716,7 +12775,7 @@ IL_01a4:
 		return;
 	}
 }
-// Method Definition Index: 8375
+// Method Definition Index: 8380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin2FrontendController_EmpireDescription_m3803FE1CF19CCC78E0AEF98C968D22EB01F9A0C2 (int32_t ___0_empire, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12774,7 +12833,7 @@ IL_0028:
 		return L_1;
 	}
 }
-// Method Definition Index: 8376
+// Method Definition Index: 8381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowCharacterSelection_mF4233E1346256EA0E016870F833B9DA35FED56E3 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13643,7 +13702,7 @@ IL_05d8:
 		return;
 	}
 }
-// Method Definition Index: 8377
+// Method Definition Index: 8382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BeginCreate_m90E21B8A104C236DB0C9BE1D1B808C2F7BA3AA4B (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_slot, const RuntimeMethod* method) 
 {
 	{
@@ -13666,7 +13725,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BeginCreate_m90
 		return;
 	}
 }
-// Method Definition Index: 8378
+// Method Definition Index: 8383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowCharacterCreation_m3D0A7815CEFA1036EE7E9F8C4ABA69ACDB6626FF (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13676,6 +13735,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowCharacterCr
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_mF832D1CFB763BE172F50826618A3D458EE451B43_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Metin2FrontendController_ReturnFromCharacterCreation_mAAE6CA206CAADE2E2A8642B8F68079EA7CBFA5BB_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CShowCharacterCreationU3Eb__109_5_m1CDE0E1C78F20AA96EC4485812B4E96A9342AA16_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass109_0_U3CShowCharacterCreationU3Eb__0_mA8BA7B0C5D2B7E3E9BA104834B5D5B75D6F35BAC_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass109_0_U3CShowCharacterCreationU3Eb__1_mDBE6F6E4BBB3668FD3E814A1987665FD17CDF874_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass109_0_U3CShowCharacterCreationU3Eb__2_mB7FDE93C17270E6A838B4C4EC432E992EB4567B3_RuntimeMethod_var);
@@ -13683,6 +13744,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowCharacterCr
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass109_1_U3CShowCharacterCreationU3Eb__4_m6A15F332B0D81E1ACC879A6D2695B9CEC1761D94_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass109_1_tB6301C535F35CCF017E29E047EDBF692FBF8DE75_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F_RuntimeMethod_var);
@@ -13720,6 +13782,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowCharacterCr
 	U3CU3Ec__DisplayClass109_1_tB6301C535F35CCF017E29E047EDBF692FBF8DE75* V_12 = NULL;
 	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* V_13 = NULL;
 	RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* V_14 = NULL;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* G_B12_0 = NULL;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* G_B12_1 = NULL;
+	InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* G_B12_2 = NULL;
+	InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* G_B12_3 = NULL;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* G_B11_0 = NULL;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* G_B11_1 = NULL;
+	InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* G_B11_2 = NULL;
+	InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* G_B11_3 = NULL;
 	{
 		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_0 = (U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass109_0__ctor_m81AD21DC317222F86B0528F8C41B64540A1BFEE9(L_0, NULL);
@@ -14093,111 +14163,154 @@ IL_0266:
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_118 = L_117;
 		NullCheck(L_118);
 		InputField_set_characterLimit_m98A2187FF493DB170821C39A6D069731F3AFFF2B(L_118, ((int32_t)12), NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:974>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:973>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_119 = L_118;
-		String_t* L_120 = __this->___draftName;
-		NullCheck(L_119);
-		InputField_set_text_m28B1C806BBCAC44F3ACCDC3B550509CA0C7D257F(L_119, L_120, NULL);
+		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_120 = L_119;
+		NullCheck(L_120);
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_121;
+		L_121 = InputField_get_onValidateInput_m370D93274B6040422092981DD3A34E4B88E96EBC_inline(L_120, NULL);
+		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var);
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_122 = ((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9__109_5;
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_123 = L_122;
+		if (L_123)
+		{
+			G_B12_0 = L_123;
+			G_B12_1 = L_121;
+			G_B12_2 = L_120;
+			G_B12_3 = L_119;
+			goto IL_0474;
+		}
+		G_B11_0 = L_123;
+		G_B11_1 = L_121;
+		G_B11_2 = L_120;
+		G_B11_3 = L_119;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var);
+		U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB* L_124 = ((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9;
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_125 = (OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B*)il2cpp_codegen_object_new(OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B_il2cpp_TypeInfo_var);
+		OnValidateInput__ctor_mDC0454BF264F87154EF8694821905B5A6A587A29(L_125, L_124, (intptr_t)((void*)U3CU3Ec_U3CShowCharacterCreationU3Eb__109_5_m1CDE0E1C78F20AA96EC4485812B4E96A9342AA16_RuntimeMethod_var), NULL);
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_126 = L_125;
+		((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9__109_5 = L_126;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9__109_5), (void*)L_126);
+		G_B12_0 = L_126;
+		G_B12_1 = G_B11_1;
+		G_B12_2 = G_B11_2;
+		G_B12_3 = G_B11_3;
+	}
+
+IL_0474:
+	{
+		Delegate_t* L_127;
+		L_127 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(G_B12_1, G_B12_0, NULL);
+		NullCheck(G_B12_2);
+		InputField_set_onValidateInput_m3A3FA74285B9BBA68325A91AA862201AF3A18CE4(G_B12_2, ((OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B*)CastclassSealed((RuntimeObject*)L_127, OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B_il2cpp_TypeInfo_var)), NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:974>
+		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_128 = G_B12_3;
+		String_t* L_129 = __this->___draftName;
+		NullCheck(L_128);
+		InputField_set_text_m28B1C806BBCAC44F3ACCDC3B550509CA0C7D257F(L_128, L_129, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:975>
-		NullCheck(L_119);
-		OnChangeEvent_tE4829F88300B0E0E0D1B78B453AF25FC1AA55E2F* L_121;
-		L_121 = InputField_get_onValueChanged_mA9ABE178FE3EB05AEF3DC20C11349427C59916AE_inline(L_119, NULL);
-		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_122 = V_0;
-		UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B* L_123 = (UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B*)il2cpp_codegen_object_new(UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B_il2cpp_TypeInfo_var);
-		UnityAction_1__ctor_mE6251CCFD943EB114960F556A546E2777B18AC71(L_123, L_122, (intptr_t)((void*)U3CU3Ec__DisplayClass109_0_U3CShowCharacterCreationU3Eb__2_mB7FDE93C17270E6A838B4C4EC432E992EB4567B3_RuntimeMethod_var), NULL);
-		NullCheck(L_121);
-		UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F(L_121, L_123, UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F_RuntimeMethod_var);
+		NullCheck(L_128);
+		OnChangeEvent_tE4829F88300B0E0E0D1B78B453AF25FC1AA55E2F* L_130;
+		L_130 = InputField_get_onValueChanged_mA9ABE178FE3EB05AEF3DC20C11349427C59916AE_inline(L_128, NULL);
+		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_131 = V_0;
+		UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B* L_132 = (UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B*)il2cpp_codegen_object_new(UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mE6251CCFD943EB114960F556A546E2777B18AC71(L_132, L_131, (intptr_t)((void*)U3CU3Ec__DisplayClass109_0_U3CShowCharacterCreationU3Eb__2_mB7FDE93C17270E6A838B4C4EC432E992EB4567B3_RuntimeMethod_var), NULL);
+		NullCheck(L_130);
+		UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F(L_130, L_132, UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F_RuntimeMethod_var);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:976>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:977>
-		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_124 = V_0;
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_125 = V_5;
-		String_t* L_126 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_127;
-		memset((&L_127), 0, sizeof(L_127));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_127), (20.0f), (-224.0f), NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_128;
-		memset((&L_128), 0, sizeof(L_128));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_128), (206.0f), (34.0f), NULL);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_129;
-		memset((&L_129), 0, sizeof(L_129));
-		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_129), (0.959999979f), (0.720000029f), (0.460000008f), NULL);
-		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_130;
-		L_130 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_125, L_126, ((int32_t)12), 0, 4, L_127, L_128, L_129, (bool)1, NULL);
-		NullCheck(L_124);
-		L_124->___status = L_130;
-		Il2CppCodeGenWriteBarrier((void**)(&L_124->___status), (void*)L_130);
+		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_133 = V_0;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_134 = V_5;
+		String_t* L_135 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_136;
+		memset((&L_136), 0, sizeof(L_136));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_136), (20.0f), (-224.0f), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_137;
+		memset((&L_137), 0, sizeof(L_137));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_137), (206.0f), (34.0f), NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_138;
+		memset((&L_138), 0, sizeof(L_138));
+		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_138), (0.959999979f), (0.720000029f), (0.460000008f), NULL);
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_139;
+		L_139 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_134, L_135, ((int32_t)12), 0, 4, L_136, L_137, L_138, (bool)1, NULL);
+		NullCheck(L_133);
+		L_133->___status = L_139;
+		Il2CppCodeGenWriteBarrier((void**)(&L_133->___status), (void*)L_139);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:979>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:980>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_131 = V_5;
-		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_132 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
-		int32_t L_133 = __this->___draftClass;
-		NullCheck(L_132);
-		int32_t L_134;
-		L_134 = (L_132)->GetAt(L_133, 0);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_135;
-		memset((&L_135), 0, sizeof(L_135));
-		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_135), (0.699999988f), (0.140000001f), (0.100000001f), NULL);
-		Metin2FrontendController_CreateCharacterStat_mB31A30FB6D8793071B8339BE268A1F24D5B241F7(__this, L_131, _stringLiteral654722B6A899B35D717EBD30BE3E036A444FAF17, L_134, (270.0f), L_135, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_140 = V_5;
+		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
+		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_141 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
+		int32_t L_142 = __this->___draftClass;
+		NullCheck(L_141);
+		int32_t L_143;
+		L_143 = (L_141)->GetAt(L_142, 0);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_144;
+		memset((&L_144), 0, sizeof(L_144));
+		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_144), (0.699999988f), (0.140000001f), (0.100000001f), NULL);
+		Metin2FrontendController_CreateCharacterStat_mB31A30FB6D8793071B8339BE268A1F24D5B241F7(__this, L_140, _stringLiteral654722B6A899B35D717EBD30BE3E036A444FAF17, L_143, (270.0f), L_144, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:981>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:982>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_136 = V_5;
-		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_137 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
-		int32_t L_138 = __this->___draftClass;
-		NullCheck(L_137);
-		int32_t L_139;
-		L_139 = (L_137)->GetAt(L_138, 1);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_140;
-		memset((&L_140), 0, sizeof(L_140));
-		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_140), (0.649999976f), (0.25999999f), (0.680000007f), NULL);
-		Metin2FrontendController_CreateCharacterStat_mB31A30FB6D8793071B8339BE268A1F24D5B241F7(__this, L_136, _stringLiteral14021205275CEEA4D32B09CB2239421C8BA3BF75, L_139, (306.0f), L_140, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_145 = V_5;
+		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_146 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
+		int32_t L_147 = __this->___draftClass;
+		NullCheck(L_146);
+		int32_t L_148;
+		L_148 = (L_146)->GetAt(L_147, 1);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_149;
+		memset((&L_149), 0, sizeof(L_149));
+		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_149), (0.649999976f), (0.25999999f), (0.680000007f), NULL);
+		Metin2FrontendController_CreateCharacterStat_mB31A30FB6D8793071B8339BE268A1F24D5B241F7(__this, L_145, _stringLiteral14021205275CEEA4D32B09CB2239421C8BA3BF75, L_148, (306.0f), L_149, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:983>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:984>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_141 = V_5;
-		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_142 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
-		int32_t L_143 = __this->___draftClass;
-		NullCheck(L_142);
-		int32_t L_144;
-		L_144 = (L_142)->GetAt(L_143, 2);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_145;
-		memset((&L_145), 0, sizeof(L_145));
-		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_145), (0.75f), (0.430000007f), (0.100000001f), NULL);
-		Metin2FrontendController_CreateCharacterStat_mB31A30FB6D8793071B8339BE268A1F24D5B241F7(__this, L_141, _stringLiteral8D44F9B76067C0BDF760057411E7BC5F7E15EC45, L_144, (342.0f), L_145, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_150 = V_5;
+		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_151 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
+		int32_t L_152 = __this->___draftClass;
+		NullCheck(L_151);
+		int32_t L_153;
+		L_153 = (L_151)->GetAt(L_152, 2);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_154;
+		memset((&L_154), 0, sizeof(L_154));
+		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_154), (0.75f), (0.430000007f), (0.100000001f), NULL);
+		Metin2FrontendController_CreateCharacterStat_mB31A30FB6D8793071B8339BE268A1F24D5B241F7(__this, L_150, _stringLiteral8D44F9B76067C0BDF760057411E7BC5F7E15EC45, L_153, (342.0f), L_154, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:985>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:986>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_146 = V_5;
-		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_147 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
-		int32_t L_148 = __this->___draftClass;
-		NullCheck(L_147);
-		int32_t L_149;
-		L_149 = (L_147)->GetAt(L_148, 3);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_150;
-		memset((&L_150), 0, sizeof(L_150));
-		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_150), (0.119999997f), (0.419999987f), (0.779999971f), NULL);
-		Metin2FrontendController_CreateCharacterStat_mB31A30FB6D8793071B8339BE268A1F24D5B241F7(__this, L_146, _stringLiteral6F12AE51113A5EF020C3217F1125DE715F8A48BA, L_149, (378.0f), L_150, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_155 = V_5;
+		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_156 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
+		int32_t L_157 = __this->___draftClass;
+		NullCheck(L_156);
+		int32_t L_158;
+		L_158 = (L_156)->GetAt(L_157, 3);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_159;
+		memset((&L_159), 0, sizeof(L_159));
+		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_159), (0.119999997f), (0.419999987f), (0.779999971f), NULL);
+		Metin2FrontendController_CreateCharacterStat_mB31A30FB6D8793071B8339BE268A1F24D5B241F7(__this, L_155, _stringLiteral6F12AE51113A5EF020C3217F1125DE715F8A48BA, L_158, (378.0f), L_159, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:989>
-		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_151 = V_0;
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_152 = V_5;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_153;
-		memset((&L_153), 0, sizeof(L_153));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_153), (24.0f), (-430.0f), NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_154;
-		memset((&L_154), 0, sizeof(L_154));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_154), (128.0f), (38.0f), NULL);
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_155;
-		L_155 = Metin2FrontendController_CreateButton_mD50D6D76175911A18C82E15C2B817465A07D7434(__this, L_152, _stringLiteral206C246A24B34ABD54B74D8712D06893FE5018FA, L_153, L_154, (&V_9), (bool)1, NULL);
-		NullCheck(L_151);
-		L_151->___create = L_155;
-		Il2CppCodeGenWriteBarrier((void**)(&L_151->___create), (void*)L_155);
+		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_160 = V_0;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_161 = V_5;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_162;
+		memset((&L_162), 0, sizeof(L_162));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_162), (24.0f), (-430.0f), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_163;
+		memset((&L_163), 0, sizeof(L_163));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_163), (128.0f), (38.0f), NULL);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_164;
+		L_164 = Metin2FrontendController_CreateButton_mD50D6D76175911A18C82E15C2B817465A07D7434(__this, L_161, _stringLiteral206C246A24B34ABD54B74D8712D06893FE5018FA, L_162, L_163, (&V_9), (bool)1, NULL);
+		NullCheck(L_160);
+		L_160->___create = L_164;
+		Il2CppCodeGenWriteBarrier((void**)(&L_160->___create), (void*)L_164);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:991>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_156 = V_5;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_157;
-		memset((&L_157), 0, sizeof(L_157));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_157), (160.0f), (-430.0f), NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_158;
-		memset((&L_158), 0, sizeof(L_158));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_158), (62.0f), (38.0f), NULL);
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_159;
-		L_159 = Metin2FrontendController_CreateButton_mD50D6D76175911A18C82E15C2B817465A07D7434(__this, L_156, _stringLiteral62A19DE0E98CBB1B8BE7EBA092BDD6A4501AF9F1, L_157, L_158, (&V_10), (bool)0, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_165 = V_5;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_166;
+		memset((&L_166), 0, sizeof(L_166));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_166), (160.0f), (-430.0f), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_167;
+		memset((&L_167), 0, sizeof(L_167));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_167), (62.0f), (38.0f), NULL);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_168;
+		L_168 = Metin2FrontendController_CreateButton_mD50D6D76175911A18C82E15C2B817465A07D7434(__this, L_165, _stringLiteral62A19DE0E98CBB1B8BE7EBA092BDD6A4501AF9F1, L_166, L_167, (&V_10), (bool)0, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:992>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:993>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:994>
@@ -14236,30 +14349,31 @@ IL_0266:
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1027>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1028>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1029>
-		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_160 = V_0;
-		NullCheck(L_160);
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_161 = L_160->___create;
-		NullCheck(L_161);
-		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_162;
-		L_162 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_161, NULL);
-		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_163 = V_0;
-		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_164 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
-		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_164, L_163, (intptr_t)((void*)U3CU3Ec__DisplayClass109_0_U3CShowCharacterCreationU3Eb__3_m80C5C4B4286D54E5179F67AA5881A6D86F197209_RuntimeMethod_var), NULL);
-		NullCheck(L_162);
-		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_162, L_164, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1030>
-		NullCheck(L_159);
-		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_165;
-		L_165 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_159, NULL);
-		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_166 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
-		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_166, __this, (intptr_t)((void*)Metin2FrontendController_ReturnFromCharacterCreation_mAAE6CA206CAADE2E2A8642B8F68079EA7CBFA5BB_RuntimeMethod_var), NULL);
-		NullCheck(L_165);
-		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_165, L_166, NULL);
+		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_169 = V_0;
+		NullCheck(L_169);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_170 = L_169->___create;
+		NullCheck(L_170);
+		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_171;
+		L_171 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_170, NULL);
+		U3CU3Ec__DisplayClass109_0_t19AE14821E60A35D6D6D94A750D21A9C63F0555B* L_172 = V_0;
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_173 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_173, L_172, (intptr_t)((void*)U3CU3Ec__DisplayClass109_0_U3CShowCharacterCreationU3Eb__3_m80C5C4B4286D54E5179F67AA5881A6D86F197209_RuntimeMethod_var), NULL);
+		NullCheck(L_171);
+		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_171, L_173, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1031>
+		NullCheck(L_168);
+		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_174;
+		L_174 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_168, NULL);
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_175 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_175, __this, (intptr_t)((void*)Metin2FrontendController_ReturnFromCharacterCreation_mAAE6CA206CAADE2E2A8642B8F68079EA7CBFA5BB_RuntimeMethod_var), NULL);
+		NullCheck(L_174);
+		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_174, L_175, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1032>
 		return;
 	}
 }
-// Method Definition Index: 8379
+// Method Definition Index: 8384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowDeleteConfirmation_m32AA7408AA78F154D31CDDE25DF72BBFFF878D99 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_slot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14300,7 +14414,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowDeleteConfi
 		int32_t L_3 = ___0_slot;
 		NullCheck(L_2);
 		L_2->___slot = L_3;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1035>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1036>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_4 = __this->___saveData;
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_5 = L_4;
 		if (L_5)
@@ -14364,13 +14478,13 @@ IL_0026:
 
 IL_0054:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1035>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1036>
 		return;
 	}
 
 IL_0055:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1036>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1037>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15 = __this->___screenRoot;
 		NullCheck(L_15);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
@@ -14384,13 +14498,13 @@ IL_0055:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1036>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1037>
 		return;
 	}
 
 IL_006e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1037>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1038>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_18 = V_0;
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_19 = __this->___saveData;
 		NullCheck(L_19);
@@ -14404,7 +14518,7 @@ IL_006e:
 		NullCheck(L_18);
 		L_18->___character = L_24;
 		Il2CppCodeGenWriteBarrier((void**)(&L_18->___character), (void*)L_24);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1038>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1039>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_25 = V_0;
 		NullCheck(L_25);
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_26 = L_25->___character;
@@ -14417,19 +14531,19 @@ IL_006e:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1038>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1039>
 		return;
 	}
 
 IL_0094:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1039>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1040>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_28 = V_0;
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_29 = __this->___saveData;
 		NullCheck(L_28);
 		L_28->___confirmedProfile = L_29;
 		Il2CppCodeGenWriteBarrier((void**)(&L_28->___confirmedProfile), (void*)L_29);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1040>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1041>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_30 = V_0;
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_31 = __this->___saveData;
 		NullCheck(L_31);
@@ -14437,7 +14551,7 @@ IL_0094:
 		NullCheck(L_30);
 		L_30->___confirmedAccount = L_32;
 		Il2CppCodeGenWriteBarrier((void**)(&L_30->___confirmedAccount), (void*)L_32);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1041>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1042>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_33 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Metin3OnlineClient_t01C1CBC8157FB9716C5BC0A30A5C8A519B31C0A5_il2cpp_TypeInfo_var);
 		String_t* L_34;
@@ -14445,8 +14559,8 @@ IL_0094:
 		NullCheck(L_33);
 		L_33->___confirmedToken = L_34;
 		Il2CppCodeGenWriteBarrier((void**)(&L_33->___confirmedToken), (void*)L_34);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1043>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1044>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1045>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_35 = V_0;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_36 = __this->___screenRoot;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_37;
@@ -14465,7 +14579,7 @@ IL_0094:
 		NullCheck(L_35);
 		L_35->___shade = L_42;
 		Il2CppCodeGenWriteBarrier((void**)(&L_35->___shade), (void*)L_42);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1045>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1046>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_43 = V_0;
 		NullCheck(L_43);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_44 = L_43->___shade;
@@ -14475,13 +14589,13 @@ IL_0094:
 		NullCheck(L_45);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_46;
 		L_46 = GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0(L_45, GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1046>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1047>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_47;
 		memset((&L_47), 0, sizeof(L_47));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_47), (0.0f), (0.0f), (0.0f), (0.720000029f), NULL);
 		NullCheck(L_46);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_46, L_47);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1047>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1048>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_48 = V_0;
 		NullCheck(L_48);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_49 = L_48->___shade;
@@ -14494,8 +14608,8 @@ IL_0094:
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_52;
 		L_52 = Metin2FrontendController_CreatePanel_mAA2B3D4D1117005F0E33D7304DA6879D350E129F(__this, L_49, _stringLiteralD35E845EDDB8EA102234EC16AE4CC1C5C19ED12E, L_50, L_51, NULL);
 		V_1 = L_52;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1048>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1049>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1050>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_53 = V_1;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_54;
 		memset((&L_54), 0, sizeof(L_54));
@@ -14508,8 +14622,8 @@ IL_0094:
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_56), (0.930000007f), (0.550000012f), (0.319999993f), NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_57;
 		L_57 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_53, _stringLiteral66220578D16E5F10310DDF31DE9DA8B0186BC40E, ((int32_t)20), 1, 4, L_54, L_55, L_56, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1050>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1051>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1052>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_58 = V_1;
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_59 = V_0;
 		NullCheck(L_59);
@@ -14528,7 +14642,7 @@ IL_0094:
 		L_65 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_66;
 		L_66 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_58, L_62, ((int32_t)15), 0, 4, L_63, L_64, L_65, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1053>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1054>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_67 = V_0;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_68 = V_1;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_69;
@@ -14542,7 +14656,7 @@ IL_0094:
 		NullCheck(L_67);
 		L_67->___confirm = L_71;
 		Il2CppCodeGenWriteBarrier((void**)(&L_67->___confirm), (void*)L_71);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1055>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1056>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_72 = V_1;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_73;
 		memset((&L_73), 0, sizeof(L_73));
@@ -14552,7 +14666,6 @@ IL_0094:
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_74), (126.0f), (36.0f), NULL);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_75;
 		L_75 = Metin2FrontendController_CreateButton_mD50D6D76175911A18C82E15C2B817465A07D7434(__this, L_72, _stringLiteralEE080CE7E37B2A9199C542D8F42E3AD4593351C2, L_73, L_74, (&V_3), (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1056>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1057>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1058>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1059>
@@ -14567,6 +14680,7 @@ IL_0094:
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1068>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1069>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1070>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1071>
 		U3CU3Ec__DisplayClass110_0_tC63C4DEB70F0090E8A9B08003F924208E0150F06* L_76 = V_0;
 		NullCheck(L_76);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_77 = L_76->___confirm;
@@ -14578,7 +14692,7 @@ IL_0094:
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_80, L_79, (intptr_t)((void*)U3CU3Ec__DisplayClass110_0_U3CShowDeleteConfirmationU3Eb__0_mCF7AB7A134971EAD5D95EE2CB8D43CA68CB26FB4_RuntimeMethod_var), NULL);
 		NullCheck(L_78);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_78, L_80, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1071>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1072>
 		NullCheck(L_75);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_81;
 		L_81 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_75, NULL);
@@ -14587,11 +14701,11 @@ IL_0094:
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_83, L_82, (intptr_t)((void*)U3CU3Ec__DisplayClass110_0_U3CShowDeleteConfirmationU3Eb__1_mCC64DCBEE2524C3A06ECB8494887F486C72E1A61_RuntimeMethod_var), NULL);
 		NullCheck(L_81);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_81, L_83, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1072>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1073>
 		return;
 	}
 }
-// Method Definition Index: 8380
+// Method Definition Index: 8385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowLoading_mE20FA2AAE4CC2F4C89EA9E940B547DBD36DCE89D (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* ___0_character, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14621,7 +14735,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowLoading_mE2
 	int32_t G_B8_0 = 0;
 	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* G_B11_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1076>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1077>
 		bool L_0;
 		L_0 = Metin2FrontendController_TryShowEditableScreen_mE81F178DC640903CC6A9348A61D8F3941CDA53EC(__this, _stringLiteralACBA79655960F538261D3C17DA9E244B98561AD6, (&V_0), NULL);
 		if (!L_0)
@@ -14630,17 +14744,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ShowLoading_mE2
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1078>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1079>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1 = V_0;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_2 = ___0_character;
 		Metin2FrontendController_BindEditableLoading_mDA51402248C177E766D918AA369E52499D185378(__this, L_1, L_2, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1079>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1080>
 		return;
 	}
 
 IL_0018:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1081>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1082>
 		Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499FDA8840984F231BA1B* L_3 = __this->___config;
 		NullCheck(L_3);
 		Texture2DU5BU5D_t05332F1E3F7D4493E304C702201F9BE4F9236191* L_4 = L_3->___loadingBackgrounds;
@@ -14666,7 +14780,7 @@ IL_0028:
 IL_0035:
 	{
 		V_1 = G_B5_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1082>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1083>
 		int32_t L_7 = V_1;
 		if ((((int32_t)L_7) > ((int32_t)0)))
 		{
@@ -14692,9 +14806,9 @@ IL_003d:
 IL_004c:
 	{
 		V_2 = G_B8_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1083>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1084>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1085>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1086>
 		int32_t L_12 = V_1;
 		if ((((int32_t)L_12) > ((int32_t)0)))
 		{
@@ -14724,12 +14838,12 @@ IL_005e:
 IL_006b:
 	{
 		V_3 = G_B11_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1086>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1087>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_20 = V_3;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_21;
 		L_21 = Metin2FrontendController_BeginScreen_m41DD4291E1B71E53D068DB7C74CDB52BEC8F60D2(__this, _stringLiteralACBA79655960F538261D3C17DA9E244B98561AD6, L_20, NULL);
 		V_4 = L_21;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1088>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1089>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22 = V_4;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_23;
 		memset((&L_23), 0, sizeof(L_23));
@@ -14743,12 +14857,12 @@ IL_006b:
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_26;
 		L_26 = Metin2FrontendController_CreatePanel_mECE272F9A083F254310B22EFE6A30F990266A3AC(__this, L_22, _stringLiteral0DB3A0E060278E90A10E2691E1614CAA314F9879, L_23, L_24, L_25, NULL);
 		V_5 = L_26;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1089>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1090>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_27 = V_5;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Metin2FrontendController_AnchorBottomLeft_mCFF3E4A0210B5B5D2281822710DE957C921344C5(L_27, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1090>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1091>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1092>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_28 = V_5;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_29;
 		memset((&L_29), 0, sizeof(L_29));
@@ -14761,8 +14875,8 @@ IL_006b:
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_31), (0.959999979f), (0.779999971f), (0.400000006f), NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_32;
 		L_32 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_28, _stringLiteral093FC9331AC1AE510D507DD8D1B9B9E785DA3C92, ((int32_t)18), 1, 3, L_29, L_30, L_31, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1092>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1093>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1094>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_33 = V_5;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_34;
 		memset((&L_34), 0, sizeof(L_34));
@@ -14776,7 +14890,7 @@ IL_006b:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_37;
 		L_37 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_33, _stringLiteralE2D74303FDBC04C1C02E4C68FAE0993DB296D9FE, ((int32_t)13), 0, 5, L_34, L_35, L_36, (bool)1, NULL);
 		V_6 = L_37;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1094>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1095>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_38 = V_5;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_39;
 		memset((&L_39), 0, sizeof(L_39));
@@ -14790,7 +14904,7 @@ IL_006b:
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_42;
 		L_42 = Metin2FrontendController_CreateImage_mB6F9B28FBFC88F80DA82F2E3F1117260E6CD6545(__this, L_38, _stringLiteral1BA6A8F9105842FEBCF760D196D7290C9D5184B4, (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL, L_39, L_40, L_41, NULL);
 		V_7 = L_42;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1095>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1096>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_43 = V_7;
 		NullCheck(L_43);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_44;
@@ -14798,21 +14912,21 @@ IL_006b:
 		NullCheck(L_44);
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_45;
 		L_45 = GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4(L_44, GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1096>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1097>
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_46 = L_45;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_47;
 		memset((&L_47), 0, sizeof(L_47));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_47), (0.560000002f), (0.419999987f), (0.200000003f), (0.850000024f), NULL);
 		NullCheck(L_46);
 		Shadow_set_effectColor_mCCC5DB6B7D09C5DEE0C677DEB3B9B0C578F05AF1(L_46, L_47, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1097>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1098>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_48;
 		memset((&L_48), 0, sizeof(L_48));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_48), (1.0f), (-1.0f), NULL);
 		NullCheck(L_46);
 		Shadow_set_effectDistance_m5E7B565C41CF2A8C84EC98319ACBF5C8E1FE47DA(L_46, L_48, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1098>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1099>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1100>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_49 = V_7;
 		NullCheck(L_49);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_50;
@@ -14826,44 +14940,44 @@ IL_006b:
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_53), (0.800000012f), (0.379999995f), (0.0799999982f), (1.0f), NULL);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_54;
 		L_54 = Metin2FrontendController_CreateImage_mB6F9B28FBFC88F80DA82F2E3F1117260E6CD6545(__this, L_50, _stringLiteralFE22F621636DD89B80E18ACB657C3B01B69EB436, (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL, L_51, L_52, L_53, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1100>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1101>
 		NullCheck(L_54);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_55;
 		L_55 = Graphic_get_rectTransform_mF4752E8934267D630810E84CE02CDFB81EB1FD6D(L_54, NULL);
 		V_8 = L_55;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1101>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1102>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_56 = V_8;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_57;
 		L_57 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_56);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_56, L_57, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1102>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1103>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_58 = V_8;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_59;
 		memset((&L_59), 0, sizeof(L_59));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_59), (0.0f), (1.0f), NULL);
 		NullCheck(L_58);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_58, L_59, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1103>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1104>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_60 = V_8;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_61;
 		memset((&L_61), 0, sizeof(L_61));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_61), (0.0f), (0.5f), NULL);
 		NullCheck(L_60);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_60, L_61, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1104>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1105>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_62 = V_8;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_63;
 		L_63 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_62);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_62, L_63, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1105>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1106>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_64 = V_8;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_65;
 		L_65 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_64);
 		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_64, L_65, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1106>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1107>
 		bool L_66 = __this->___authoringLayout;
 		if (!L_66)
 		{
@@ -14871,11 +14985,11 @@ IL_006b:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1108>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1109>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_67 = V_6;
 		NullCheck(L_67);
 		VirtualActionInvoker1< String_t* >::Invoke(75, L_67, _stringLiteral2920F2756A2EBA7DABB17B5716D017D53A662974);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1109>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1110>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_68 = V_8;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Metin2FrontendController_SetProgress_m0DBB96971024FFD2F848F40837061F9D76EE6199(L_68, (0.649999976f), NULL);
@@ -14884,7 +14998,7 @@ IL_006b:
 
 IL_0286:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1111>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1112>
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_69 = ___0_character;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_70 = V_6;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_71 = V_8;
@@ -14895,11 +15009,11 @@ IL_0286:
 		L_74 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_73, NULL);
 		__this->___loadingRoutine = L_74;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___loadingRoutine), (void*)L_74);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1112>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1113>
 		return;
 	}
 }
-// Method Definition Index: 8381
+// Method Definition Index: 8386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableLogin_m2A53DD62B8E3EBD668B92B2F4630EF4B42EDE182 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_root, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14994,13 +15108,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableLog
 		NullCheck(L_1);
 		L_1->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1116>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1117>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_3;
 		L_3 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_2, _stringLiteralA6B7CD959804DDA310CCA1D82292B8ABC5380D97, NULL);
 		V_1 = L_3;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1117>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1118>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = ___0_root;
 		NullCheck(L_4);
 		InputFieldU5BU5D_t155A7467738482919B58B1BBCF74FAB250259BF1* L_5;
@@ -15008,7 +15122,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableLog
 		List_1_t08D04B32A98362401AC11BE5E9281D66CC4F4D0C* L_6;
 		L_6 = Enumerable_ToList_TisInputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140_mBAD73CB804158147E7055DA81CB139251A116172((RuntimeObject*)L_5, Enumerable_ToList_TisInputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140_mBAD73CB804158147E7055DA81CB139251A116172_RuntimeMethod_var);
 		V_2 = L_6;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1118>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1119>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_7 = V_0;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = ___0_root;
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_9;
@@ -15036,7 +15150,7 @@ IL_003c:
 		NullCheck(G_B2_1);
 		G_B2_1->___account = G_B2_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___account), (void*)G_B2_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1119>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1120>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_13 = V_0;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_14 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
@@ -15067,7 +15181,7 @@ IL_005d:
 		NullCheck(G_B4_1);
 		G_B4_1->___password = G_B4_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B4_1->___password), (void*)G_B4_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1120>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1121>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_20 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_21;
@@ -15096,7 +15210,7 @@ IL_0072:
 IL_0078:
 	{
 		V_3 = G_B7_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1121>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1122>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_25 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_26;
@@ -15119,7 +15233,7 @@ IL_0078:
 IL_008f:
 	{
 		V_4 = G_B9_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1122>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1123>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_30 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_31;
@@ -15142,7 +15256,7 @@ IL_008f:
 IL_00a7:
 	{
 		V_5 = G_B11_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1123>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1124>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_35 = V_0;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_36 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
@@ -15171,7 +15285,7 @@ IL_00c0:
 		NullCheck(G_B13_1);
 		G_B13_1->___login = G_B13_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B13_1->___login), (void*)G_B13_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1124>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1125>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_41 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_42;
@@ -15194,7 +15308,7 @@ IL_00c0:
 IL_00db:
 	{
 		V_6 = G_B15_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1125>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1126>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_46 = V_0;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_47 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
@@ -15203,7 +15317,7 @@ IL_00db:
 		NullCheck(L_46);
 		L_46->___serverLabel = L_48;
 		Il2CppCodeGenWriteBarrier((void**)(&L_46->___serverLabel), (void*)L_48);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1126>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1127>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_49 = V_0;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_50 = V_5;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_51;
@@ -15211,7 +15325,7 @@ IL_00db:
 		NullCheck(L_49);
 		L_49->___channelLabel = L_51;
 		Il2CppCodeGenWriteBarrier((void**)(&L_49->___channelLabel), (void*)L_51);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1127>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1128>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_52 = V_0;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_53 = ___0_root;
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_54 = V_0;
@@ -15222,7 +15336,7 @@ IL_00db:
 		NullCheck(L_52);
 		L_52->___status = L_56;
 		Il2CppCodeGenWriteBarrier((void**)(&L_52->___status), (void*)L_56);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1128>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1129>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_57 = V_0;
 		NullCheck(L_57);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_58 = L_57->___status;
@@ -15247,7 +15361,7 @@ IL_00db:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1129>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1130>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_62 = V_0;
 		NullCheck(L_62);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_63 = L_62->___status;
@@ -15281,7 +15395,7 @@ IL_013e:
 
 IL_0143:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1131>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1132>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_68 = V_0;
 		NullCheck(L_68);
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_69 = L_68->___account;
@@ -15294,7 +15408,7 @@ IL_0143:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1131>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1132>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_71 = V_0;
 		NullCheck(L_71);
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_72 = L_71->___account;
@@ -15325,9 +15439,9 @@ IL_016b:
 
 IL_0170:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1132>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1133>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1134>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1135>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_77 = V_0;
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_78 = V_0;
 		NullCheck(L_78);
@@ -15387,9 +15501,9 @@ IL_01a6:
 		NullCheck(G_B28_1);
 		G_B28_1->___firstServer = G_B28_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B28_1->___firstServer), (void*)G_B28_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1135>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1136>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1137>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1138>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_91 = V_0;
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_92 = V_0;
 		NullCheck(L_92);
@@ -15449,7 +15563,7 @@ IL_01e1:
 		NullCheck(G_B32_1);
 		G_B32_1->___firstChannel = G_B32_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B32_1->___firstChannel), (void*)G_B32_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1138>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1139>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_105 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_106;
@@ -15460,18 +15574,18 @@ IL_01e1:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1140>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1141>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_107 = V_4;
 		NullCheck(L_107);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_108;
 		L_108 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_107, NULL);
 		NullCheck(L_108);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_108, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1141>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1142>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1143>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1144>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1145>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1146>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_109 = V_4;
 		NullCheck(L_109);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_110;
@@ -15485,7 +15599,7 @@ IL_01e1:
 
 IL_0214:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1147>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1148>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_113 = V_5;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_114;
@@ -15496,18 +15610,18 @@ IL_0214:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1149>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1150>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_115 = V_5;
 		NullCheck(L_115);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_116;
 		L_116 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_115, NULL);
 		NullCheck(L_116);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_116, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1150>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1151>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1152>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1153>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1154>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1155>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_117 = V_5;
 		NullCheck(L_117);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_118;
@@ -15521,7 +15635,7 @@ IL_0214:
 
 IL_0242:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1156>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1157>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_121 = V_0;
 		NullCheck(L_121);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_122 = L_121->___login;
@@ -15534,7 +15648,7 @@ IL_0242:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1158>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1159>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_124 = V_0;
 		NullCheck(L_124);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_125 = L_124->___login;
@@ -15543,8 +15657,8 @@ IL_0242:
 		L_126 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_125, NULL);
 		NullCheck(L_126);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_126, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1159>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1160>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1161>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_127 = V_0;
 		NullCheck(L_127);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_128 = L_127->___login;
@@ -15560,7 +15674,7 @@ IL_0242:
 
 IL_027c:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1162>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1163>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_132 = V_0;
 		NullCheck(L_132);
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_133 = L_132->___password;
@@ -15573,7 +15687,7 @@ IL_027c:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1164>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1165>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_135 = V_0;
 		NullCheck(L_135);
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_136 = L_135->___password;
@@ -15582,10 +15696,10 @@ IL_027c:
 		L_137 = InputField_get_onEndEdit_m92C86FF7CA6108C4B14392CED20C9ED9D39AD9A3_inline(L_136, NULL);
 		NullCheck(L_137);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_137, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1165>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1166>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1167>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1168>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1169>
 		U3CU3Ec__DisplayClass112_0_tBFC401C201B3480A92A5A8FCAB2D8FFB41AF1D1B* L_138 = V_0;
 		NullCheck(L_138);
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_139 = L_138->___password;
@@ -15601,7 +15715,7 @@ IL_027c:
 
 IL_02b6:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1170>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1171>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_143 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_144;
@@ -15612,14 +15726,14 @@ IL_02b6:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1172>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1173>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_145 = V_6;
 		NullCheck(L_145);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_146;
 		L_146 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_145, NULL);
 		NullCheck(L_146);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_146, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1173>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1174>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_147 = V_6;
 		NullCheck(L_147);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_148;
@@ -15632,13 +15746,13 @@ IL_02b6:
 
 IL_02e4:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1175>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1176>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_150 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_151;
 		L_151 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_150, _stringLiteral059E3F5672E8231D39EB0717B498E1CE48FB33FF, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
 		V_7 = L_151;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1176>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1177>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_152 = V_7;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_153;
@@ -15649,8 +15763,8 @@ IL_02e4:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1179>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1180>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1181>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_154 = ___0_root;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_155;
 		memset((&L_155), 0, sizeof(L_155));
@@ -15661,7 +15775,7 @@ IL_02e4:
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_157;
 		L_157 = Metin2FrontendController_CreateButton_mD50D6D76175911A18C82E15C2B817465A07D7434(__this, L_154, _stringLiteral382FD74363B3E0BF5A58D028ABAF1A22F489B988, L_155, L_156, (&V_8), (bool)0, NULL);
 		V_7 = L_157;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1181>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1182>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_158 = V_7;
 		NullCheck(L_158);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_159;
@@ -15672,14 +15786,14 @@ IL_02e4:
 
 IL_0336:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1183>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1184>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_160 = V_7;
 		NullCheck(L_160);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_161;
 		L_161 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_160, NULL);
 		NullCheck(L_161);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_161, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1184>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1185>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_162 = V_7;
 		NullCheck(L_162);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_163;
@@ -15688,11 +15802,11 @@ IL_0336:
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_164, NULL, (intptr_t)((void*)Metin2FrontendController_OpenRegistration_mD7E89AD4D81FDEF816F1BE4266660F8961D0396B_RuntimeMethod_var), NULL);
 		NullCheck(L_163);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_163, L_164, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1185>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1186>
 		return;
 	}
 }
-// Method Definition Index: 8382
+// Method Definition Index: 8387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableEmpire_m2C542937747BBA76BCB8DEEA95853F3C8B6A7440 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_root, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15724,7 +15838,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableEmp
 	Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* G_B3_1 = NULL;
 	List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* G_B6_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1189>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1190>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_0 = __this->___saveData;
 		NullCheck(L_0);
 		int32_t L_1 = L_0->___empire;
@@ -15755,13 +15869,13 @@ IL_0021:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___draftEmpire = G_B3_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1190>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1191>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6;
 		L_6 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_5, _stringLiteral76C0ECCD7D0F03B86B1D9D97C45046BD80479E7F, NULL);
 		V_0 = L_6;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1191>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1192>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_8;
@@ -15790,7 +15904,7 @@ IL_0042:
 IL_0048:
 	{
 		V_1 = G_B6_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1192>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1193>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_12 = V_1;
 		NullCheck(L_12);
 		int32_t L_13;
@@ -15801,7 +15915,7 @@ IL_0048:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1194>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1195>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_14 = V_1;
 		NullCheck(L_14);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_15;
@@ -15817,7 +15931,7 @@ IL_0048:
 		L_20 = String_ToUpperInvariant_mD73F658CDE1280A527231DC305B66CF09B64E5AB(L_19, NULL);
 		NullCheck(L_15);
 		VirtualActionInvoker1< String_t* >::Invoke(75, L_15, L_20);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1195>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1196>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_21 = V_1;
 		NullCheck(L_21);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_22;
@@ -15833,7 +15947,7 @@ IL_0048:
 
 IL_008b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1197>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1198>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_27 = V_1;
 		NullCheck(L_27);
 		int32_t L_28;
@@ -15844,7 +15958,7 @@ IL_008b:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1197>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1198>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_29 = V_1;
 		NullCheck(L_29);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_30;
@@ -15859,22 +15973,22 @@ IL_008b:
 
 IL_00ab:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1199>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1200>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_33 = ___0_root;
 		Metin2FrontendController_BindEmpireChoice_m2936D4C89BDDB8508D1F4CC124B7625C27B580BC(__this, L_33, 2, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1200>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1201>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_34 = ___0_root;
 		Metin2FrontendController_BindEmpireChoice_m2936D4C89BDDB8508D1F4CC124B7625C27B580BC(__this, L_34, 3, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1201>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1202>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_35 = ___0_root;
 		Metin2FrontendController_BindEmpireChoice_m2936D4C89BDDB8508D1F4CC124B7625C27B580BC(__this, L_35, 1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1203>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1204>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_36 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_37;
 		L_37 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_36, _stringLiteralAE02BF5E21CF5B42ECC27678ED665614853069FA, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
 		V_2 = L_37;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1204>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1205>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_38 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_39;
@@ -15885,19 +15999,19 @@ IL_00ab:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1206>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1207>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_40 = V_2;
 		NullCheck(L_40);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_41;
 		L_41 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_40, NULL);
 		NullCheck(L_41);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_41, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1207>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1208>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1209>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1210>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1211>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1212>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1213>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_42 = V_2;
 		NullCheck(L_42);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_43;
@@ -15910,13 +16024,13 @@ IL_00ab:
 
 IL_00fa:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1214>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1215>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_45 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_46;
 		L_46 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_45, _stringLiteral7345FE07F9FD400B3A35B2AD58B9528701F8973E, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
 		V_3 = L_46;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1215>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1216>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_47 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_48;
@@ -15927,14 +16041,14 @@ IL_00fa:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1217>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1218>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_49 = V_3;
 		NullCheck(L_49);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_50;
 		L_50 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_49, NULL);
 		NullCheck(L_50);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_50, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1218>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1219>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_51 = V_3;
 		NullCheck(L_51);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_52;
@@ -15947,11 +16061,11 @@ IL_00fa:
 
 IL_0131:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1220>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1221>
 		return;
 	}
 }
-// Method Definition Index: 8383
+// Method Definition Index: 8388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEmpireChoice_m2936D4C89BDDB8508D1F4CC124B7625C27B580BC (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_root, int32_t ___1_empire, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15980,7 +16094,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEmpireChoic
 		int32_t L_3 = ___1_empire;
 		NullCheck(L_2);
 		L_2->___empire = L_3;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1224>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1225>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___EmpireNames;
@@ -15995,7 +16109,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEmpireChoic
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_11;
 		L_11 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_4, L_10, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
 		V_1 = L_11;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1225>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1226>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_12 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_13;
@@ -16006,24 +16120,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEmpireChoic
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1225>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1226>
 		return;
 	}
 
 IL_003b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1226>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1227>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_14 = V_1;
 		NullCheck(L_14);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_15;
 		L_15 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_14, NULL);
 		NullCheck(L_15);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_15, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1227>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1228>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1229>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1230>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1231>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1232>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_16 = V_1;
 		NullCheck(L_16);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_17;
@@ -16033,11 +16147,11 @@ IL_003b:
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_19, L_18, (intptr_t)((void*)U3CU3Ec__DisplayClass114_0_U3CBindEmpireChoiceU3Eb__0_mC5BBD30572170EECD6E1EF2B6D0B93B3B0CCAA03_RuntimeMethod_var), NULL);
 		NullCheck(L_17);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_17, L_19, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1232>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1233>
 		return;
 	}
 }
-// Method Definition Index: 8384
+// Method Definition Index: 8389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCharacterSelection_mBC0528351C10AF21E8C827FA826F859EE20AD0B2 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_root, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16151,13 +16265,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCha
 	int32_t G_B66_3 = 0;
 	List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* G_B66_4 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1236>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1237>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_root;
 		NullCheck(L_0);
 		Metin3CharacterSelectionView_tE5E2A02225F23DEA0C133C16907EDCEA70588AC7* L_1;
 		L_1 = Component_GetComponentInChildren_TisMetin3CharacterSelectionView_tE5E2A02225F23DEA0C133C16907EDCEA70588AC7_m09E7FA8C2F785D3429D1A759FDCBB5CFB8C4FA58(L_0, (bool)1, Component_GetComponentInChildren_TisMetin3CharacterSelectionView_tE5E2A02225F23DEA0C133C16907EDCEA70588AC7_m09E7FA8C2F785D3429D1A759FDCBB5CFB8C4FA58_RuntimeMethod_var);
 		V_0 = L_1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1237>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1238>
 		Metin3CharacterSelectionView_tE5E2A02225F23DEA0C133C16907EDCEA70588AC7* L_2 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
@@ -16168,21 +16282,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCha
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1237>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1238>
 		Metin3CharacterSelectionView_tE5E2A02225F23DEA0C133C16907EDCEA70588AC7* L_4 = V_0;
 		Metin2FrontendController_BindMet3CharacterSelection_mD4F1264C57CE57A3977826EA15FDD0645EE6B17D(__this, L_4, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1237>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1238>
 		return;
 	}
 
 IL_0019:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1238>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1239>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_5 = __this->___saveData;
 		NullCheck(L_5);
 		Metin2FrontendSaveData_EnsureSlots_m31489443D2034033CD523085623FE0B6AC7E7D36(L_5, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1239>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1240>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1241>
 		int32_t L_6 = __this->___selectedSlot;
 		if ((((int32_t)L_6) < ((int32_t)0)))
 		{
@@ -16219,7 +16333,7 @@ IL_0019:
 
 IL_005b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1241>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1242>
 		int32_t L_16;
 		L_16 = Metin2FrontendController_FirstOccupiedSlot_m1EF38B306508CBB0CCBC5779407A27E2741B21AF(__this, NULL);
 		__this->___selectedSlot = L_16;
@@ -16227,7 +16341,7 @@ IL_005b:
 
 IL_0067:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1242>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1243>
 		int32_t L_17 = __this->___selectedSlot;
 		if ((((int32_t)L_17) >= ((int32_t)0)))
 		{
@@ -16254,23 +16368,23 @@ IL_0073:
 IL_0085:
 	{
 		V_1 = G_B9_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1244>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1245>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_23 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_24;
 		L_24 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_23, _stringLiteral9D283E60B0EA9AAF706F9EE95FDDE64A604920F3, NULL);
 		V_2 = L_24;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1245>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1246>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_25 = ___0_root;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_26;
 		L_26 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_25, _stringLiteralC888A0B287EB0B83B83D66FFA5296E4947015CCA, NULL);
 		V_3 = L_26;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1246>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1247>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_27 = ___0_root;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_28;
 		L_28 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_27, _stringLiteralAAE2B0F9BB6830B2F47A0B6D3C6859BACCDF1F5D, NULL);
 		V_4 = L_28;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1247>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1248>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_29 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_30;
@@ -16299,7 +16413,7 @@ IL_00bb:
 IL_00c1:
 	{
 		V_5 = G_B12_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1248>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1249>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_34 = V_5;
 		NullCheck(L_34);
 		int32_t L_35;
@@ -16310,7 +16424,7 @@ IL_00c1:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1248>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1249>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_36 = V_5;
 		NullCheck(L_36);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_37;
@@ -16324,7 +16438,7 @@ IL_00c1:
 
 IL_00e5:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1250>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1251>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_40 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_41;
@@ -16342,7 +16456,7 @@ IL_00e5:
 		NullCheck(L_43);
 		L_43->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_43->___U3CU3E4__this), (void*)__this);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1252>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1253>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_44 = V_2;
 		RuntimeObject* L_45;
 		L_45 = Enumerable_Cast_TisTransform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_m6A182C168D715CC65604472355C3E0364A97980E(L_44, Enumerable_Cast_TisTransform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_m6A182C168D715CC65604472355C3E0364A97980E_RuntimeMethod_var);
@@ -16355,14 +16469,14 @@ IL_00e5:
 
 IL_0112:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1252>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1253>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_47 = V_13;
 		int32_t L_48 = V_14;
 		NullCheck(L_47);
 		int32_t L_49 = L_48;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_50 = (L_47)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
 		V_15 = L_50;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1253>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1254>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_51 = V_15;
 		NullCheck(L_51);
 		String_t* L_52;
@@ -16376,14 +16490,14 @@ IL_0112:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1255>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1256>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_54 = V_15;
 		NullCheck(L_54);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_55;
 		L_55 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_54, NULL);
 		NullCheck(L_55);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_55, (bool)0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1256>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1257>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_56 = V_15;
 		NullCheck(L_56);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_57;
@@ -16400,7 +16514,7 @@ IL_0146:
 
 IL_014c:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1252>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1253>
 		int32_t L_59 = V_14;
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_60 = V_13;
 		NullCheck(L_60);
@@ -16410,7 +16524,7 @@ IL_014c:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1259>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1260>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_61 = V_9;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_62 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
@@ -16419,7 +16533,7 @@ IL_014c:
 		NullCheck(L_61);
 		L_61->___changeEmpire = L_63;
 		Il2CppCodeGenWriteBarrier((void**)(&L_61->___changeEmpire), (void*)L_63);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1260>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1261>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_64 = V_9;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_65 = V_2;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_66;
@@ -16427,7 +16541,7 @@ IL_014c:
 		NullCheck(L_64);
 		L_64->___exit = L_66;
 		Il2CppCodeGenWriteBarrier((void**)(&L_64->___exit), (void*)L_66);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1261>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1262>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_67 = V_9;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_68 = V_2;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_69;
@@ -16435,9 +16549,9 @@ IL_014c:
 		NullCheck(L_67);
 		L_67->___newCharacter = L_69;
 		Il2CppCodeGenWriteBarrier((void**)(&L_67->___newCharacter), (void*)L_69);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1262>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1263>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1264>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1265>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_70 = V_2;
 		List_1_tCB5B3B0C70F6DFB6B059BB2C65DC77B101849444* L_71;
 		L_71 = Metin2FrontendController_DirectComponents_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m236A69CF634C19352E6E4517BA9F63B5D3F969BE(L_70, Metin2FrontendController_DirectComponents_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m236A69CF634C19352E6E4517BA9F63B5D3F969BE_RuntimeMethod_var);
@@ -16448,12 +16562,12 @@ IL_014c:
 		L_74 = Enumerable_Where_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m8E2ECFF174A4CDB8D3BB37CF8C4B24030CF4C2F9(L_71, L_73, Enumerable_Where_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m8E2ECFF174A4CDB8D3BB37CF8C4B24030CF4C2F9_RuntimeMethod_var);
 		List_1_tCB5B3B0C70F6DFB6B059BB2C65DC77B101849444* L_75;
 		L_75 = Enumerable_ToList_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m3529AD4EC2201486B96D74FA910587CB8295A408(L_74, Enumerable_ToList_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m3529AD4EC2201486B96D74FA910587CB8295A408_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1265>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1266>
 		List_1_tCB5B3B0C70F6DFB6B059BB2C65DC77B101849444* L_76 = L_75;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_77;
 		L_77 = Enumerable_FirstOrDefault_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m2BE29F6A28E50812AEC640DF4E7DAC8EC24EB0D9(L_76, Enumerable_FirstOrDefault_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m2BE29F6A28E50812AEC640DF4E7DAC8EC24EB0D9_RuntimeMethod_var);
 		V_10 = L_77;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1266>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1267>
 		RuntimeObject* L_78;
 		L_78 = Enumerable_Skip_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m333F98C683E41153FF30305786CF656DDFE6ED83(L_76, 1, Enumerable_Skip_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m333F98C683E41153FF30305786CF656DDFE6ED83_RuntimeMethod_var);
 		NullCheck(L_78);
@@ -16494,12 +16608,12 @@ IL_01e6:
 
 IL_01be_1:
 			{
-				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1266>
+				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1267>
 				RuntimeObject* L_82 = V_16;
 				NullCheck(L_82);
 				Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_83;
 				L_83 = InterfaceFuncInvoker0< Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* >::Invoke(0, IEnumerator_1_t6985187DC42F33B6AA4A388FDB199AF21DFA5647_il2cpp_TypeInfo_var, L_82);
-				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1266>
+				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1267>
 				NullCheck(L_83);
 				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_84;
 				L_84 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_83, NULL);
@@ -16509,7 +16623,7 @@ IL_01be_1:
 
 IL_01d0_1:
 			{
-				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1266>
+				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1267>
 				RuntimeObject* L_85 = V_16;
 				NullCheck(L_85);
 				bool L_86;
@@ -16531,9 +16645,9 @@ IL_01d0_1:
 
 IL_01e7:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1268>
-		V_11 = (94.0f);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1269>
+		V_11 = (94.0f);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1270>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_87 = V_10;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_88;
@@ -16544,19 +16658,19 @@ IL_01e7:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1271>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1272>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_89 = V_10;
 		NullCheck(L_89);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_90;
 		L_90 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_89, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
 		V_17 = L_90;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1272>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1273>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_91 = V_17;
 		NullCheck(L_91);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_92;
 		L_92 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_91, NULL);
 		__this->___editableCharacterSlotBase = L_92;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1273>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1274>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_93 = V_17;
 		NullCheck(L_93);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_94;
@@ -16568,7 +16682,7 @@ IL_01e7:
 		float L_96;
 		L_96 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((8.0f), ((float)il2cpp_codegen_add(L_95, (8.0f))), NULL);
 		V_11 = L_96;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1274>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1275>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_97 = V_10;
 		NullCheck(L_97);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_98;
@@ -16579,9 +16693,9 @@ IL_01e7:
 
 IL_023d:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1277>
-		V_12 = 0;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1278>
+		V_12 = 0;
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1279>
 		V_19 = 0;
 		goto IL_031d;
 	}
@@ -16596,7 +16710,7 @@ IL_0248:
 		NullCheck(L_100);
 		L_100->___CSU24U3CU3E8__locals1 = L_101;
 		Il2CppCodeGenWriteBarrier((void**)(&L_100->___CSU24U3CU3E8__locals1), (void*)L_101);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1280>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1281>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_102 = __this->___saveData;
 		NullCheck(L_102);
 		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_103 = L_102->___characters;
@@ -16605,7 +16719,7 @@ IL_0248:
 		int32_t L_105 = L_104;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_106 = (L_103)->GetAt(static_cast<il2cpp_array_size_t>(L_105));
 		V_21 = L_106;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1281>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1282>
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_107 = V_21;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		bool L_108;
@@ -16626,19 +16740,19 @@ IL_0248:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1282>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1283>
 		U3CU3Ec__DisplayClass115_1_t92CDA943C29E8EA212E7E40795F443F27AB091E0* L_111 = V_20;
 		int32_t L_112 = V_19;
 		NullCheck(L_111);
 		L_111->___captured = L_112;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1283>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1284>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_113 = V_10;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_114 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_115;
 		L_115 = Object_Instantiate_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mB2A793F5431D21B1CA502DDF528F28F73F7A6BD4(L_113, L_114, (bool)0, Object_Instantiate_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mB2A793F5431D21B1CA502DDF528F28F73F7A6BD4_RuntimeMethod_var);
 		V_22 = L_115;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1284>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1285>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_116 = V_22;
 		String_t* L_117;
 		L_117 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_19), NULL);
@@ -16646,12 +16760,12 @@ IL_0248:
 		L_118 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralBE3579362E28D2144243A6DB3D216EBECDFD20C1, L_117, NULL);
 		NullCheck(L_116);
 		Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(L_116, L_118, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1285>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1286>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_119 = V_22;
 		NullCheck(L_119);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_120;
 		L_120 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_119, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1286>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1287>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_121 = __this->___editableCharacterSlotBase;
 		float L_122 = V_11;
 		int32_t L_123 = V_12;
@@ -16662,22 +16776,22 @@ IL_0248:
 		L_125 = Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline(L_121, L_124, NULL);
 		NullCheck(L_120);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_120, L_125, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1287>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1288>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_126 = V_22;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_127 = V_21;
 		Metin2FrontendController_ConfigureEditableCharacterRow_mF8255DB34E48A5DE03A550DC5B54EA417066988B(__this, L_126, L_127, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1288>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1289>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_128 = V_22;
 		NullCheck(L_128);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_129;
 		L_129 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_128, NULL);
 		NullCheck(L_129);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_129, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1289>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1290>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1291>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1292>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1293>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1294>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_130 = V_22;
 		NullCheck(L_130);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_131;
@@ -16687,28 +16801,28 @@ IL_0248:
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_133, L_132, (intptr_t)((void*)U3CU3Ec__DisplayClass115_1_U3CBindEditableCharacterSelectionU3Eb__5_mA613E2431171AC259DB57269AC5EA36BD5C142AA_RuntimeMethod_var), NULL);
 		NullCheck(L_131);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_131, L_133, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1294>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1295>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_134 = V_22;
 		NullCheck(L_134);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_135;
 		L_135 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_134, NULL);
 		NullCheck(L_135);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_135, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1295>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1296>
 		int32_t L_136 = V_12;
 		V_12 = ((int32_t)il2cpp_codegen_add(L_136, 1));
 	}
 
 IL_0317:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1278>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1279>
 		int32_t L_137 = V_19;
 		V_19 = ((int32_t)il2cpp_codegen_add(L_137, 1));
 	}
 
 IL_031d:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1278>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1279>
 		int32_t L_138 = V_19;
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_139 = __this->___saveData;
 		NullCheck(L_139);
@@ -16720,7 +16834,7 @@ IL_031d:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1298>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1299>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_141 = V_9;
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_142 = __this->___saveData;
 		NullCheck(L_142);
@@ -16758,7 +16872,7 @@ IL_035d:
 		L_149 = Array_FindIndex_TisMetin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907_mFCDE93EE3E5A00BA90DDFE11DFC1466D1CC3328B(G_B38_1, G_B38_0, Array_FindIndex_TisMetin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907_mFCDE93EE3E5A00BA90DDFE11DFC1466D1CC3328B_RuntimeMethod_var);
 		NullCheck(G_B38_2);
 		G_B38_2->___emptySlot = L_149;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1299>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1300>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_150 = V_9;
 		NullCheck(L_150);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_151 = L_150->___newCharacter;
@@ -16771,7 +16885,7 @@ IL_035d:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1301>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1302>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_153 = V_9;
 		NullCheck(L_153);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_154 = L_153->___newCharacter;
@@ -16783,7 +16897,7 @@ IL_035d:
 		int32_t L_157 = L_156->___emptySlot;
 		NullCheck(L_155);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_155, (bool)((((int32_t)((((int32_t)L_157) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1302>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1303>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_158 = V_9;
 		NullCheck(L_158);
 		int32_t L_159 = L_158->___emptySlot;
@@ -16793,7 +16907,7 @@ IL_035d:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1304>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1305>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_160 = V_9;
 		NullCheck(L_160);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_161 = L_160->___newCharacter;
@@ -16802,7 +16916,7 @@ IL_035d:
 		L_162 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_161, NULL);
 		NullCheck(L_162);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_162, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1305>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1306>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_163 = V_9;
 		NullCheck(L_163);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_164 = L_163->___newCharacter;
@@ -16818,7 +16932,7 @@ IL_035d:
 
 IL_03cd:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1308>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1309>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_168 = V_9;
 		NullCheck(L_168);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_169 = L_168->___changeEmpire;
@@ -16831,7 +16945,7 @@ IL_03cd:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1310>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1311>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_171 = V_9;
 		NullCheck(L_171);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_172 = L_171->___changeEmpire;
@@ -16840,7 +16954,7 @@ IL_03cd:
 		L_173 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_172, NULL);
 		NullCheck(L_173);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_173, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1311>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1312>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_174 = V_9;
 		NullCheck(L_174);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_175 = L_174->___changeEmpire;
@@ -16855,7 +16969,7 @@ IL_03cd:
 
 IL_040a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1313>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1314>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_178 = V_9;
 		NullCheck(L_178);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_179 = L_178->___exit;
@@ -16868,7 +16982,7 @@ IL_040a:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1315>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1316>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_181 = V_9;
 		NullCheck(L_181);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_182 = L_181->___exit;
@@ -16877,7 +16991,7 @@ IL_040a:
 		L_183 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_182, NULL);
 		NullCheck(L_183);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_183, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1316>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1317>
 		U3CU3Ec__DisplayClass115_0_t0A2E03B5319955A5564AD13F65C87AF9AF9E8F40* L_184 = V_9;
 		NullCheck(L_184);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_185 = L_184->___exit;
@@ -16892,7 +17006,7 @@ IL_040a:
 
 IL_0447:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1320>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1321>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_188 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_189;
@@ -16921,18 +17035,18 @@ IL_0457:
 IL_045d:
 	{
 		V_6 = G_B48_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1321>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1322>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_193 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_194;
 		L_194 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_193, _stringLiteralCC1441E5F9B212C6410C77D9B16C7FE322512F64, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
 		V_7 = L_194;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1322>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1323>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_195 = V_3;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_196;
 		L_196 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_195, _stringLiteralBD811F1A99D1223EF5AA1B259E6676CF9EA0D8D5, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
 		V_8 = L_196;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1323>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1324>
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_197 = V_1;
 		if (L_197)
 		{
@@ -16940,21 +17054,21 @@ IL_045d:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1325>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1326>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_198 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_198, 0, _stringLiteral05DC4275BEAD1230E0261A3D2AA5EEE2EED70172, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1326>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1327>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_199 = V_6;
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_199, 1, _stringLiteral221643534562C35A85FB7030883AA0C548E81B38, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1327>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1328>
 		V_23 = 2;
 		goto IL_04b5;
 	}
 
 IL_049b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1327>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1328>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_200 = V_6;
 		int32_t L_201 = V_23;
 		NullCheck(L_200);
@@ -16965,14 +17079,14 @@ IL_049b:
 		L_203 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_202, NULL);
 		NullCheck(L_203);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_203, (bool)0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1327>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1328>
 		int32_t L_204 = V_23;
 		V_23 = ((int32_t)il2cpp_codegen_add(L_204, 1));
 	}
 
 IL_04b5:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1327>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1328>
 		int32_t L_205 = V_23;
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_206 = V_6;
 		NullCheck(L_206);
@@ -16984,7 +17098,7 @@ IL_04b5:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1328>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1329>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_208 = V_7;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_209;
@@ -16995,7 +17109,7 @@ IL_04b5:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1328>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1329>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_210 = V_7;
 		NullCheck(L_210);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_211;
@@ -17006,7 +17120,7 @@ IL_04b5:
 
 IL_04d7:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1329>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1330>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_212 = V_8;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_213;
@@ -17017,7 +17131,7 @@ IL_04d7:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1329>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1330>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_214 = V_8;
 		NullCheck(L_214);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_215;
@@ -17028,16 +17142,16 @@ IL_04d7:
 
 IL_04ee:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1330>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1331>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_216 = V_4;
 		Metin2FrontendController_ConfigureEditablePreview_mAFF2B00691D30991216B9E4DD8508AABD78F2485(__this, L_216, (Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907*)NULL, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1331>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1332>
 		return;
 	}
 
 IL_04f8:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1334>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1335>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_217 = V_6;
 		NullCheck(L_217);
 		Enumerator_tBDE8A591E834C7B4748BA5ABD2CA972CF8AC5BC7 L_218;
@@ -17062,10 +17176,10 @@ FINALLY_0520:
 
 IL_0503_1:
 			{
-				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1334>
+				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1335>
 				Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_219;
 				L_219 = Enumerator_get_Current_m3FBB45A9D466C2F3DCB30B5122BF671B5A999591_inline((&V_24), Enumerator_get_Current_m3FBB45A9D466C2F3DCB30B5122BF671B5A999591_RuntimeMethod_var);
-				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1334>
+				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1335>
 				NullCheck(L_219);
 				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_220;
 				L_220 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_219, NULL);
@@ -17075,7 +17189,7 @@ IL_0503_1:
 
 IL_0515_1:
 			{
-				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1334>
+				//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1335>
 				bool L_221;
 				L_221 = Enumerator_MoveNext_mBBE56CBC8530028C06050F2F7081AE7D0709745C((&V_24), Enumerator_MoveNext_mBBE56CBC8530028C06050F2F7081AE7D0709745C_RuntimeMethod_var);
 				if (L_221)
@@ -17095,15 +17209,15 @@ IL_0515_1:
 
 IL_052e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1335>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1336>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_222 = V_6;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_223 = V_1;
 		NullCheck(L_223);
 		String_t* L_224 = L_223->___characterName;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_222, 0, L_224, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1336>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1337>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1338>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_225 = V_6;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_226 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___EmpireNames;
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_227 = __this->___saveData;
@@ -17152,7 +17266,7 @@ IL_0569:
 		L_233 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(G_B66_2, G_B66_1, G_B66_0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(G_B66_4, G_B66_3, L_233, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1338>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1339>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_234 = V_6;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_235 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___ClassNames;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_236 = V_1;
@@ -17162,7 +17276,7 @@ IL_0569:
 		int32_t L_238 = L_237;
 		String_t* L_239 = (L_235)->GetAt(static_cast<il2cpp_array_size_t>(L_238));
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_234, 3, L_239, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1339>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1340>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_240 = V_6;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_241 = V_1;
 		NullCheck(L_241);
@@ -17170,7 +17284,7 @@ IL_0569:
 		String_t* L_243;
 		L_243 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_242, NULL);
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_240, 5, L_243, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1340>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1341>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_244 = V_6;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_245 = V_1;
 		NullCheck(L_245);
@@ -17178,7 +17292,7 @@ IL_0569:
 		String_t* L_247;
 		L_247 = Metin2FrontendController_FormatPlayTime_mD7F32F995C9C46389C9A79D3B84840C9F1639828(L_246, NULL);
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_244, 7, L_247, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1341>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1342>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_248 = V_6;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_249 = V_1;
 		NullCheck(L_249);
@@ -17186,7 +17300,7 @@ IL_0569:
 		String_t* L_251;
 		L_251 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_250, NULL);
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_248, ((int32_t)9), L_251, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1342>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1343>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_252 = V_6;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_253 = V_1;
 		NullCheck(L_253);
@@ -17194,7 +17308,7 @@ IL_0569:
 		String_t* L_255;
 		L_255 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_254, NULL);
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_252, ((int32_t)11), L_255, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1343>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1344>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_256 = V_6;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_257 = V_1;
 		NullCheck(L_257);
@@ -17202,7 +17316,7 @@ IL_0569:
 		String_t* L_259;
 		L_259 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_258, NULL);
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_256, ((int32_t)13), L_259, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1344>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1345>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_260 = V_6;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_261 = V_1;
 		NullCheck(L_261);
@@ -17210,7 +17324,7 @@ IL_0569:
 		String_t* L_263;
 		L_263 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_262, NULL);
 		Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956(L_260, ((int32_t)15), L_263, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1345>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1346>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_264 = V_7;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_265;
@@ -17221,21 +17335,21 @@ IL_0569:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1347>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1348>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_266 = V_7;
 		NullCheck(L_266);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_267;
 		L_267 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_266, NULL);
 		NullCheck(L_267);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_267, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1348>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1349>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_268 = V_7;
 		NullCheck(L_268);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_269;
 		L_269 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_268, NULL);
 		NullCheck(L_269);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_269, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1349>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1350>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_270 = V_7;
 		NullCheck(L_270);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_271;
@@ -17248,7 +17362,7 @@ IL_0569:
 
 IL_0638:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1351>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1352>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_273 = V_8;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_274;
@@ -17259,21 +17373,21 @@ IL_0638:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1353>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1354>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_275 = V_8;
 		NullCheck(L_275);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_276;
 		L_276 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_275, NULL);
 		NullCheck(L_276);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_276, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1354>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1355>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_277 = V_8;
 		NullCheck(L_277);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_278;
 		L_278 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_277, NULL);
 		NullCheck(L_278);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_278, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1355>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1356>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_279 = V_8;
 		NullCheck(L_279);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_280;
@@ -17286,15 +17400,15 @@ IL_0638:
 
 IL_0673:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1357>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1358>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_282 = V_4;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_283 = V_1;
 		Metin2FrontendController_ConfigureEditablePreview_mAFF2B00691D30991216B9E4DD8508AABD78F2485(__this, L_282, L_283, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1358>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1359>
 		return;
 	}
 }
-// Method Definition Index: 8385
+// Method Definition Index: 8390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_CreateWithUniqueName_m494F89E2656A95E7428043075C8BC581B8BD40E6 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_name, Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___1_status, Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___2_button, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___3_commit, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17333,7 +17447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_Creat
 		return L_8;
 	}
 }
-// Method Definition Index: 8386
+// Method Definition Index: 8391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCharacterCreation_mF8DF81E67D67642A340C68E1AC4E0EEE79107CE3 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_root, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17350,7 +17464,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCha
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Metin2FrontendController_ReturnFromCharacterCreation_mAAE6CA206CAADE2E2A8642B8F68079EA7CBFA5BB_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_0_m907A2D8B713A8251D7510F687C88415165743862_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_11_m558A35A0E52B2AAA35558CA2470EF596F5B75546_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_1_mD0943FA92ED12624B16C5ECD744FDADA40F983A6_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_2_m72D3D70936B9DFA503E7B94EA488EC8DBDC3B1E0_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_3_m23741DC2667889F661F4F31DD029FB8D8A8AA405_RuntimeMethod_var);
@@ -17432,8 +17548,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCha
 	List_1_tCB5B3B0C70F6DFB6B059BB2C65DC77B101849444* G_B24_1 = NULL;
 	Func_2_tE7B48BCEE2F78C885FD6E61A15E473ACC2A36017* G_B23_0 = NULL;
 	List_1_tCB5B3B0C70F6DFB6B059BB2C65DC77B101849444* G_B23_1 = NULL;
-	Metin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908* G_B37_0 = NULL;
-	Metin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908* G_B36_0 = NULL;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* G_B32_0 = NULL;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* G_B32_1 = NULL;
+	InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* G_B32_2 = NULL;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* G_B31_0 = NULL;
+	OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* G_B31_1 = NULL;
+	InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* G_B31_2 = NULL;
+	Metin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908* G_B39_0 = NULL;
+	Metin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908* G_B38_0 = NULL;
 	{
 		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_0 = (U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass118_0__ctor_m7CAA8D39AF6B2203189005D80B7A633D4BA21E13(L_0, NULL);
@@ -17442,41 +17564,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCha
 		NullCheck(L_1);
 		L_1->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1382>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1383>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_3;
 		L_3 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_2, _stringLiteralF3345524FC2E3FF1A3510D0F69C76E1DC218D8C6, NULL);
 		V_1 = L_3;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1383>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1384>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = ___0_root;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5;
 		L_5 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_4, _stringLiteralE940A092530914DD78BDFC1B2770191D9C654227, NULL);
 		V_2 = L_5;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1384>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1385>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = ___0_root;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7;
 		L_7 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_6, _stringLiteral2B59F699AA8AEB698C26A2A203AB5910118DA04A, NULL);
 		V_3 = L_7;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1385>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1386>
 		V_10 = 0;
 		goto IL_0045;
 	}
 
 IL_0036:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1386>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1387>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = V_1;
 		int32_t L_9 = V_10;
 		Metin2FrontendController_BindEditableClassButton_m826C6BFA1799A0AE2A3E8905C7E6B41CB8A711D7(__this, L_8, L_9, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1385>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1386>
 		int32_t L_10 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0045:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1385>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1386>
 		int32_t L_11 = V_10;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___ClassNames;
@@ -17487,8 +17609,8 @@ IL_0045:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1387>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1388>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1389>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_13 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var);
 		Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB* L_14 = ((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9__118_0;
@@ -17523,7 +17645,7 @@ IL_0075:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_19;
 		L_19 = Metin2FrontendController_FindOrNameDirectText_mF00D94F4677D0F63DB0C3F6AB18758794894A7D9(G_B5_2, G_B5_1, G_B5_0, NULL);
 		V_4 = L_19;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1389>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1390>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_20 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_21;
@@ -17534,7 +17656,7 @@ IL_0075:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1389>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1390>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_22 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_23 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___ClassDescriptions;
@@ -17548,9 +17670,9 @@ IL_0075:
 
 IL_0099:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1391>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1392>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1393>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1394>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_27 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var);
 		Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB* L_28 = ((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9__118_1;
@@ -17585,7 +17707,7 @@ IL_00be:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_33;
 		L_33 = Metin2FrontendController_FindOrNameDirectText_mF00D94F4677D0F63DB0C3F6AB18758794894A7D9(G_B9_2, G_B9_1, G_B9_0, NULL);
 		V_5 = L_33;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1394>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1395>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_34 = V_5;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_35;
@@ -17596,7 +17718,7 @@ IL_00be:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1394>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1395>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_36 = V_5;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_37 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___ClassNames;
@@ -17613,8 +17735,8 @@ IL_00be:
 
 IL_00e7:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1395>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1396>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1397>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_42 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var);
 		Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB* L_43 = ((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9__118_2;
@@ -17648,8 +17770,8 @@ IL_010c:
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_48;
 		L_48 = Metin2FrontendController_FindOrNameDirectText_mF00D94F4677D0F63DB0C3F6AB18758794894A7D9(G_B13_2, G_B13_1, G_B13_0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1397>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1398>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1399>
 		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_49 = V_0;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_50 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var);
@@ -17690,7 +17812,7 @@ IL_0138:
 		NullCheck(G_B15_3);
 		G_B15_3->___status = L_56;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B15_3->___status), (void*)L_56);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1399>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1400>
 		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_57 = V_0;
 		NullCheck(L_57);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_58 = L_57->___status;
@@ -17703,7 +17825,7 @@ IL_0138:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1399>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1400>
 		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_60 = V_0;
 		NullCheck(L_60);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_61 = L_60->___status;
@@ -17714,7 +17836,7 @@ IL_0138:
 
 IL_0160:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1400>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1401>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_63 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_64 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
@@ -17723,7 +17845,7 @@ IL_0160:
 		int32_t L_66;
 		L_66 = (L_64)->GetAt(L_65, 0);
 		Metin2FrontendController_UpdateEditableStat_mC5AA27DFE39D198B8BB5F541D04699AF37064E89(__this, L_63, _stringLiteral654722B6A899B35D717EBD30BE3E036A444FAF17, L_66, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1401>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1402>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_67 = V_2;
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_68 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
 		int32_t L_69 = __this->___draftClass;
@@ -17731,7 +17853,7 @@ IL_0160:
 		int32_t L_70;
 		L_70 = (L_68)->GetAt(L_69, 1);
 		Metin2FrontendController_UpdateEditableStat_mC5AA27DFE39D198B8BB5F541D04699AF37064E89(__this, L_67, _stringLiteral14021205275CEEA4D32B09CB2239421C8BA3BF75, L_70, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1402>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1403>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_71 = V_2;
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_72 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
 		int32_t L_73 = __this->___draftClass;
@@ -17739,7 +17861,7 @@ IL_0160:
 		int32_t L_74;
 		L_74 = (L_72)->GetAt(L_73, 2);
 		Metin2FrontendController_UpdateEditableStat_mC5AA27DFE39D198B8BB5F541D04699AF37064E89(__this, L_71, _stringLiteral8D44F9B76067C0BDF760057411E7BC5F7E15EC45, L_74, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1403>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1404>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_75 = V_2;
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_76 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___StartingStats;
 		int32_t L_77 = __this->___draftClass;
@@ -17747,8 +17869,8 @@ IL_0160:
 		int32_t L_78;
 		L_78 = (L_76)->GetAt(L_77, 3);
 		Metin2FrontendController_UpdateEditableStat_mC5AA27DFE39D198B8BB5F541D04699AF37064E89(__this, L_75, _stringLiteral6F12AE51113A5EF020C3217F1125DE715F8A48BA, L_78, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1405>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1406>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1407>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_79 = V_2;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_80;
 		L_80 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_79, _stringLiteralD8569B0ECEE2DD2766496B7AC4666A168D42EC75, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
@@ -17799,8 +17921,8 @@ IL_0208:
 IL_020d:
 	{
 		V_6 = G_B21_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1407>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1408>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1409>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_90 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_91;
@@ -17852,7 +17974,7 @@ IL_0243:
 IL_0248:
 	{
 		V_7 = G_B25_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1409>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1410>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_101 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_102;
@@ -17863,14 +17985,14 @@ IL_0248:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1411>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1412>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_103 = V_6;
 		NullCheck(L_103);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_104;
 		L_104 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_103, NULL);
 		NullCheck(L_104);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_104, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1412>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1413>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_105 = V_6;
 		NullCheck(L_105);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_106;
@@ -17884,7 +18006,7 @@ IL_0248:
 
 IL_0278:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1414>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1415>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_109 = V_7;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_110;
@@ -17895,14 +18017,14 @@ IL_0278:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1416>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1417>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_111 = V_7;
 		NullCheck(L_111);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_112;
 		L_112 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_111, NULL);
 		NullCheck(L_112);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_112, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1417>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1418>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_113 = V_7;
 		NullCheck(L_113);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_114;
@@ -17916,90 +18038,128 @@ IL_0278:
 
 IL_02a6:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1420>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1421>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_117 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_118;
 		L_118 = Metin2FrontendController_FindNamed_TisInputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140_m513DCAABB2A2ABD2A29A967D88B4C2FF8E6288E3(L_117, _stringLiteral22C7F225AB4BEE49458833AA80214B1647AE8B84, Metin2FrontendController_FindNamed_TisInputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140_m513DCAABB2A2ABD2A29A967D88B4C2FF8E6288E3_RuntimeMethod_var);
 		V_8 = L_118;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1421>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1422>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_119 = V_8;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_120;
 		L_120 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_119, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_120)
 		{
-			goto IL_02f7;
+			goto IL_032d;
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1423>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1424>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_121 = V_8;
 		NullCheck(L_121);
 		InputField_set_characterLimit_m98A2187FF493DB170821C39A6D069731F3AFFF2B(L_121, ((int32_t)12), NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1424>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_122 = V_8;
-		String_t* L_123 = __this->___draftName;
-		NullCheck(L_122);
-		InputField_set_text_m28B1C806BBCAC44F3ACCDC3B550509CA0C7D257F(L_122, L_123, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1425>
-		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_124 = V_8;
-		NullCheck(L_124);
-		OnChangeEvent_tE4829F88300B0E0E0D1B78B453AF25FC1AA55E2F* L_125;
-		L_125 = InputField_get_onValueChanged_mA9ABE178FE3EB05AEF3DC20C11349427C59916AE_inline(L_124, NULL);
-		NullCheck(L_125);
-		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_125, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1426>
-		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_126 = V_8;
-		NullCheck(L_126);
-		OnChangeEvent_tE4829F88300B0E0E0D1B78B453AF25FC1AA55E2F* L_127;
-		L_127 = InputField_get_onValueChanged_mA9ABE178FE3EB05AEF3DC20C11349427C59916AE_inline(L_126, NULL);
-		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_128 = V_0;
-		UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B* L_129 = (UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B*)il2cpp_codegen_object_new(UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B_il2cpp_TypeInfo_var);
-		UnityAction_1__ctor_mE6251CCFD943EB114960F556A546E2777B18AC71(L_129, L_128, (intptr_t)((void*)U3CU3Ec__DisplayClass118_0_U3CBindEditableCharacterCreationU3Eb__8_m37F4E3A014F31214726914F609F9317C9BBDE178_RuntimeMethod_var), NULL);
-		NullCheck(L_127);
-		UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F(L_127, L_129, UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F_RuntimeMethod_var);
+		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_123 = L_122;
+		NullCheck(L_123);
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_124;
+		L_124 = InputField_get_onValidateInput_m370D93274B6040422092981DD3A34E4B88E96EBC_inline(L_123, NULL);
+		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var);
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_125 = ((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9__118_11;
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_126 = L_125;
+		if (L_126)
+		{
+			G_B32_0 = L_126;
+			G_B32_1 = L_124;
+			G_B32_2 = L_123;
+			goto IL_02ed;
+		}
+		G_B31_0 = L_126;
+		G_B31_1 = L_124;
+		G_B31_2 = L_123;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var);
+		U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB* L_127 = ((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9;
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_128 = (OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B*)il2cpp_codegen_object_new(OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B_il2cpp_TypeInfo_var);
+		OnValidateInput__ctor_mDC0454BF264F87154EF8694821905B5A6A587A29(L_128, L_127, (intptr_t)((void*)U3CU3Ec_U3CBindEditableCharacterCreationU3Eb__118_11_m558A35A0E52B2AAA35558CA2470EF596F5B75546_RuntimeMethod_var), NULL);
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_129 = L_128;
+		((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9__118_11 = L_129;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t6C9105D2540273DD27A22401EA3F754B105525CB_il2cpp_TypeInfo_var))->___U3CU3E9__118_11), (void*)L_129);
+		G_B32_0 = L_129;
+		G_B32_1 = G_B31_1;
+		G_B32_2 = G_B31_2;
 	}
 
-IL_02f7:
+IL_02ed:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1428>
-		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_130 = V_0;
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_131 = V_2;
-		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_132;
-		L_132 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_131, _stringLiteralE7833689FB608F149FC6BC8D77EA1BDE61A2146F, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
-		NullCheck(L_130);
-		L_130->___create = L_132;
-		Il2CppCodeGenWriteBarrier((void**)(&L_130->___create), (void*)L_132);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1429>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_133 = V_2;
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_134;
-		L_134 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_133, _stringLiteral7345FE07F9FD400B3A35B2AD58B9528701F8973E, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
-		V_9 = L_134;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1430>
-		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_135 = V_0;
+		Delegate_t* L_130;
+		L_130 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(G_B32_1, G_B32_0, NULL);
+		NullCheck(G_B32_2);
+		InputField_set_onValidateInput_m3A3FA74285B9BBA68325A91AA862201AF3A18CE4(G_B32_2, ((OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B*)CastclassSealed((RuntimeObject*)L_130, OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B_il2cpp_TypeInfo_var)), NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1425>
+		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_131 = V_8;
+		String_t* L_132 = __this->___draftName;
+		NullCheck(L_131);
+		InputField_set_text_m28B1C806BBCAC44F3ACCDC3B550509CA0C7D257F(L_131, L_132, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1426>
+		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_133 = V_8;
+		NullCheck(L_133);
+		OnChangeEvent_tE4829F88300B0E0E0D1B78B453AF25FC1AA55E2F* L_134;
+		L_134 = InputField_get_onValueChanged_mA9ABE178FE3EB05AEF3DC20C11349427C59916AE_inline(L_133, NULL);
+		NullCheck(L_134);
+		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_134, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1427>
+		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_135 = V_8;
 		NullCheck(L_135);
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_136 = L_135->___create;
+		OnChangeEvent_tE4829F88300B0E0E0D1B78B453AF25FC1AA55E2F* L_136;
+		L_136 = InputField_get_onValueChanged_mA9ABE178FE3EB05AEF3DC20C11349427C59916AE_inline(L_135, NULL);
+		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_137 = V_0;
+		UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B* L_138 = (UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B*)il2cpp_codegen_object_new(UnityAction_1_t690494F0E492A2098660E28B8EB7D71B2C69BE1B_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mE6251CCFD943EB114960F556A546E2777B18AC71(L_138, L_137, (intptr_t)((void*)U3CU3Ec__DisplayClass118_0_U3CBindEditableCharacterCreationU3Eb__8_m37F4E3A014F31214726914F609F9317C9BBDE178_RuntimeMethod_var), NULL);
+		NullCheck(L_136);
+		UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F(L_136, L_138, UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F_RuntimeMethod_var);
+	}
+
+IL_032d:
+	{
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1429>
+		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_139 = V_0;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_140 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_141;
+		L_141 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_140, _stringLiteralE7833689FB608F149FC6BC8D77EA1BDE61A2146F, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
+		NullCheck(L_139);
+		L_139->___create = L_141;
+		Il2CppCodeGenWriteBarrier((void**)(&L_139->___create), (void*)L_141);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1430>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_142 = V_2;
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_143;
+		L_143 = Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725(L_142, _stringLiteral7345FE07F9FD400B3A35B2AD58B9528701F8973E, Metin2FrontendController_FindNamed_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m69793BAD4911F7859F2E7C9262A378DDB32CD725_RuntimeMethod_var);
+		V_9 = L_143;
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1431>
+		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_144 = V_0;
+		NullCheck(L_144);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_145 = L_144->___create;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_137;
-		L_137 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_136, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_137)
+		bool L_146;
+		L_146 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_145, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_146)
 		{
-			goto IL_034f;
+			goto IL_0385;
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1432>
-		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_138 = V_0;
-		NullCheck(L_138);
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_139 = L_138->___create;
-		NullCheck(L_139);
-		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_140;
-		L_140 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_139, NULL);
-		NullCheck(L_140);
-		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_140, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1433>
+		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_147 = V_0;
+		NullCheck(L_147);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_148 = L_147->___create;
+		NullCheck(L_148);
+		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_149;
+		L_149 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_148, NULL);
+		NullCheck(L_149);
+		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_149, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1434>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1435>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1436>
@@ -18036,101 +18196,103 @@ IL_02f7:
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1467>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1468>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1469>
-		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_141 = V_0;
-		NullCheck(L_141);
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_142 = L_141->___create;
-		NullCheck(L_142);
-		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_143;
-		L_143 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_142, NULL);
-		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_144 = V_0;
-		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_145 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
-		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_145, L_144, (intptr_t)((void*)U3CU3Ec__DisplayClass118_0_U3CBindEditableCharacterCreationU3Eb__9_m91C69CE951EF421FB247E4A52230301F279C085D_RuntimeMethod_var), NULL);
-		NullCheck(L_143);
-		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_143, L_145, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1470>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1471>
+		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_150 = V_0;
+		NullCheck(L_150);
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_151 = L_150->___create;
+		NullCheck(L_151);
+		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_152;
+		L_152 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_151, NULL);
+		U3CU3Ec__DisplayClass118_0_tBCFC8348EFD7C9F43630A2DF6063E72DBA77C4D0* L_153 = V_0;
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_154 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_154, L_153, (intptr_t)((void*)U3CU3Ec__DisplayClass118_0_U3CBindEditableCharacterCreationU3Eb__9_m91C69CE951EF421FB247E4A52230301F279C085D_RuntimeMethod_var), NULL);
+		NullCheck(L_152);
+		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_152, L_154, NULL);
 	}
 
-IL_034f:
-	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1471>
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_146 = V_9;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_147;
-		L_147 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_146, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_147)
-		{
-			goto IL_037d;
-		}
-	}
+IL_0385:
 	{
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1473>
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_148 = V_9;
-		NullCheck(L_148);
-		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_149;
-		L_149 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_148, NULL);
-		NullCheck(L_149);
-		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_149, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1474>
-		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_150 = V_9;
-		NullCheck(L_150);
-		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_151;
-		L_151 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_150, NULL);
-		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_152 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
-		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_152, __this, (intptr_t)((void*)Metin2FrontendController_ReturnFromCharacterCreation_mAAE6CA206CAADE2E2A8642B8F68079EA7CBFA5BB_RuntimeMethod_var), NULL);
-		NullCheck(L_151);
-		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_151, L_152, NULL);
-	}
-
-IL_037d:
-	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1476>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_153 = ___0_root;
-		NullCheck(L_153);
-		Metin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908* L_154;
-		L_154 = Component_GetComponentInChildren_TisMetin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908_mEB06F6F1C7714025D0EE479E229B2D3698B7932B(L_153, (bool)1, Component_GetComponentInChildren_TisMetin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908_mEB06F6F1C7714025D0EE479E229B2D3698B7932B_RuntimeMethod_var);
-		Metin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908* L_155 = L_154;
-		if (L_155)
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_155 = V_9;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_156;
+		L_156 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_155, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_156)
 		{
-			G_B37_0 = L_155;
-			goto IL_038a;
+			goto IL_03b3;
 		}
-		G_B36_0 = L_155;
 	}
 	{
-		goto IL_039c;
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1475>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_157 = V_9;
+		NullCheck(L_157);
+		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_158;
+		L_158 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_157, NULL);
+		NullCheck(L_158);
+		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_158, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1476>
+		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_159 = V_9;
+		NullCheck(L_159);
+		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_160;
+		L_160 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_159, NULL);
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_161 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_161, __this, (intptr_t)((void*)Metin2FrontendController_ReturnFromCharacterCreation_mAAE6CA206CAADE2E2A8642B8F68079EA7CBFA5BB_RuntimeMethod_var), NULL);
+		NullCheck(L_160);
+		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_160, L_161, NULL);
 	}
 
-IL_038a:
+IL_03b3:
 	{
-		int32_t L_156 = __this->___draftClass;
-		int32_t L_157 = __this->___draftGender;
-		NullCheck(G_B37_0);
-		Metin3CharacterCreationView_Refresh_mC5CA9D8FC44DF5BF11495F43504EE60C39875050(G_B37_0, L_156, L_157, __this, NULL);
-	}
-
-IL_039c:
-	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1477>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1478>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_162 = ___0_root;
+		NullCheck(L_162);
+		Metin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908* L_163;
+		L_163 = Component_GetComponentInChildren_TisMetin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908_mEB06F6F1C7714025D0EE479E229B2D3698B7932B(L_162, (bool)1, Component_GetComponentInChildren_TisMetin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908_mEB06F6F1C7714025D0EE479E229B2D3698B7932B_RuntimeMethod_var);
+		Metin3CharacterCreationView_t10C22A7DA887688D9EF18F31E4E3A515E20CF908* L_164 = L_163;
+		if (L_164)
+		{
+			G_B39_0 = L_164;
+			goto IL_03c0;
+		}
+		G_B38_0 = L_164;
+	}
+	{
+		goto IL_03d2;
+	}
+
+IL_03c0:
+	{
+		int32_t L_165 = __this->___draftClass;
+		int32_t L_166 = __this->___draftGender;
+		NullCheck(G_B39_0);
+		Metin3CharacterCreationView_Refresh_mC5CA9D8FC44DF5BF11495F43504EE60C39875050(G_B39_0, L_165, L_166, __this, NULL);
+	}
+
+IL_03d2:
+	{
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1479>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1480>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1481>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_158 = V_3;
-		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_159 = (Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907*)il2cpp_codegen_object_new(Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907_il2cpp_TypeInfo_var);
-		Metin2CharacterData__ctor_m0A8C1BEA34BD9CF313B963265D9BF80B58AB5F5B(L_159, NULL);
-		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_160 = L_159;
-		int32_t L_161 = __this->___draftClass;
-		NullCheck(L_160);
-		L_160->___characterClass = L_161;
-		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_162 = L_160;
-		int32_t L_163 = __this->___draftGender;
-		NullCheck(L_162);
-		L_162->___gender = L_163;
-		Metin2FrontendController_ConfigureEditablePreview_mAFF2B00691D30991216B9E4DD8508AABD78F2485(__this, L_158, L_162, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1482>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1483>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_167 = V_3;
+		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_168 = (Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907*)il2cpp_codegen_object_new(Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907_il2cpp_TypeInfo_var);
+		Metin2CharacterData__ctor_m0A8C1BEA34BD9CF313B963265D9BF80B58AB5F5B(L_168, NULL);
+		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_169 = L_168;
+		int32_t L_170 = __this->___draftClass;
+		NullCheck(L_169);
+		L_169->___characterClass = L_170;
+		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_171 = L_169;
+		int32_t L_172 = __this->___draftGender;
+		NullCheck(L_171);
+		L_171->___gender = L_172;
+		Metin2FrontendController_ConfigureEditablePreview_mAFF2B00691D30991216B9E4DD8508AABD78F2485(__this, L_167, L_171, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1484>
 		return;
 	}
 }
-// Method Definition Index: 8387
+// Method Definition Index: 8392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableClassButton_m826C6BFA1799A0AE2A3E8905C7E6B41CB8A711D7 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_classPanel, int32_t ___1_characterClass, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18165,7 +18327,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCla
 		int32_t L_3 = ___1_characterClass;
 		NullCheck(L_2);
 		L_2->___characterClass = L_3;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1486>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1488>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___0_classPanel;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_5;
@@ -18176,24 +18338,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableCla
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1486>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1488>
 		return;
 	}
 
 IL_001e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1487>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1489>
 		U3CU3Ec__DisplayClass119_0_t8322594EAB7D5FDA8E9BB2A7064D2FD5EDC31F66* L_6 = V_0;
 		U3CU3Ec__DisplayClass119_0_t8322594EAB7D5FDA8E9BB2A7064D2FD5EDC31F66* L_7 = V_0;
 		NullCheck(L_7);
 		int32_t L_8 = L_7->___characterClass;
 		NullCheck(L_6);
 		L_6->___index = L_8;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1488>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1489>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1490>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1491>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1492>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1493>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1494>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = ___0_classPanel;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___ClassButtonNames;
@@ -18229,7 +18391,7 @@ IL_001e:
 IL_0058:
 	{
 		V_1 = G_B4_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1493>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1495>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_22 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_23;
@@ -18240,23 +18402,23 @@ IL_0058:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1493>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1495>
 		return;
 	}
 
 IL_0063:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1497>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1499>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_24 = V_1;
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_25 = (ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C*)il2cpp_codegen_object_new(ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C_il2cpp_TypeInfo_var);
 		ButtonClickedEvent__ctor_m2B38CD66BDA4E63A19DB233BFA32C828A3D5290D(L_25, NULL);
 		NullCheck(L_24);
 		Button_set_onClick_m4CD77BD99635400BA18692D591BEA79A7ECC66C3_inline(L_24, L_25, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1498>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1499>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1500>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1501>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1502>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1503>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1504>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_26 = V_1;
 		NullCheck(L_26);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_27;
@@ -18266,11 +18428,11 @@ IL_0063:
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_29, L_28, (intptr_t)((void*)U3CU3Ec__DisplayClass119_0_U3CBindEditableClassButtonU3Eb__1_mDFC149F88C85245AA91409E9145B1D020F1D4316_RuntimeMethod_var), NULL);
 		NullCheck(L_27);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_27, L_29, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1503>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1505>
 		return;
 	}
 }
-// Method Definition Index: 8388
+// Method Definition Index: 8393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ConfigureEditableCharacterRow_mF8255DB34E48A5DE03A550DC5B54EA417066988B (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___0_row, Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* ___1_character, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18310,13 +18472,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ConfigureEditab
 	memset((&G_B18_0), 0, sizeof(G_B18_0));
 	RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* G_B18_1 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1507>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1509>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_0 = ___0_row;
 		NullCheck(L_0);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1;
 		L_1 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_0, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
 		V_0 = L_1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1508>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1510>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_2 = ___0_row;
 		NullCheck(L_2);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
@@ -18343,7 +18505,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ConfigureEditab
 IL_0021:
 	{
 		V_1 = G_B2_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1509>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1511>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_8 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_9;
@@ -18354,11 +18516,11 @@ IL_0021:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1511>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1513>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_10 = V_1;
 		NullCheck(L_10);
 		Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(L_10, _stringLiteral15ED8F97061C211067D032ED7E6819AD5ECFB9E6, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1512>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1514>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_11 = V_1;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_12 = ___1_character;
 		NullCheck(L_12);
@@ -18369,7 +18531,7 @@ IL_0021:
 
 IL_0042:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1515>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1517>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_14 = ___0_row;
 		NullCheck(L_14);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15;
@@ -18378,7 +18540,7 @@ IL_0042:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_16;
 		L_16 = Metin2FrontendController_FindNamed_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_mBBD4A523AF4CB7C36C8BE1DEDEE17FD69B4BABBC(L_15, _stringLiteralC015ABEC138F3062B8232852FA5EDA0FF1727F11, Metin2FrontendController_FindNamed_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_mBBD4A523AF4CB7C36C8BE1DEDEE17FD69B4BABBC_RuntimeMethod_var);
 		V_2 = L_16;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1516>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1518>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_17 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_18;
@@ -18389,9 +18551,9 @@ IL_0042:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1518>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1519>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1520>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1521>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1522>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_19 = V_0;
 		String_t* L_20 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21;
@@ -18416,7 +18578,7 @@ IL_0042:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_28;
 		L_28 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_19, L_20, ((int32_t)11), 0, 3, L_21, L_26, L_27, (bool)1, NULL);
 		V_2 = L_28;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1521>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1523>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_29 = V_2;
 		NullCheck(L_29);
 		Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(L_29, _stringLiteralC015ABEC138F3062B8232852FA5EDA0FF1727F11, NULL);
@@ -18424,7 +18586,7 @@ IL_0042:
 
 IL_00c5:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1523>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1525>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_30 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_31 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___ClassNames;
@@ -18443,7 +18605,7 @@ IL_00c5:
 		L_39 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_35, _stringLiteralC87A6858A7F0AFC4CA21F6B0D01E87FE7691217E, L_38, NULL);
 		NullCheck(L_30);
 		VirtualActionInvoker1< String_t* >::Invoke(75, L_30, L_39);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1525>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1527>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_40 = ___0_row;
 		NullCheck(L_40);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_41;
@@ -18451,7 +18613,7 @@ IL_00c5:
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_42;
 		L_42 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_41, _stringLiteralEDAEB90A30BE5BA416AF0822BA487494BE9F344C, NULL);
 		V_3 = L_42;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1526>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1528>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_43 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_44;
@@ -18462,8 +18624,8 @@ IL_00c5:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1528>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1529>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1530>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1531>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_45 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_46;
 		memset((&L_46), 0, sizeof(L_46));
@@ -18483,7 +18645,7 @@ IL_00c5:
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_51;
 		L_51 = Metin2FrontendController_CreateRect_mFDC37191127650C06DC4E7E4576F7DEAB0653997(__this, L_45, _stringLiteralEDAEB90A30BE5BA416AF0822BA487494BE9F344C, L_46, L_47, L_48, L_49, L_50, NULL);
 		V_3 = L_51;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1530>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1532>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_52 = V_3;
 		NullCheck(L_52);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_53;
@@ -18491,20 +18653,20 @@ IL_00c5:
 		NullCheck(L_53);
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_54;
 		L_54 = GameObject_AddComponent_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_mF832D1CFB763BE172F50826618A3D458EE451B43(L_53, GameObject_AddComponent_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_mF832D1CFB763BE172F50826618A3D458EE451B43_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1531>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1533>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_55 = L_54;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_56;
 		L_56 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		NullCheck(L_55);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_55, L_56);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1532>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1534>
 		NullCheck(L_55);
 		VirtualActionInvoker1< bool >::Invoke(25, L_55, (bool)0);
 	}
 
 IL_017a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1534>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1536>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_57 = V_3;
 		NullCheck(L_57);
 		TextU5BU5D_t1D476A037C4542F053D17ADAFA2723F311F9A353* L_58;
@@ -18516,14 +18678,14 @@ IL_017a:
 
 IL_0188:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1534>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1536>
 		TextU5BU5D_t1D476A037C4542F053D17ADAFA2723F311F9A353* L_59 = V_5;
 		int32_t L_60 = V_6;
 		NullCheck(L_59);
 		int32_t L_61 = L_60;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_62 = (L_59)->GetAt(static_cast<il2cpp_array_size_t>(L_61));
 		V_7 = L_62;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1535>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1537>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_63 = V_7;
 		NullCheck(L_63);
 		String_t* L_64;
@@ -18536,7 +18698,7 @@ IL_0188:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1535>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1537>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_66 = V_7;
 		NullCheck(L_66);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_67;
@@ -18553,7 +18715,7 @@ IL_01af:
 
 IL_01b5:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1534>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1536>
 		int32_t L_69 = V_6;
 		TextU5BU5D_t1D476A037C4542F053D17ADAFA2723F311F9A353* L_70 = V_5;
 		NullCheck(L_70);
@@ -18563,7 +18725,7 @@ IL_01b5:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1537>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1539>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_71 = V_3;
 		NullCheck(L_71);
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_72;
@@ -18589,11 +18751,11 @@ IL_01b5:
 
 IL_01d2:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1538>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1540>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_77 = G_B15_0;
 		NullCheck(L_77);
 		VirtualActionInvoker1< bool >::Invoke(25, L_77, (bool)0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1539>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1541>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_78 = L_77;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_79 = ___1_character;
 		NullCheck(L_79);
@@ -18602,7 +18764,7 @@ IL_01d2:
 		L_81 = Metin2FrontendController_GetClassPortrait_m1419D5734D566E5EFAAFAAC84913EC85B2643029(__this, L_80, NULL);
 		NullCheck(L_78);
 		RawImage_set_texture_mC016318C95CC17A826D57DD219DBCB6DFD295C02(L_78, L_81, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1540>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1542>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_82 = L_78;
 		NullCheck(L_82);
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_83;
@@ -18638,11 +18800,11 @@ IL_0219:
 	{
 		NullCheck(G_B18_1);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, G_B18_1, G_B18_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1541>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1543>
 		return;
 	}
 }
-// Method Definition Index: 8389
+// Method Definition Index: 8394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableLoading_mDA51402248C177E766D918AA369E52499D185378 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_root, Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* ___1_character, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18697,7 +18859,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindEditableLoa
 	Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* G_B20_5 = NULL;
 	Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* G_B20_6 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1545>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1547>
 		Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499FDA8840984F231BA1B* L_0 = __this->___config;
 		NullCheck(L_0);
 		Texture2DU5BU5D_t05332F1E3F7D4493E304C702201F9BE4F9236191* L_1 = L_0->___loadingBackgrounds;
@@ -18723,13 +18885,13 @@ IL_0010:
 IL_001d:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1546>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1548>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = ___0_root;
 		NullCheck(L_4);
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_5;
 		L_5 = Component_GetComponent_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_m56775E1085C53732A0C2D919F000176C7BC11C3D(L_4, Component_GetComponent_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_m56775E1085C53732A0C2D919F000176C7BC11C3D_RuntimeMethod_var);
 		V_1 = L_5;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1547>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1549>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_6 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_7;
@@ -18760,7 +18922,7 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1549>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1551>
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_12 = ___1_character;
 		NullCheck(L_12);
 		int32_t L_13 = L_12->___characterClass;
@@ -18768,7 +18930,7 @@ IL_001d:
 		int32_t L_15;
 		L_15 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_13, 0, ((int32_t)il2cpp_codegen_subtract(L_14, 1)), NULL);
 		V_6 = L_15;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1550>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1552>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_16 = V_1;
 		Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499FDA8840984F231BA1B* L_17 = __this->___config;
 		NullCheck(L_17);
@@ -18783,13 +18945,13 @@ IL_001d:
 
 IL_0065:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1552>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1554>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_23;
 		L_23 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_22, _stringLiteral0DB3A0E060278E90A10E2691E1614CAA314F9879, NULL);
 		V_2 = L_23;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1553>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1555>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_24 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_25;
@@ -18818,7 +18980,7 @@ IL_0081:
 IL_0087:
 	{
 		V_3 = G_B10_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1554>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1556>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_29 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_30;
@@ -18841,7 +19003,7 @@ IL_0087:
 IL_009e:
 	{
 		V_4 = G_B12_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1555>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1557>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_34 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_35;
@@ -18852,9 +19014,9 @@ IL_009e:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1557>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1558>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1559>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1560>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1561>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_36 = ___0_root;
 		NullCheck(L_36);
 		TextU5BU5D_t1D476A037C4542F053D17ADAFA2723F311F9A353* L_37;
@@ -18892,7 +19054,7 @@ IL_00d0:
 
 IL_00d7:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1561>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1563>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_44 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_45;
@@ -18913,8 +19075,8 @@ IL_00d7:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1563>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1564>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1565>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1566>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_48 = V_2;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_49;
 		memset((&L_49), 0, sizeof(L_49));
@@ -18928,7 +19090,7 @@ IL_00d7:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_52;
 		L_52 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_48, _stringLiteralE2D74303FDBC04C1C02E4C68FAE0993DB296D9FE, ((int32_t)13), 0, 5, L_49, L_50, L_51, (bool)1, NULL);
 		V_4 = L_52;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1565>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1567>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_53 = V_4;
 		NullCheck(L_53);
 		Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(L_53, _stringLiteralAA1B2ACB26DEC577FFB30007B59E8929CB866B3E, NULL);
@@ -18936,13 +19098,13 @@ IL_00d7:
 
 IL_013b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1567>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1569>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_54 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_55;
 		L_55 = Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16(L_54, _stringLiteralFE22F621636DD89B80E18ACB657C3B01B69EB436, NULL);
 		V_5 = L_55;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1568>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1570>
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_56 = ___1_character;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_57 = V_4;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_58 = V_5;
@@ -18989,11 +19151,11 @@ IL_0156:
 		NullCheck(G_B21_6);
 		G_B21_6->___loadingRoutine = L_63;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B21_6->___loadingRoutine), (void*)L_63);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1569>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1571>
 		return;
 	}
 }
-// Method Definition Index: 8390
+// Method Definition Index: 8395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ConfigureEditablePreview_mAFF2B00691D30991216B9E4DD8508AABD78F2485 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_previewRect, Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* ___1_character, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19025,7 +19187,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ConfigureEditab
 	Metin2CharacterPreview_tFBADEF0E9B2C1B8CD89D79E4CD23907804BD85EA* G_B13_0 = NULL;
 	Metin2CharacterPreview_tFBADEF0E9B2C1B8CD89D79E4CD23907804BD85EA* G_B12_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1573>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1575>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_previewRect;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -19036,19 +19198,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_ConfigureEditab
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1573>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1575>
 		return;
 	}
 
 IL_000a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1574>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1576>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = ___0_previewRect;
 		NullCheck(L_2);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_3;
 		L_3 = Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79(L_2, Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
 		V_0 = L_3;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1575>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1577>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_4 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_5;
@@ -19059,7 +19221,7 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1575>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1577>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_6 = V_0;
 		NullCheck(L_6);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_6, (bool)0, NULL);
@@ -19067,7 +19229,7 @@ IL_000a:
 
 IL_0021:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1576>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1578>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = ___0_previewRect;
 		NullCheck(L_7);
 		TextU5BU5D_t1D476A037C4542F053D17ADAFA2723F311F9A353* L_8;
@@ -19079,14 +19241,14 @@ IL_0021:
 
 IL_002e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1576>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1578>
 		TextU5BU5D_t1D476A037C4542F053D17ADAFA2723F311F9A353* L_9 = V_3;
 		int32_t L_10 = V_4;
 		NullCheck(L_9);
 		int32_t L_11 = L_10;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
 		V_5 = L_12;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1577>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1579>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_13 = V_5;
 		NullCheck(L_13);
 		String_t* L_14;
@@ -19100,7 +19262,7 @@ IL_002e:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1577>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1579>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_16 = V_5;
 		NullCheck(L_16);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17;
@@ -19117,7 +19279,7 @@ IL_0054:
 
 IL_005a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1576>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1578>
 		int32_t L_19 = V_4;
 		TextU5BU5D_t1D476A037C4542F053D17ADAFA2723F311F9A353* L_20 = V_3;
 		NullCheck(L_20);
@@ -19127,13 +19289,13 @@ IL_005a:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1578>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1580>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_21 = ___0_previewRect;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_22;
 		L_22 = Metin2FrontendController_FindNamed_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_mFE1836A0403DB9438DF248045B89915614018288(L_21, _stringLiteral4BB3A071A233DBBB70B4F972DE2F820B7F7FCA63, Metin2FrontendController_FindNamed_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_mFE1836A0403DB9438DF248045B89915614018288_RuntimeMethod_var);
 		V_1 = L_22;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1579>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1581>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_23 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_24;
@@ -19144,7 +19306,7 @@ IL_005a:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1581>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1583>
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_25 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)2);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_26 = L_25;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_27 = { reinterpret_cast<intptr_t> (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_0_0_0_var) };
@@ -19163,51 +19325,51 @@ IL_005a:
 		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(1), (Type_t*)L_31);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_32 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
 		GameObject__ctor_m721D643351E55308EA4F5F41B67D5446D11C61F0(L_32, _stringLiteral4BB3A071A233DBBB70B4F972DE2F820B7F7FCA63, L_29, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1582>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1584>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_33 = L_32;
 		NullCheck(L_33);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_34;
 		L_34 = GameObject_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m1592DCB5AA07291F73A76006F0913A64DFB8A9C4(L_33, GameObject_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m1592DCB5AA07291F73A76006F0913A64DFB8A9C4_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1583>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1585>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_35 = L_34;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_36 = ___0_previewRect;
 		NullCheck(L_35);
 		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_35, L_36, (bool)0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1584>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1586>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_37 = L_35;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_38;
 		L_38 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_37);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_37, L_38, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1585>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1587>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_39 = L_37;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_40;
 		L_40 = Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline(NULL);
 		NullCheck(L_39);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_39, L_40, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1586>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1588>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_41 = L_39;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_42;
 		memset((&L_42), 0, sizeof(L_42));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_42), (0.5f), (0.5f), NULL);
 		NullCheck(L_41);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_41, L_42, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1587>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1589>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_43 = L_41;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_44;
 		L_44 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_43);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_43, L_44, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1588>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1590>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_45 = L_43;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_46;
 		L_46 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_45);
 		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_45, L_46, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1589>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1591>
 		NullCheck(L_45);
 		Transform_SetAsFirstSibling_mBE0D0E76099F829466DC2FBD71ACFCF3C8EC03BD(L_45, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1590>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1592>
 		NullCheck(L_33);
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_47;
 		L_47 = GameObject_GetComponent_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_m51636C7F3481A344AA96C18C0C1471F72CEE7A3E(L_33, GameObject_GetComponent_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_m51636C7F3481A344AA96C18C0C1471F72CEE7A3E_RuntimeMethod_var);
@@ -19216,12 +19378,12 @@ IL_005a:
 
 IL_00fd:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1592>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1594>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_48 = V_1;
 		NullCheck(L_48);
 		VirtualActionInvoker1< bool >::Invoke(25, L_48, (bool)0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1593>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1594>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1595>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1596>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_49 = ___0_previewRect;
 		NullCheck(L_49);
 		Metin2CharacterPreview_tFBADEF0E9B2C1B8CD89D79E4CD23907804BD85EA* L_50;
@@ -19248,12 +19410,12 @@ IL_00fd:
 IL_0119:
 	{
 		V_2 = G_B13_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1595>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1597>
 		Metin2CharacterPreview_tFBADEF0E9B2C1B8CD89D79E4CD23907804BD85EA* L_55 = V_2;
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_56 = V_1;
 		NullCheck(L_55);
 		Metin2CharacterPreview_Initialize_mF5D4EE4059F02796FB409ABE55FBEA883F2E2639(L_55, L_56, ((int32_t)768), (bool)0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1596>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1598>
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_57 = ___1_character;
 		if (L_57)
 		{
@@ -19261,7 +19423,7 @@ IL_0119:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1596>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1598>
 		Metin2CharacterPreview_tFBADEF0E9B2C1B8CD89D79E4CD23907804BD85EA* L_58 = V_2;
 		NullCheck(L_58);
 		Metin2CharacterPreview_Hide_mBBEF17488142D28C1EFEA20E336C011DD73A1CF9(L_58, NULL);
@@ -19270,7 +19432,7 @@ IL_0119:
 
 IL_0131:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1597>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1599>
 		Metin2CharacterPreview_tFBADEF0E9B2C1B8CD89D79E4CD23907804BD85EA* L_59 = V_2;
 		Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499FDA8840984F231BA1B* L_60 = __this->___config;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_61 = ___1_character;
@@ -19281,11 +19443,11 @@ IL_0131:
 		int32_t L_64 = L_63->___gender;
 		NullCheck(L_59);
 		Metin2CharacterPreview_Show_m2C7892F4B13F9F687D6BA65B80758A46D9723BD9(L_59, L_60, L_62, L_64, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1598>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1600>
 		return;
 	}
 }
-// Method Definition Index: 8391
+// Method Definition Index: 8396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_UpdateEditableStat_mC5AA27DFE39D198B8BB5F541D04699AF37064E89 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_panel, String_t* ___1_label, int32_t ___2_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19337,7 +19499,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_UpdateEditableS
 		NullCheck(L_1);
 		L_1->___label = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___label), (void*)L_2);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1602>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1604>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = ___0_panel;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_4;
@@ -19348,20 +19510,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_UpdateEditableS
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1602>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1604>
 		return;
 	}
 
 IL_0017:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1603>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1605>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = ___0_panel;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_6;
 		L_6 = Metin2FrontendController_DirectComponents_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_m3D89DD192A77EC6A03440A047F10F28716CFE27A(L_5, Metin2FrontendController_DirectComponents_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_m3D89DD192A77EC6A03440A047F10F28716CFE27A_RuntimeMethod_var);
 		V_1 = L_6;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1604>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1605>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1606>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1607>
 		U3CU3Ec__DisplayClass123_0_t76EA4EAD341BBC8258D35AB147430FB5310D8DE7* L_7 = V_0;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = ___0_panel;
 		U3CU3Ec__DisplayClass123_0_t76EA4EAD341BBC8258D35AB147430FB5310D8DE7* L_9 = V_0;
@@ -19397,7 +19559,7 @@ IL_004b:
 		NullCheck(G_B4_1);
 		G_B4_1->___labelText = G_B4_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B4_1->___labelText), (void*)G_B4_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1606>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1608>
 		U3CU3Ec__DisplayClass123_0_t76EA4EAD341BBC8258D35AB147430FB5310D8DE7* L_18 = V_0;
 		NullCheck(L_18);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_19 = L_18->___labelText;
@@ -19410,7 +19572,7 @@ IL_004b:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1606>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1608>
 		U3CU3Ec__DisplayClass123_0_t76EA4EAD341BBC8258D35AB147430FB5310D8DE7* L_21 = V_0;
 		NullCheck(L_21);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_22 = L_21->___labelText;
@@ -19425,7 +19587,7 @@ IL_004b:
 
 IL_0079:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1608>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1610>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26 = ___0_panel;
 		U3CU3Ec__DisplayClass123_0_t76EA4EAD341BBC8258D35AB147430FB5310D8DE7* L_27 = V_0;
 		NullCheck(L_27);
@@ -19436,7 +19598,7 @@ IL_0079:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_30;
 		L_30 = Metin2FrontendController_FindNamed_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_mBBD4A523AF4CB7C36C8BE1DEDEE17FD69B4BABBC(L_26, L_29, Metin2FrontendController_FindNamed_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_mBBD4A523AF4CB7C36C8BE1DEDEE17FD69B4BABBC_RuntimeMethod_var);
 		V_2 = L_30;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1609>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1611>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_31 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_32;
@@ -19462,7 +19624,7 @@ IL_0079:
 		U3CU3Ec__DisplayClass123_1_t2C0E3AB95CE9C341C269B71C63247F6207E82DD0* L_36 = (U3CU3Ec__DisplayClass123_1_t2C0E3AB95CE9C341C269B71C63247F6207E82DD0*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass123_1_t2C0E3AB95CE9C341C269B71C63247F6207E82DD0_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass123_1__ctor_m68BAB6B6BFEEF0DA0EFED67A6B523D699DA811CE(L_36, NULL);
 		V_5 = L_36;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1611>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1613>
 		U3CU3Ec__DisplayClass123_1_t2C0E3AB95CE9C341C269B71C63247F6207E82DD0* L_37 = V_5;
 		U3CU3Ec__DisplayClass123_0_t76EA4EAD341BBC8258D35AB147430FB5310D8DE7* L_38 = V_0;
 		NullCheck(L_38);
@@ -19475,11 +19637,11 @@ IL_0079:
 		L_41 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_40, NULL);
 		NullCheck(L_37);
 		L_37->___labelPosition = L_41;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1612>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1613>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1614>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1615>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1616>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1617>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1618>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_42 = V_1;
 		U3CU3Ec__DisplayClass123_0_t76EA4EAD341BBC8258D35AB147430FB5310D8DE7* L_43 = V_0;
 		Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB* L_44 = (Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB*)il2cpp_codegen_object_new(Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB_il2cpp_TypeInfo_var);
@@ -19499,7 +19661,7 @@ IL_0079:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_52;
 		L_52 = Enumerable_FirstOrDefault_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_m70799168DE18536BA212A7422B13B244E175FBD9(L_51, Enumerable_FirstOrDefault_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_m70799168DE18536BA212A7422B13B244E175FBD9_RuntimeMethod_var);
 		V_2 = L_52;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1617>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1619>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_53 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_54;
@@ -19510,7 +19672,7 @@ IL_0079:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1617>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1619>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_55 = V_2;
 		U3CU3Ec__DisplayClass123_0_t76EA4EAD341BBC8258D35AB147430FB5310D8DE7* L_56 = V_0;
 		NullCheck(L_56);
@@ -19523,7 +19685,7 @@ IL_0079:
 
 IL_0123:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1619>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1621>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_59 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_60;
@@ -19534,7 +19696,7 @@ IL_0123:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1619>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1621>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_61 = V_2;
 		String_t* L_62;
 		L_62 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___2_value), NULL);
@@ -19544,7 +19706,7 @@ IL_0123:
 
 IL_0139:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1621>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1623>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_63 = ___0_panel;
 		U3CU3Ec__DisplayClass123_0_t76EA4EAD341BBC8258D35AB147430FB5310D8DE7* L_64 = V_0;
 		NullCheck(L_64);
@@ -19578,7 +19740,7 @@ IL_0139:
 IL_0169:
 	{
 		V_3 = G_B14_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1622>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1624>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_74 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_75;
@@ -19605,7 +19767,7 @@ IL_0176:
 IL_0181:
 	{
 		V_4 = G_B17_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1623>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1625>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_78 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_79;
@@ -19616,7 +19778,7 @@ IL_0181:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1623>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1625>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_80 = V_4;
 		int32_t L_81 = ___2_value;
 		float L_82;
@@ -19630,11 +19792,11 @@ IL_0181:
 
 IL_01ab:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1624>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1626>
 		return;
 	}
 }
-// Method Definition Index: 8392
+// Method Definition Index: 8397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* Metin2FrontendController_FindOrNameDirectText_mF00D94F4677D0F63DB0C3F6AB18758794894A7D9 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_objectName, Func_2_t4FBE7A036B65681A6DEFB2A7657A80811EEECDEB* ___2_predicate, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19651,7 +19813,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E6
 	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* G_B4_0 = NULL;
 	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* G_B3_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1628>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1630>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_parent;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -19662,13 +19824,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E6
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1628>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1630>
 		return (Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62*)NULL;
 	}
 
 IL_000b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1629>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1631>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = ___0_parent;
 		String_t* L_3 = ___1_objectName;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
@@ -19696,7 +19858,7 @@ IL_000b:
 IL_0022:
 	{
 		V_0 = G_B4_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1630>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1632>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_10 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_11;
@@ -19707,7 +19869,7 @@ IL_0022:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1630>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1632>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_12 = V_0;
 		String_t* L_13 = ___1_objectName;
 		NullCheck(L_12);
@@ -19716,12 +19878,12 @@ IL_0022:
 
 IL_0033:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1631>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1633>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_14 = V_0;
 		return L_14;
 	}
 }
-// Method Definition Index: 8393
+// Method Definition Index: 8398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* Metin2FrontendController_GetClassPortrait_m1419D5734D566E5EFAAFAAC84913EC85B2643029 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_characterClass, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19735,7 +19897,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1636>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1638>
 		int32_t L_0 = ___0_characterClass;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = ((Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_StaticFields*)il2cpp_codegen_static_fields_for(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var))->___ClassPortraitResourcePaths;
@@ -19743,7 +19905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11
 		int32_t L_2;
 		L_2 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_0, 0, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_1)->max_length)), 1)), NULL);
 		V_0 = L_2;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1637>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1639>
 		Texture2DU5BU5D_t05332F1E3F7D4493E304C702201F9BE4F9236191* L_3 = __this->___classPortraits;
 		int32_t L_4 = V_0;
 		NullCheck(L_3);
@@ -19758,7 +19920,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1638>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1640>
 		Texture2DU5BU5D_t05332F1E3F7D4493E304C702201F9BE4F9236191* L_8 = __this->___classPortraits;
 		int32_t L_9 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
@@ -19776,7 +19938,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11
 
 IL_0035:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1639>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1641>
 		Texture2DU5BU5D_t05332F1E3F7D4493E304C702201F9BE4F9236191* L_15 = __this->___classPortraits;
 		int32_t L_16 = V_0;
 		NullCheck(L_15);
@@ -19785,7 +19947,7 @@ IL_0035:
 		return L_18;
 	}
 }
-// Method Definition Index: 8394
+// Method Definition Index: 8399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin2FrontendController_NormalizeTurkish_mF21C9EE1A6462352534EEAEB480080B5D528964C (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19809,10 +19971,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin2FrontendController_NormalizeT
 	String_t* G_B2_0 = NULL;
 	String_t* G_B1_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1644>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1645>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1646>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1647>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1648>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1649>
 		String_t* L_0 = ___0_value;
 		String_t* L_1 = L_0;
 		if (L_1)
@@ -19860,7 +20022,7 @@ IL_000a:
 		return L_12;
 	}
 }
-// Method Definition Index: 8395
+// Method Definition Index: 8400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetDirectText_mD2C502B047C5365BC4B1793442B59A05E2199956 (List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* ___0_texts, int32_t ___1_index, String_t* ___2_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19871,7 +20033,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetDirectText_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1652>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1654>
 		int32_t L_0 = ___1_index;
 		if ((((int32_t)L_0) < ((int32_t)0)))
 		{
@@ -19890,7 +20052,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetDirectText_m
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1652>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1654>
 		List_1_tF2BD894424997346355BE3D3F0A728DBF10DCF48* L_4 = ___0_texts;
 		int32_t L_5 = ___1_index;
 		NullCheck(L_4);
@@ -19903,11 +20065,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetDirectText_m
 
 IL_001a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1653>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1655>
 		return;
 	}
 }
-// Method Definition Index: 8398
+// Method Definition Index: 8403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* Metin2FrontendController_FindRect_mC9FFC583D7AC351E876E3AEB2F370AEEED755A16 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_root, String_t* ___1_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19921,7 +20083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 	int32_t V_1 = 0;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* V_2 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1677>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1679>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_root;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -19932,13 +20094,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1677>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1679>
 		return (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)NULL;
 	}
 
 IL_000b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1678>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1680>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = ___0_root;
 		NullCheck(L_2);
 		RectTransformU5BU5D_tD8879AA94435492C205ABBE1E530FFD24CE0393D* L_3;
@@ -19950,14 +20112,14 @@ IL_000b:
 
 IL_0017:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1678>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1680>
 		RectTransformU5BU5D_tD8879AA94435492C205ABBE1E530FFD24CE0393D* L_4 = V_0;
 		int32_t L_5 = V_1;
 		NullCheck(L_4);
 		int32_t L_6 = L_5;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
 		V_2 = L_7;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1679>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1681>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = V_2;
 		NullCheck(L_8);
 		String_t* L_9;
@@ -19971,7 +20133,7 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1679>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1681>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12 = V_2;
 		return L_12;
 	}
@@ -19984,7 +20146,7 @@ IL_002b:
 
 IL_002f:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1678>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1680>
 		int32_t L_14 = V_1;
 		RectTransformU5BU5D_tD8879AA94435492C205ABBE1E530FFD24CE0393D* L_15 = V_0;
 		NullCheck(L_15);
@@ -19994,11 +20156,11 @@ IL_002f:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1680>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1682>
 		return (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)NULL;
 	}
 }
-// Method Definition Index: 8399
+// Method Definition Index: 8404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* Metin2FrontendController_ButtonLabel_m222D4517B3381A11D3B93D69F89AFCA5CEF372C3 (Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___0_button, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20009,7 +20171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1685>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1687>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_0 = ___0_button;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -20032,7 +20194,7 @@ IL_000b:
 		return L_3;
 	}
 }
-// Method Definition Index: 8400
+// Method Definition Index: 8405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPlaceholder_m7A922B6F197B63D44042D5AB4EE1A9B54187FE5C (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_previewRect, String_t* ___1_label, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20044,7 +20206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPl
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1690>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1692>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_previewRect;
 		NullCheck(L_0);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
@@ -20052,17 +20214,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPl
 		NullCheck(L_1);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_2;
 		L_2 = GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0(L_1, GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1691>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1693>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_3 = L_2;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_4;
 		memset((&L_4), 0, sizeof(L_4));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_4), (0.0f), (0.0f), (0.0f), (0.159999996f), NULL);
 		NullCheck(L_3);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_3, L_4);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1692>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1694>
 		NullCheck(L_3);
 		VirtualActionInvoker1< bool >::Invoke(25, L_3, (bool)0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1693>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1695>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = ___0_previewRect;
 		NullCheck(L_5);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
@@ -20070,21 +20232,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPl
 		NullCheck(L_6);
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_7;
 		L_7 = GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4(L_6, GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1694>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1696>
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_8 = L_7;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_9;
 		memset((&L_9), 0, sizeof(L_9));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_9), (0.720000029f), (0.519999981f), (0.219999999f), (0.550000012f), NULL);
 		NullCheck(L_8);
 		Shadow_set_effectColor_mCCC5DB6B7D09C5DEE0C677DEB3B9B0C578F05AF1(L_8, L_9, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1695>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1697>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10;
 		memset((&L_10), 0, sizeof(L_10));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_10), (1.0f), (-1.0f), NULL);
 		NullCheck(L_8);
 		Shadow_set_effectDistance_m5E7B565C41CF2A8C84EC98319ACBF5C8E1FE47DA(L_8, L_10, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1696>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1697>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1698>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1699>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_11 = ___0_previewRect;
 		String_t* L_12 = ___1_label;
 		String_t* L_13;
@@ -20098,7 +20260,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPl
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_16), (0.899999976f), (0.779999971f), (0.519999981f), NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_17;
 		L_17 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_11, L_13, ((int32_t)14), 1, 4, L_14, L_15, L_16, (bool)0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1698>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1700>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_18 = L_17;
 		NullCheck(L_18);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_19;
@@ -20107,7 +20269,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPl
 		L_20 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_19);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_19, L_20, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1699>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1701>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_21 = L_18;
 		NullCheck(L_21);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22;
@@ -20116,7 +20278,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPl
 		L_23 = Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline(NULL);
 		NullCheck(L_22);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_22, L_23, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1700>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1702>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_24 = L_21;
 		NullCheck(L_24);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_25;
@@ -20126,7 +20288,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPl
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_26), (0.5f), (0.5f), NULL);
 		NullCheck(L_25);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_25, L_26, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1701>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1703>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_27 = L_24;
 		NullCheck(L_27);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_28;
@@ -20135,7 +20297,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPl
 		L_29 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_28);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_28, L_29, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1702>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1704>
 		NullCheck(L_27);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_30;
 		L_30 = Graphic_get_rectTransform_mF4752E8934267D630810E84CE02CDFB81EB1FD6D(L_27, NULL);
@@ -20143,11 +20305,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreatePreviewPl
 		L_31 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_30);
 		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_30, L_31, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1703>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1705>
 		return;
 	}
 }
-// Method Definition Index: 8401
+// Method Definition Index: 8406
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BuildEditableHierarchy_m1E134A768A363C2ACCB1AF304F362ED9703C6078 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20183,7 +20345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BuildEditableHi
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B6_0 = NULL;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B9_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1707>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1709>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
@@ -20205,20 +20367,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BuildEditableHi
 
 IL_0015:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1707>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1709>
 		return;
 	}
 
 IL_0016:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1709>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1711>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
 		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_3);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
 		L_4 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_3, _stringLiteral26EFCC1FA70729711FCD43F88FFA7EA24C3218F5, NULL);
 		V_0 = L_4;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1710>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1712>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -20245,7 +20407,7 @@ IL_0033:
 IL_003e:
 	{
 		V_1 = G_B6_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1711>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1713>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_10;
@@ -20272,7 +20434,7 @@ IL_004b:
 IL_0056:
 	{
 		V_2 = G_B9_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1712>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1714>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_14;
@@ -20283,7 +20445,7 @@ IL_0056:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1712>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1714>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = V_2;
 		NullCheck(L_15);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16;
@@ -20294,7 +20456,7 @@ IL_0056:
 
 IL_006b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1713>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1715>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_18;
@@ -20305,7 +20467,7 @@ IL_006b:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1713>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1715>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19 = V_1;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
 		L_20 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
@@ -20315,7 +20477,7 @@ IL_006b:
 
 IL_0081:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1714>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1716>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_22;
@@ -20326,7 +20488,7 @@ IL_0081:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1714>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1716>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23 = V_0;
 		NullCheck(L_23);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_24;
@@ -20337,37 +20499,37 @@ IL_0081:
 
 IL_0095:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1716>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1718>
 		__this->___authoringLayout = (bool)1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1717>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1719>
 		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_25;
 		L_25 = Resources_GetBuiltinResource_TisFont_tC95270EA3198038970422D78B74A7F2E218A96B6_m3B4545F25A016D36D9AE93723A3449804A127D73(_stringLiteral91EABC919E48AAD7331BDBE21DBB8D4C623A4A25, Resources_GetBuiltinResource_TisFont_tC95270EA3198038970422D78B74A7F2E218A96B6_m3B4545F25A016D36D9AE93723A3449804A127D73_RuntimeMethod_var);
 		__this->___uiFont = L_25;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___uiFont), (void*)L_25);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1718>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1720>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_26 = (Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39*)il2cpp_codegen_object_new(Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39_il2cpp_TypeInfo_var);
 		Metin2FrontendSaveData__ctor_mF19913D839DC7E74FDF017F88204AF5098D7140B(L_26, NULL);
 		__this->___saveData = L_26;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___saveData), (void*)L_26);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1719>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1721>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_27 = __this->___saveData;
 		NullCheck(L_27);
 		Metin2FrontendSaveData_EnsureSlots_m31489443D2034033CD523085623FE0B6AC7E7D36(L_27, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1720>
-		__this->___createSlot = 1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1721>
-		__this->___draftEmpire = 1;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1722>
-		__this->___draftClass = 0;
+		__this->___createSlot = 1;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1723>
-		__this->___draftGender = 0;
+		__this->___draftEmpire = 1;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1724>
+		__this->___draftClass = 0;
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1725>
+		__this->___draftGender = 0;
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1726>
 		String_t* L_28 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		__this->___draftName = L_28;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___draftName), (void*)L_28);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1726>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1728>
 		Metin2FrontendController_CreateCanvas_m14128FC399B107F907F449F981258F3750D091E7(__this, _stringLiteral26EFCC1FA70729711FCD43F88FFA7EA24C3218F5, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1727>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1729>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_29 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_30;
@@ -20378,7 +20540,7 @@ IL_0095:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1727>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1729>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31 = V_1;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32;
 		L_32 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
@@ -20391,35 +20553,33 @@ IL_0095:
 
 IL_0114:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1729>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1731>
 		List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B* L_34 = (List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B*)il2cpp_codegen_object_new(List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B_il2cpp_TypeInfo_var);
 		List_1__ctor_m7EA27CAC733DD95AC0AFB56293AECABB0EA34475(L_34, List_1__ctor_m7EA27CAC733DD95AC0AFB56293AECABB0EA34475_RuntimeMethod_var);
 		V_3 = L_34;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1730>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1732>
 		Metin2FrontendController_ShowLogin_mA252C27CB0F9ED6579455BE8D234E635BAC655D4(__this, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1731>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1733>
 		List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B* L_35 = V_3;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_36 = __this->___screenRoot;
 		NullCheck(L_35);
 		List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_inline(L_35, L_36, List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1733>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1735>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_37 = __this->___saveData;
 		NullCheck(L_37);
 		L_37->___accountId = _stringLiteralB0BFC5EA53FA6CBF7A453360C81412BF699A6FF1;
 		Il2CppCodeGenWriteBarrier((void**)(&L_37->___accountId), (void*)_stringLiteralB0BFC5EA53FA6CBF7A453360C81412BF699A6FF1);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1734>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1736>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_38 = __this->___saveData;
 		NullCheck(L_38);
 		L_38->___empire = 1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1735>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1737>
 		Metin2FrontendController_ShowEmpireSelection_m938A7AA75BF0E96857C98893460067050B70F5D0(__this, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1736>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1738>
 		List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B* L_39 = V_3;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_40 = __this->___screenRoot;
 		NullCheck(L_39);
 		List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_inline(L_39, L_40, List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1738>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1739>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1740>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1741>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1742>
@@ -20429,6 +20589,8 @@ IL_0114:
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1746>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1747>
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1748>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1749>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1750>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_41 = __this->___saveData;
 		NullCheck(L_41);
 		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_42 = L_41->___characters;
@@ -20461,23 +20623,23 @@ IL_0114:
 		L_51->___dexterity = 3;
 		NullCheck(L_42);
 		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(0), (Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907*)L_51);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1749>
-		__this->___selectedSlot = 0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1750>
-		Metin2FrontendController_ShowCharacterSelection_mF4233E1346256EA0E016870F833B9DA35FED56E3(__this, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1751>
+		__this->___selectedSlot = 0;
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1752>
+		Metin2FrontendController_ShowCharacterSelection_mF4233E1346256EA0E016870F833B9DA35FED56E3(__this, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1753>
 		List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B* L_52 = V_3;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_53 = __this->___screenRoot;
 		NullCheck(L_52);
 		List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_inline(L_52, L_53, List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1753>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1755>
 		Metin2FrontendController_ShowCharacterCreation_m3D0A7815CEFA1036EE7E9F8C4ABA69ACDB6626FF(__this, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1754>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1756>
 		List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B* L_54 = V_3;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_55 = __this->___screenRoot;
 		NullCheck(L_54);
 		List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_inline(L_54, L_55, List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1755>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1757>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_56 = __this->___saveData;
 		NullCheck(L_56);
 		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_57 = L_56->___characters;
@@ -20485,19 +20647,19 @@ IL_0114:
 		int32_t L_58 = 0;
 		Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* L_59 = (L_57)->GetAt(static_cast<il2cpp_array_size_t>(L_58));
 		Metin2FrontendController_ShowLoading_mE20FA2AAE4CC2F4C89EA9E940B547DBD36DCE89D(__this, L_59, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1756>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1758>
 		List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B* L_60 = V_3;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_61 = __this->___screenRoot;
 		NullCheck(L_60);
 		List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_inline(L_60, L_61, List_1_Add_m1B3281E84BCDC45DAA2A744E167AC2065A753F0E_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1758>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1760>
 		V_4 = 0;
 		goto IL_0214;
 	}
 
 IL_01f7:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1759>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1761>
 		List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B* L_62 = V_3;
 		int32_t L_63 = V_4;
 		NullCheck(L_62);
@@ -20509,14 +20671,14 @@ IL_01f7:
 		int32_t L_66 = V_4;
 		NullCheck(L_65);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_65, (bool)((((int32_t)L_66) == ((int32_t)0))? 1 : 0), NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1758>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1760>
 		int32_t L_67 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_67, 1));
 	}
 
 IL_0214:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1758>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1760>
 		int32_t L_68 = V_4;
 		List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B* L_69 = V_3;
 		NullCheck(L_69);
@@ -20528,18 +20690,18 @@ IL_0214:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1761>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1763>
 		__this->___canvas = (Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___canvas), (void*)(Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26*)NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1762>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1764>
 		__this->___screenRoot = (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___screenRoot), (void*)(RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1763>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1765>
 		__this->___authoringLayout = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1764>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1766>
 		__this->___saveData = (Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___saveData), (void*)(Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39*)NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1765>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1767>
 		List_1_t5ED555E220A2C0CA4F1CC393401AF0D7BA5B456B* L_71 = V_3;
 		NullCheck(L_71);
 		int32_t L_72;
@@ -20551,11 +20713,11 @@ IL_0214:
 		L_74 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral42BF2BCEABE93F4E7D261A4D0CAC2F726A9C1D5B, L_73, _stringLiteral9B3344535FF6F353EB333E0285283A9703ED485F, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m06155ED25645EBBC06B4C8F05235EF41B1489C7E(L_74, __this, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1766>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1768>
 		return;
 	}
 }
-// Method Definition Index: 8402
+// Method Definition Index: 8407
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_LoadGame_mCC12998B32546967390175AF0B140EFCE8C8AE02 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin2CharacterData_tDB16803E958F7636DF73FCD6939FB59BF59D1907* ___0_character, Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___1_status, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___2_fill, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___3_footer, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20594,7 +20756,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Metin2FrontendController_LoadG
 		return L_8;
 	}
 }
-// Method Definition Index: 8403
+// Method Definition Index: 8408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetProgress_m0DBB96971024FFD2F848F40837061F9D76EE6199 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_fill, float ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20604,7 +20766,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetProgress_m0D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1942>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1953>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_fill;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -20615,13 +20777,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetProgress_m0D
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1942>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1953>
 		return;
 	}
 
 IL_000a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1943>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1954>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = ___0_fill;
 		float L_3 = ___1_value;
 		float L_4;
@@ -20631,11 +20793,11 @@ IL_000a:
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_5), L_4, (1.0f), NULL);
 		NullCheck(L_2);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_2, L_5, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1944>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1955>
 		return;
 	}
 }
-// Method Definition Index: 8404
+// Method Definition Index: 8409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetLoadingStatus_mD02018F08DDDCA40C445D502E718F8100051BFA0 (Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___0_status, String_t* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20646,7 +20808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetLoadingStatu
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1948>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1959>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = ___0_status;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -20657,7 +20819,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetLoadingStatu
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1948>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1959>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_2 = ___0_status;
 		String_t* L_3 = ___1_value;
 		NullCheck(L_2);
@@ -20666,7 +20828,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_SetLoadingStatu
 
 IL_0010:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1949>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1960>
 		String_t* L_4 = ___1_value;
 		bool L_5;
 		L_5 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_4, NULL);
@@ -20686,7 +20848,7 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1949>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1960>
 		String_t* L_8 = ___1_value;
 		il2cpp_codegen_runtime_class_init_inline(Metin3TravelLoading_tE1A64E341044E0D8835ABE4A9FDF387CF6115393_il2cpp_TypeInfo_var);
 		Metin3TravelLoading_Status_mF25EF16837CAE07C6AD419AC3C27D025D00CD4C0(L_8, NULL);
@@ -20694,11 +20856,11 @@ IL_0010:
 
 IL_0029:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1950>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1961>
 		return;
 	}
 }
-// Method Definition Index: 8405
+// Method Definition Index: 8410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_LoadFailed_mC0E033AC75039003CC45707873CD5D1BA27EC38C (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___0_status, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20713,7 +20875,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_LoadFailed_mC0E
 	}
 	String_t* G_B4_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1954>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1965>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = ___0_status;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -20757,16 +20919,16 @@ IL_0023:
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_7, __this, (intptr_t)((void*)Metin2FrontendController_ShowCharacterSelection_mF4233E1346256EA0E016870F833B9DA35FED56E3_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Metin3TravelLoading_tE1A64E341044E0D8835ABE4A9FDF387CF6115393_il2cpp_TypeInfo_var);
 		Metin3TravelLoading_Fail_m42725BC500CE4CC94FAFE85D239CC0DDAC95B792(G_B4_0, L_7, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1955>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1966>
 		return;
 	}
 }
-// Method Definition Index: 8406
+// Method Definition Index: 8411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateInfoRow_m0C9E256A036A5244C40EE7AF4A2DC77D783FA91B (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_panel, String_t* ___1_label, String_t* ___2_value, float ___3_y, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1959>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1960>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1970>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1971>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_panel;
 		String_t* L_1 = ___1_label;
 		float L_2 = ___3_y;
@@ -20781,8 +20943,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateInfoRow_m
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_5), (0.769999981f), (0.720000029f), (0.639999986f), NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_6;
 		L_6 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_0, L_1, ((int32_t)14), 1, 3, L_3, L_4, L_5, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1961>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1962>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1972>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1973>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = ___0_panel;
 		String_t* L_8 = ___2_value;
 		float L_9 = ___3_y;
@@ -20796,16 +20958,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateInfoRow_m
 		L_12 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_13;
 		L_13 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_7, L_8, ((int32_t)15), 0, 5, L_10, L_11, L_12, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1963>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1974>
 		return;
 	}
 }
-// Method Definition Index: 8407
+// Method Definition Index: 8412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCompactInfo_m24CB05735C39B708AEBC0F2BF2D2E3E2470D4EF2 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_panel, String_t* ___1_label, String_t* ___2_value, float ___3_x, float ___4_width, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1967>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1968>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1978>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1979>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_panel;
 		String_t* L_1 = ___1_label;
 		float L_2 = ___3_x;
@@ -20821,8 +20983,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCompactIn
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_6), (0.769999981f), (0.720000029f), (0.639999986f), NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_7;
 		L_7 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_0, L_1, ((int32_t)10), 1, 3, L_3, L_5, L_6, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1969>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1970>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1980>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1981>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = ___0_panel;
 		String_t* L_9 = ___2_value;
 		float L_10 = ___3_x;
@@ -20837,11 +20999,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCompactIn
 		L_14 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_15;
 		L_15 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_8, L_9, ((int32_t)13), 1, 3, L_11, L_13, L_14, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1971>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1982>
 		return;
 	}
 }
-// Method Definition Index: 8408
+// Method Definition Index: 8413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4BB3AF5168BFE6AAFCDDA53AF2DA9F562BA5B4 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_panel, String_t* ___1_label, int32_t ___2_value, float ___3_y, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___4_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20853,8 +21015,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 	}
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1975>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1976>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1986>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1987>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_panel;
 		String_t* L_1 = ___1_label;
 		float L_2 = ___3_y;
@@ -20869,7 +21031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_5), (0.800000012f), (0.769999981f), (0.699999988f), NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_6;
 		L_6 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_0, L_1, ((int32_t)13), 1, 3, L_3, L_4, L_5, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1977>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1988>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = ___0_panel;
 		String_t* L_8 = ___1_label;
 		String_t* L_9;
@@ -20887,7 +21049,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_14;
 		L_14 = Metin2FrontendController_CreateImage_mB6F9B28FBFC88F80DA82F2E3F1117260E6CD6545(__this, L_7, L_9, (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL, L_11, L_12, L_13, NULL);
 		V_0 = L_14;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1978>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1989>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_15 = V_0;
 		NullCheck(L_15);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16;
@@ -20899,7 +21061,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_19 = ___4_color;
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_20;
 		L_20 = Metin2FrontendController_CreateImage_mB6F9B28FBFC88F80DA82F2E3F1117260E6CD6545(__this, L_16, _stringLiteralA87494629332443BCB190D1BE4733B86174C509D, (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL, L_17, L_18, L_19, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1979>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1990>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_21 = L_20;
 		NullCheck(L_21);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22;
@@ -20908,7 +21070,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 		L_23 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_22);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_22, L_23, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1980>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1991>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_24 = L_21;
 		NullCheck(L_24);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_25;
@@ -20921,7 +21083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_28), L_27, (1.0f), NULL);
 		NullCheck(L_25);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_25, L_28, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1981>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1992>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_29 = L_24;
 		NullCheck(L_29);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_30;
@@ -20931,7 +21093,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_31), (0.0f), (0.5f), NULL);
 		NullCheck(L_30);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_30, L_31, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1982>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1993>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_32 = L_29;
 		NullCheck(L_32);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_33;
@@ -20940,7 +21102,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 		L_34 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_33);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_33, L_34, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1983>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1994>
 		NullCheck(L_32);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_35;
 		L_35 = Graphic_get_rectTransform_mF4752E8934267D630810E84CE02CDFB81EB1FD6D(L_32, NULL);
@@ -20948,8 +21110,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 		L_36 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_35);
 		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_35, L_36, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1984>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1985>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1995>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1996>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_37 = ___0_panel;
 		String_t* L_38;
 		L_38 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___2_value), NULL);
@@ -20964,11 +21126,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStat_m0D4
 		L_42 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_43;
 		L_43 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_37, L_38, ((int32_t)13), 1, 5, L_40, L_41, L_42, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1986>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1997>
 		return;
 	}
 }
-// Method Definition Index: 8409
+// Method Definition Index: 8414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacterStat_mB31A30FB6D8793071B8339BE268A1F24D5B241F7 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_panel, String_t* ___1_label, int32_t ___2_value, float ___3_y, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___4_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20980,8 +21142,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 	}
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1990>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1991>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2001>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2002>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_panel;
 		String_t* L_1 = ___1_label;
 		float L_2 = ___3_y;
@@ -20996,8 +21158,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_5), (0.800000012f), (0.769999981f), (0.699999988f), NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_6;
 		L_6 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_0, L_1, ((int32_t)12), 1, 3, L_3, L_4, L_5, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1992>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1993>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2003>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2004>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = ___0_panel;
 		String_t* L_8 = ___1_label;
 		String_t* L_9;
@@ -21015,7 +21177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_14;
 		L_14 = Metin2FrontendController_CreateImage_mB6F9B28FBFC88F80DA82F2E3F1117260E6CD6545(__this, L_7, L_9, (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL, L_11, L_12, L_13, NULL);
 		V_0 = L_14;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1994>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2005>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_15 = V_0;
 		NullCheck(L_15);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16;
@@ -21027,7 +21189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_19 = ___4_color;
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_20;
 		L_20 = Metin2FrontendController_CreateImage_mB6F9B28FBFC88F80DA82F2E3F1117260E6CD6545(__this, L_16, _stringLiteralA87494629332443BCB190D1BE4733B86174C509D, (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL, L_17, L_18, L_19, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1995>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2006>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_21 = L_20;
 		NullCheck(L_21);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22;
@@ -21036,7 +21198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 		L_23 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_22);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_22, L_23, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1996>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2007>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_24 = L_21;
 		NullCheck(L_24);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_25;
@@ -21049,7 +21211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_28), L_27, (1.0f), NULL);
 		NullCheck(L_25);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_25, L_28, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1997>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2008>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_29 = L_24;
 		NullCheck(L_29);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_30;
@@ -21059,7 +21221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_31), (0.0f), (0.5f), NULL);
 		NullCheck(L_30);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_30, L_31, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1998>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2009>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_32 = L_29;
 		NullCheck(L_32);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_33;
@@ -21068,7 +21230,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 		L_34 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_33);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_33, L_34, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1999>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2010>
 		NullCheck(L_32);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_35;
 		L_35 = Graphic_get_rectTransform_mF4752E8934267D630810E84CE02CDFB81EB1FD6D(L_32, NULL);
@@ -21076,8 +21238,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 		L_36 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_35);
 		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_35, L_36, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2000>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2001>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2011>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2012>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_37 = ___0_panel;
 		String_t* L_38;
 		L_38 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___2_value), NULL);
@@ -21092,11 +21254,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateCharacter
 		L_42 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_43;
 		L_43 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_37, L_38, ((int32_t)12), 1, 5, L_40, L_41, L_42, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2002>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2013>
 		return;
 	}
 }
-// Method Definition Index: 8410
+// Method Definition Index: 8415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStatsStrip_m9CDF2AD304E919C252566263F7506CA3386BA892 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_root, int32_t ___1_vitality, int32_t ___2_intelligence, int32_t ___3_strength, int32_t ___4_dexterity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21112,8 +21274,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStatsStri
 	}
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* V_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2006>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2007>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2017>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2018>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_root;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -21127,43 +21289,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateStatsStri
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4;
 		L_4 = Metin2FrontendController_CreatePanel_mECE272F9A083F254310B22EFE6A30F990266A3AC(__this, L_0, _stringLiteralA02AF00F2A715EC741E86CDE29559DC722ACC006, L_1, L_2, L_3, NULL);
 		V_0 = L_4;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2008>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2019>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8_il2cpp_TypeInfo_var);
 		Metin2FrontendController_AnchorBottomLeft_mCFF3E4A0210B5B5D2281822710DE957C921344C5(L_5, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2009>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2020>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = V_0;
 		int32_t L_7 = ___1_vitality;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8;
 		memset((&L_8), 0, sizeof(L_8));
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_8), (0.699999988f), (0.140000001f), (0.100000001f), NULL);
 		Metin2FrontendController_CreateHorizontalStat_m77BFD01681D6395AFF4C98E8542D4A3585574B79(__this, L_6, _stringLiteral612C3797426144C3C776DE00617309EF6A458B06, L_7, (8.0f), L_8, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2010>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2021>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_9 = V_0;
 		int32_t L_10 = ___2_intelligence;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_11;
 		memset((&L_11), 0, sizeof(L_11));
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_11), (0.649999976f), (0.25999999f), (0.680000007f), NULL);
 		Metin2FrontendController_CreateHorizontalStat_m77BFD01681D6395AFF4C98E8542D4A3585574B79(__this, L_9, _stringLiteralA60A7D19D663BE1478FDFABB45399EBE07564C71, L_10, (247.0f), L_11, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2011>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2022>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12 = V_0;
 		int32_t L_13 = ___3_strength;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_14;
 		memset((&L_14), 0, sizeof(L_14));
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_14), (0.75f), (0.430000007f), (0.100000001f), NULL);
 		Metin2FrontendController_CreateHorizontalStat_m77BFD01681D6395AFF4C98E8542D4A3585574B79(__this, L_12, _stringLiteral8D44F9B76067C0BDF760057411E7BC5F7E15EC45, L_13, (486.0f), L_14, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2012>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2023>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15 = V_0;
 		int32_t L_16 = ___4_dexterity;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_17;
 		memset((&L_17), 0, sizeof(L_17));
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_17), (0.119999997f), (0.419999987f), (0.779999971f), NULL);
 		Metin2FrontendController_CreateHorizontalStat_m77BFD01681D6395AFF4C98E8542D4A3585574B79(__this, L_15, _stringLiteral6F12AE51113A5EF020C3217F1125DE715F8A48BA, L_16, (725.0f), L_17, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2013>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2024>
 		return;
 	}
 }
-// Method Definition Index: 8411
+// Method Definition Index: 8416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizontalStat_m77BFD01681D6395AFF4C98E8542D4A3585574B79 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_panel, String_t* ___1_label, int32_t ___2_value, float ___3_x, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___4_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21175,8 +21337,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 	}
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2017>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2018>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2028>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2029>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_panel;
 		String_t* L_1 = ___1_label;
 		float L_2 = ___3_x;
@@ -21191,8 +21353,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_5), (0.800000012f), (0.769999981f), (0.699999988f), NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_6;
 		L_6 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_0, L_1, ((int32_t)13), 1, 3, L_3, L_4, L_5, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2019>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2020>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2030>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2031>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = ___0_panel;
 		String_t* L_8 = ___1_label;
 		String_t* L_9;
@@ -21210,7 +21372,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_14;
 		L_14 = Metin2FrontendController_CreateImage_mB6F9B28FBFC88F80DA82F2E3F1117260E6CD6545(__this, L_7, L_9, (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL, L_11, L_12, L_13, NULL);
 		V_0 = L_14;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2021>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2032>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_15 = V_0;
 		NullCheck(L_15);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16;
@@ -21222,7 +21384,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_19 = ___4_color;
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_20;
 		L_20 = Metin2FrontendController_CreateImage_mB6F9B28FBFC88F80DA82F2E3F1117260E6CD6545(__this, L_16, _stringLiteralA87494629332443BCB190D1BE4733B86174C509D, (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL, L_17, L_18, L_19, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2022>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2033>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_21 = L_20;
 		NullCheck(L_21);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22;
@@ -21231,7 +21393,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 		L_23 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_22);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_22, L_23, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2023>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2034>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_24 = L_21;
 		NullCheck(L_24);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_25;
@@ -21244,7 +21406,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_28), L_27, (1.0f), NULL);
 		NullCheck(L_25);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_25, L_28, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2024>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2035>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_29 = L_24;
 		NullCheck(L_29);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_30;
@@ -21254,7 +21416,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_31), (0.0f), (0.5f), NULL);
 		NullCheck(L_30);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_30, L_31, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2025>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2036>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_32 = L_29;
 		NullCheck(L_32);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_33;
@@ -21263,7 +21425,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 		L_34 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_33);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_33, L_34, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2026>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2037>
 		NullCheck(L_32);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_35;
 		L_35 = Graphic_get_rectTransform_mF4752E8934267D630810E84CE02CDFB81EB1FD6D(L_32, NULL);
@@ -21271,8 +21433,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 		L_36 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_35);
 		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_35, L_36, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2027>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2028>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2038>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2039>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_37 = ___0_panel;
 		String_t* L_38;
 		L_38 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___2_value), NULL);
@@ -21287,15 +21449,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_CreateHorizonta
 		L_42 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_43;
 		L_43 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_37, L_38, ((int32_t)13), 1, 5, L_40, L_41, L_42, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2029>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2040>
 		return;
 	}
 }
-// Method Definition Index: 8412
+// Method Definition Index: 8417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* Metin2FrontendController_CreatePanel_mAA2B3D4D1117005F0E33D7304DA6879D350E129F (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_name, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_topLeft, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___3_size, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2033>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2044>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_parent;
 		String_t* L_1 = ___1_name;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___2_topLeft;
@@ -21308,7 +21470,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 		return L_5;
 	}
 }
-// Method Definition Index: 8413
+// Method Definition Index: 8418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* Metin2FrontendController_CreatePanel_mECE272F9A083F254310B22EFE6A30F990266A3AC (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_name, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_topLeft, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___3_size, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___4_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21323,8 +21485,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 	}
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* V_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2038>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2039>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2049>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2050>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_parent;
 		String_t* L_1 = ___1_name;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
@@ -21341,7 +21503,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7;
 		L_7 = Metin2FrontendController_CreateRect_mFDC37191127650C06DC4E7E4576F7DEAB0653997(__this, L_0, L_1, L_2, L_3, L_4, L_5, L_6, NULL);
 		V_0 = L_7;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2041>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2052>
 		Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499FDA8840984F231BA1B* L_8 = __this->___config;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_9;
@@ -21376,8 +21538,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2043>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2044>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2054>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2055>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17;
 		L_17 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
@@ -21392,35 +21554,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 		L_21 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22;
 		L_22 = Metin2FrontendController_CreateRect_mFDC37191127650C06DC4E7E4576F7DEAB0653997(__this, L_16, _stringLiteral244CECB3336F904FF889C66E7B60DC5DB264A642, L_17, L_18, L_19, L_20, L_21, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2045>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2056>
 		NullCheck(L_22);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_23;
 		L_23 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_22, NULL);
 		NullCheck(L_23);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_24;
 		L_24 = GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0(L_23, GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2046>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2057>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_25 = L_24;
 		Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499FDA8840984F231BA1B* L_26 = __this->___config;
 		NullCheck(L_26);
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_27 = L_26->___inventoryBoardCenter;
 		NullCheck(L_25);
 		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_25, L_27, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2047>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2058>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_28 = L_25;
 		NullCheck(L_28);
 		Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF(L_28, 2, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2048>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2059>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_29 = L_28;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_30;
 		L_30 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		NullCheck(L_29);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_29, L_30);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2049>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2060>
 		NullCheck(L_29);
 		VirtualActionInvoker1< bool >::Invoke(25, L_29, (bool)0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2051>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2052>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2062>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2063>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_31 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_32;
 		L_32 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
@@ -21435,35 +21597,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 		L_36 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_37;
 		L_37 = Metin2FrontendController_CreateRect_mFDC37191127650C06DC4E7E4576F7DEAB0653997(__this, L_31, _stringLiteral7B4B88A48ACE50F06728F4585DDF6B95CF1D633F, L_32, L_33, L_34, L_35, L_36, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2053>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2064>
 		NullCheck(L_37);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_38;
 		L_38 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_37, NULL);
 		NullCheck(L_38);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_39;
 		L_39 = GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0(L_38, GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2054>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2065>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_40 = L_39;
 		Metin2FrontendConfig_t6BECFE86B18DEAFCBA2499FDA8840984F231BA1B* L_41 = __this->___config;
 		NullCheck(L_41);
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_42 = L_41->___inventoryBoardFrame;
 		NullCheck(L_40);
 		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_40, L_42, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2055>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2066>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_43 = L_40;
 		NullCheck(L_43);
 		Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF(L_43, 1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2056>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2067>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_44 = L_43;
 		NullCheck(L_44);
 		Image_set_fillCenter_m3A5E856A3F877649590F678ED6DDE38B64B14FE4(L_44, (bool)0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2057>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2068>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_45 = L_44;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_46;
 		L_46 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		NullCheck(L_45);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_45, L_46);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2058>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2069>
 		NullCheck(L_45);
 		VirtualActionInvoker1< bool >::Invoke(25, L_45, (bool)0);
 		goto IL_0193;
@@ -21471,7 +21633,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 
 IL_0143:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2062>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2073>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_47 = V_0;
 		NullCheck(L_47);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_48;
@@ -21479,11 +21641,11 @@ IL_0143:
 		NullCheck(L_48);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_49;
 		L_49 = GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0(L_48, GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2063>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2074>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_50 = ___4_color;
 		NullCheck(L_49);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_49, L_50);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2064>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2075>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_51 = V_0;
 		NullCheck(L_51);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_52;
@@ -21491,14 +21653,14 @@ IL_0143:
 		NullCheck(L_52);
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_53;
 		L_53 = GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4(L_52, GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2065>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2076>
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_54 = L_53;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_55;
 		memset((&L_55), 0, sizeof(L_55));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_55), (0.579999983f), (0.430000007f), (0.209999993f), (0.939999998f), NULL);
 		NullCheck(L_54);
 		Shadow_set_effectColor_mCCC5DB6B7D09C5DEE0C677DEB3B9B0C578F05AF1(L_54, L_55, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2066>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2077>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_56;
 		memset((&L_56), 0, sizeof(L_56));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_56), (1.5f), (-1.5f), NULL);
@@ -21508,12 +21670,12 @@ IL_0143:
 
 IL_0193:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2068>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2079>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_57 = V_0;
 		return L_57;
 	}
 }
-// Method Definition Index: 8414
+// Method Definition Index: 8419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* Metin2FrontendController_CreateImage_mB6F9B28FBFC88F80DA82F2E3F1117260E6CD6545 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_name, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___2_sprite, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___3_topLeft, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___4_size, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___5_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21523,8 +21685,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_tBC1D03F63BF71132E9A5E472B8742F172A011E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2073>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2074>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2084>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2085>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_parent;
 		String_t* L_1 = ___1_name;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
@@ -21540,28 +21702,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_tBC1D03F63BF71132E9A5E472B8742F172A011E
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___4_size;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7;
 		L_7 = Metin2FrontendController_CreateRect_mFDC37191127650C06DC4E7E4576F7DEAB0653997(__this, L_0, L_1, L_2, L_3, L_4, L_5, L_6, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2075>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2086>
 		NullCheck(L_7);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
 		L_8 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_7, NULL);
 		NullCheck(L_8);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_9;
 		L_9 = GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0(L_8, GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2076>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2087>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_10 = L_9;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_11 = ___2_sprite;
 		NullCheck(L_10);
 		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_10, L_11, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2077>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2088>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_12 = L_10;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_13 = ___5_color;
 		NullCheck(L_12);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_12, L_13);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2078>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2089>
 		return L_12;
 	}
 }
-// Method Definition Index: 8415
+// Method Definition Index: 8420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_value, int32_t ___2_size, int32_t ___3_style, int32_t ___4_alignment, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___5_topLeft, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___6_dimensions, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___7_color, bool ___8_topLeftAnchored, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21582,7 +21744,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E6
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B6_0;
 	memset((&G_B6_0), 0, sizeof(G_B6_0));
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2084>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2095>
 		bool L_0 = ___8_topLeftAnchored;
 		if (L_0)
 		{
@@ -21608,7 +21770,7 @@ IL_0015:
 IL_0024:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2085>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2096>
 		bool L_3 = ___8_topLeftAnchored;
 		if (L_3)
 		{
@@ -21634,7 +21796,7 @@ IL_003a:
 IL_0049:
 	{
 		V_1 = G_B6_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2086>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2097>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = ___0_parent;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
@@ -21644,7 +21806,7 @@ IL_0049:
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12;
 		L_12 = Metin2FrontendController_CreateRect_mFDC37191127650C06DC4E7E4576F7DEAB0653997(__this, L_6, _stringLiteral1A82671F2C34BEA09C35354DDB899812746CBCF9, L_7, L_8, L_9, L_10, L_11, NULL);
 		V_2 = L_12;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2087>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2098>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_13 = V_2;
 		NullCheck(L_13);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14;
@@ -21652,49 +21814,49 @@ IL_0049:
 		NullCheck(L_14);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_15;
 		L_15 = GameObject_AddComponent_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_mFECE312B08FC5FD0A081E51ACA01FAEFD6B841A9(L_14, GameObject_AddComponent_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_mFECE312B08FC5FD0A081E51ACA01FAEFD6B841A9_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2088>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2099>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_16 = L_15;
 		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_17 = __this->___uiFont;
 		NullCheck(L_16);
 		Text_set_font_mA0D2999281A72029A5BC7294A886C5674F07DC5F(L_16, L_17, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2089>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2100>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_18 = L_16;
 		String_t* L_19 = ___1_value;
 		NullCheck(L_18);
 		VirtualActionInvoker1< String_t* >::Invoke(75, L_18, L_19);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2090>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2101>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_20 = L_18;
 		int32_t L_21 = ___2_size;
 		NullCheck(L_20);
 		Text_set_fontSize_m426338B0A2CDA58609028FFD471EF5F2C9F364D4(L_20, L_21, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2091>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2102>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_22 = L_20;
 		int32_t L_23 = ___3_style;
 		NullCheck(L_22);
 		Text_set_fontStyle_m5ABEF66BFC88E7E0A950E2817E4978FF472F6C1D(L_22, L_23, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2092>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2103>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_24 = L_22;
 		int32_t L_25 = ___4_alignment;
 		NullCheck(L_24);
 		Text_set_alignment_m9FAD6C1C270FA28C610AB1E07414FBF96403157A(L_24, L_25, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2093>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2104>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_26 = L_24;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_27 = ___7_color;
 		NullCheck(L_26);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_26, L_27);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2094>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2105>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_28 = L_26;
 		NullCheck(L_28);
 		Text_set_horizontalOverflow_m10AAFBA65FD7F4B1934B5D628B3E70D75D02FFD6(L_28, 0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2095>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2106>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_29 = L_28;
 		NullCheck(L_29);
 		Text_set_verticalOverflow_m72A544DEAE0EBFCCBDE8174DF4C10C903DA8444F(L_29, 0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2096>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2107>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_30 = L_29;
 		NullCheck(L_30);
 		VirtualActionInvoker1< bool >::Invoke(25, L_30, (bool)0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2097>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2108>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_31 = V_2;
 		NullCheck(L_31);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_32;
@@ -21702,24 +21864,24 @@ IL_0049:
 		NullCheck(L_32);
 		Shadow_tCAA59FE9D6B0DC6DCC505E8E22D8D3C05BE6DE95* L_33;
 		L_33 = GameObject_AddComponent_TisShadow_tCAA59FE9D6B0DC6DCC505E8E22D8D3C05BE6DE95_m478D7E458D94E3A705781BBB0E8EEE777BC45EA1(L_32, GameObject_AddComponent_TisShadow_tCAA59FE9D6B0DC6DCC505E8E22D8D3C05BE6DE95_m478D7E458D94E3A705781BBB0E8EEE777BC45EA1_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2098>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2109>
 		Shadow_tCAA59FE9D6B0DC6DCC505E8E22D8D3C05BE6DE95* L_34 = L_33;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_35;
 		memset((&L_35), 0, sizeof(L_35));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_35), (0.0f), (0.0f), (0.0f), (0.899999976f), NULL);
 		NullCheck(L_34);
 		Shadow_set_effectColor_mCCC5DB6B7D09C5DEE0C677DEB3B9B0C578F05AF1(L_34, L_35, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2099>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2110>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_36;
 		memset((&L_36), 0, sizeof(L_36));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_36), (1.0f), (-1.0f), NULL);
 		NullCheck(L_34);
 		Shadow_set_effectDistance_m5E7B565C41CF2A8C84EC98319ACBF5C8E1FE47DA(L_34, L_36, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2100>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2111>
 		return L_30;
 	}
 }
-// Method Definition Index: 8416
+// Method Definition Index: 8421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* Metin2FrontendController_CreateButton_mD50D6D76175911A18C82E15C2B817465A07D7434 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_value, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_topLeft, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___3_size, Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62** ___4_label, bool ___5_emphasized, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21749,8 +21911,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE
 	Outline_t9CF146E077DC65F441EDEC463AA6710374108084* G_B6_1 = NULL;
 	Outline_t9CF146E077DC65F441EDEC463AA6710374108084* G_B6_2 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2105>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2106>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2116>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2117>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_parent;
 		String_t* L_1 = ___1_value;
 		String_t* L_2;
@@ -21769,7 +21931,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8;
 		L_8 = Metin2FrontendController_CreateRect_mFDC37191127650C06DC4E7E4576F7DEAB0653997(__this, L_0, L_2, L_3, L_4, L_5, L_6, L_7, NULL);
 		V_0 = L_8;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2107>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2118>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_9 = V_0;
 		NullCheck(L_9);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10;
@@ -21777,7 +21939,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE
 		NullCheck(L_10);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_11;
 		L_11 = GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0(L_10, GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2108>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2119>
 		bool L_12 = ___5_emphasized;
 		if (L_12)
 		{
@@ -21808,7 +21970,7 @@ IL_0086:
 	{
 		NullCheck(G_B3_1);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, G_B3_1, G_B3_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2109>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2120>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15 = V_0;
 		NullCheck(L_15);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16;
@@ -21816,7 +21978,7 @@ IL_0086:
 		NullCheck(L_16);
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_17;
 		L_17 = GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4(L_16, GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2110>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2121>
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_18 = L_17;
 		bool L_19 = ___5_emphasized;
 		if (L_19)
@@ -21852,13 +22014,13 @@ IL_00cf:
 	{
 		NullCheck(G_B6_1);
 		Shadow_set_effectColor_mCCC5DB6B7D09C5DEE0C677DEB3B9B0C578F05AF1(G_B6_1, G_B6_0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2111>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2122>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_22;
 		memset((&L_22), 0, sizeof(L_22));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_22), (1.0f), (-1.0f), NULL);
 		NullCheck(G_B6_2);
 		Shadow_set_effectDistance_m5E7B565C41CF2A8C84EC98319ACBF5C8E1FE47DA(G_B6_2, L_22, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2112>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2123>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_23 = V_0;
 		NullCheck(L_23);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_24;
@@ -21866,45 +22028,45 @@ IL_00cf:
 		NullCheck(L_24);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_25;
 		L_25 = GameObject_AddComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m60FA17F75591FF93A15D1D1FE5969B8CB9E5FAAC(L_24, GameObject_AddComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m60FA17F75591FF93A15D1D1FE5969B8CB9E5FAAC_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2113>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2124>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_26 = L_25;
 		NullCheck(L_26);
 		ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11 L_27;
 		L_27 = Selectable_get_colors_mB53E365D02351D4B64084295C4B2A7AF2DEC4750_inline(L_26, NULL);
 		V_1 = L_27;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2114>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2125>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_28;
 		L_28 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		il2cpp_codegen_runtime_class_init_inline(ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11_il2cpp_TypeInfo_var);
 		ColorBlock_set_normalColor_m3EBF594F6FA2C6494ACA9FCB9B458807D85B96F8_inline((&V_1), L_28, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2115>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2126>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_29;
 		memset((&L_29), 0, sizeof(L_29));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_29), (1.17999995f), (1.08000004f), (0.819999993f), (1.0f), NULL);
 		ColorBlock_set_highlightedColor_m04E97DF2CCE7CAC47120D8F486E18BF62F16FF86_inline((&V_1), L_29, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2116>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2127>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_30;
 		memset((&L_30), 0, sizeof(L_30));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_30), (0.720000029f), (0.600000024f), (0.449999988f), (1.0f), NULL);
 		ColorBlock_set_pressedColor_m644C938090857AB07C57B25FE53F6DC2BB0DD5A8_inline((&V_1), L_30, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2117>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2128>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_31;
 		L_31 = ColorBlock_get_highlightedColor_m4D1A3D268CB00B351F56934F7F244DBC68855301_inline((&V_1), NULL);
 		ColorBlock_set_selectedColor_m76FEFB1148798B7A356C974CDEA3BA2E2E3C1D21_inline((&V_1), L_31, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2118>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2129>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_32;
 		memset((&L_32), 0, sizeof(L_32));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_32), (0.419999987f), (0.419999987f), (0.419999987f), (0.720000029f), NULL);
 		ColorBlock_set_disabledColor_m4D10D1F8525CCC7E8E200E3994AFB28ADABB1D8E_inline((&V_1), L_32, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2119>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2130>
 		ColorBlock_set_colorMultiplier_m920A048B95541DB0E92AF4AF3894BE7CD2D37102_inline((&V_1), (1.0f), NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2120>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2131>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_33 = L_26;
 		ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11 L_34 = V_1;
 		NullCheck(L_33);
 		Selectable_set_colors_m0A49ED3ACD6647B7E5A2DA10B3D417E8FE1BE55A(L_33, L_34, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2122>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2123>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2133>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2134>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62** L_35 = ___4_label;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_36 = V_0;
 		String_t* L_37 = ___1_value;
@@ -21919,7 +22081,7 @@ IL_00cf:
 		L_41 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_36, L_37, ((int32_t)14), 1, 4, L_38, L_39, L_40, (bool)1, NULL);
 		*((RuntimeObject**)L_35) = (RuntimeObject*)L_41;
 		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_35, (void*)(RuntimeObject*)L_41);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2124>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2135>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62** L_42 = ___4_label;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_43 = *((Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62**)L_42);
 		NullCheck(L_43);
@@ -21929,7 +22091,7 @@ IL_00cf:
 		L_45 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_44);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_44, L_45, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2125>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2136>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62** L_46 = ___4_label;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_47 = *((Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62**)L_46);
 		NullCheck(L_47);
@@ -21939,7 +22101,7 @@ IL_00cf:
 		L_49 = Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline(NULL);
 		NullCheck(L_48);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_48, L_49, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2126>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2137>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62** L_50 = ___4_label;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_51 = *((Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62**)L_50);
 		NullCheck(L_51);
@@ -21950,7 +22112,7 @@ IL_00cf:
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_53), (0.5f), (0.5f), NULL);
 		NullCheck(L_52);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_52, L_53, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2127>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2138>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62** L_54 = ___4_label;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_55 = *((Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62**)L_54);
 		NullCheck(L_55);
@@ -21960,7 +22122,7 @@ IL_00cf:
 		L_57 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_56);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_56, L_57, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2128>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2139>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62** L_58 = ___4_label;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_59 = *((Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62**)L_58);
 		NullCheck(L_59);
@@ -21971,11 +22133,11 @@ IL_00cf:
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_61), (-8.0f), (-4.0f), NULL);
 		NullCheck(L_60);
 		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_60, L_61, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2129>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2140>
 		return L_33;
 	}
 }
-// Method Definition Index: 8417
+// Method Definition Index: 8422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* Metin2FrontendController_CreateInput_m8E71EDE7305B9BA815B7E9D4DBE3693788E388E8 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_placeholderValue, bool ___2_password, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___3_topLeft, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___4_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21997,8 +22159,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6
 	InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* G_B3_1 = NULL;
 	InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* G_B3_2 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2134>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2135>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2145>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2146>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_parent;
 		String_t* L_1 = ___1_placeholderValue;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
@@ -22015,7 +22177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7;
 		L_7 = Metin2FrontendController_CreateRect_mFDC37191127650C06DC4E7E4576F7DEAB0653997(__this, L_0, L_1, L_2, L_3, L_4, L_5, L_6, NULL);
 		V_0 = L_7;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2136>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2147>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = V_0;
 		NullCheck(L_8);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
@@ -22023,13 +22185,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6
 		NullCheck(L_9);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_10;
 		L_10 = GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0(L_9, GameObject_AddComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mA327C9E1CA12BC531D587E7567F2067B96E6B6A0_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2137>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2148>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_11;
 		memset((&L_11), 0, sizeof(L_11));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_11), (0.0350000001f), (0.0350000001f), (0.0399999991f), (0.959999979f), NULL);
 		NullCheck(L_10);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_10, L_11);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2138>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2149>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12 = V_0;
 		NullCheck(L_12);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13;
@@ -22037,20 +22199,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6
 		NullCheck(L_13);
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_14;
 		L_14 = GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4(L_13, GameObject_AddComponent_TisOutline_t9CF146E077DC65F441EDEC463AA6710374108084_m8F6D80A0E755F0ADB855EB195B2DC0A5C82457E4_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2139>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2150>
 		Outline_t9CF146E077DC65F441EDEC463AA6710374108084* L_15 = L_14;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_16;
 		memset((&L_16), 0, sizeof(L_16));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_16), (0.479999989f), (0.389999986f), (0.270000011f), (0.949999988f), NULL);
 		NullCheck(L_15);
 		Shadow_set_effectColor_mCCC5DB6B7D09C5DEE0C677DEB3B9B0C578F05AF1(L_15, L_16, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2140>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2151>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17;
 		memset((&L_17), 0, sizeof(L_17));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_17), (1.0f), (-1.0f), NULL);
 		NullCheck(L_15);
 		Shadow_set_effectDistance_m5E7B565C41CF2A8C84EC98319ACBF5C8E1FE47DA(L_15, L_17, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2141>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2152>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_18 = V_0;
 		NullCheck(L_18);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19;
@@ -22058,7 +22220,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6
 		NullCheck(L_19);
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_20;
 		L_20 = GameObject_AddComponent_TisInputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140_m932E2AB0AA903C34FABFD908BC6509C17FFE693E(L_19, GameObject_AddComponent_TisInputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140_m932E2AB0AA903C34FABFD908BC6509C17FFE693E_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2142>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2153>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_21 = L_20;
 		bool L_22 = ___2_password;
 		if (L_22)
@@ -22088,12 +22250,12 @@ IL_00b4:
 	{
 		NullCheck(G_B3_1);
 		InputField_set_contentType_m5C3DDD7C14781E963BFFC88F7A8A537919F34C59(G_B3_1, G_B3_0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2143>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2154>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_23 = G_B3_2;
 		NullCheck(L_23);
 		InputField_set_lineType_m06BE148366DF8F17E0F91C3CF094628C201B5FD8(L_23, 0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2145>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2146>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2156>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2157>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_24 = V_0;
 		String_t* L_25 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_26;
@@ -22111,8 +22273,8 @@ IL_00b4:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_33;
 		L_33 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_24, L_25, ((int32_t)15), 0, 3, L_26, L_31, L_32, (bool)1, NULL);
 		V_1 = L_33;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2147>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2148>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2158>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2159>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_34 = V_0;
 		String_t* L_35 = ___1_placeholderValue;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_36;
@@ -22131,35 +22293,35 @@ IL_00b4:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_43;
 		L_43 = Metin2FrontendController_CreateText_m650BCBBC4ADDE884315B0F5BE1D447DCBBD18B2C(__this, L_34, L_35, ((int32_t)14), 2, 3, L_36, L_41, L_42, (bool)1, NULL);
 		V_2 = L_43;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2149>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2160>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_44 = L_23;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_45 = V_1;
 		NullCheck(L_44);
 		InputField_set_textComponent_m09DF6BBF8544028D98D68D3F905AAAE17486D272(L_44, L_45, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2150>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2161>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_46 = L_44;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_47 = V_2;
 		NullCheck(L_46);
 		InputField_set_placeholder_m64F47B180F584EB1049CF8B501DAC3FCA9029F25(L_46, L_47, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2151>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2162>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_48 = L_46;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_49;
 		memset((&L_49), 0, sizeof(L_49));
 		Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline((&L_49), (0.949999988f), (0.75999999f), (0.349999994f), NULL);
 		NullCheck(L_48);
 		InputField_set_caretColor_mF9C606AA2F9F123CB6AD078DF616DE35061FF830(L_48, L_49, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2152>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2163>
 		InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* L_50 = L_48;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_51;
 		memset((&L_51), 0, sizeof(L_51));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_51), (0.579999983f), (0.310000002f), (0.100000001f), (0.75f), NULL);
 		NullCheck(L_50);
 		InputField_set_selectionColor_m2B7800A90FCE0840800CC01EC2C17059634B015E(L_50, L_51, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2153>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2164>
 		return L_50;
 	}
 }
-// Method Definition Index: 8418
+// Method Definition Index: 8423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* Metin2FrontendController_SpriteFor_m09C1CF10A49FFDD7D7E2F537D75D8A328B7F683E (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22174,7 +22336,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* V_0 = NULL;
 	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* V_1 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2158>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2169>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_texture;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -22185,13 +22347,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2158>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2169>
 		return (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL;
 	}
 
 IL_000b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2159>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2170>
 		Dictionary_2_t3F04CF2152F9A788EE431B3D505A74246FD8B59F* L_2 = __this->___spriteCache;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_3 = ___0_texture;
 		NullCheck(L_2);
@@ -22213,14 +22375,14 @@ IL_000b:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2159>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2170>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_7 = V_0;
 		return L_7;
 	}
 
 IL_0026:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2160>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2171>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_8 = ___0_texture;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_9 = ___0_texture;
 		NullCheck(L_9);
@@ -22239,7 +22401,7 @@ IL_0026:
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_15;
 		L_15 = Sprite_Create_m95F90AD74982187C087F4FA00947045A033D0BA1(L_8, L_13, L_14, (100.0f), NULL);
 		V_1 = L_15;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2161>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2172>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_16 = V_1;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_17 = ___0_texture;
 		NullCheck(L_17);
@@ -22249,18 +22411,18 @@ IL_0026:
 		L_19 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_18, _stringLiteral13C11456099D33BC49CE5E55CEBAEEF035F80A49, NULL);
 		NullCheck(L_16);
 		Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(L_16, L_19, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2162>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2173>
 		Dictionary_2_t3F04CF2152F9A788EE431B3D505A74246FD8B59F* L_20 = __this->___spriteCache;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_21 = ___0_texture;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_22 = V_1;
 		NullCheck(L_20);
 		Dictionary_2_set_Item_m44572D13B1CB0B7DDF3314BAB46AB5D774A70227(L_20, L_21, L_22, Dictionary_2_set_Item_m44572D13B1CB0B7DDF3314BAB46AB5D774A70227_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2163>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2174>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_23 = V_1;
 		return L_23;
 	}
 }
-// Method Definition Index: 8419
+// Method Definition Index: 8424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* Metin2FrontendController_CreateRect_mFDC37191127650C06DC4E7E4576F7DEAB0653997 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_name, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_anchorMin, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___3_anchorMax, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___4_pivot, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___5_position, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___6_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22273,7 +22435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2169>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2180>
 		String_t* L_0 = ___1_name;
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_1 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)1);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_2 = L_1;
@@ -22286,126 +22448,126 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E5896
 		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (Type_t*)L_4);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
 		GameObject__ctor_m721D643351E55308EA4F5F41B67D5446D11C61F0(L_5, L_0, L_2, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2170>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2181>
 		NullCheck(L_5);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6;
 		L_6 = GameObject_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m1592DCB5AA07291F73A76006F0913A64DFB8A9C4(L_5, GameObject_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m1592DCB5AA07291F73A76006F0913A64DFB8A9C4_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2171>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2182>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = L_6;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = ___0_parent;
 		NullCheck(L_7);
 		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_7, L_8, (bool)0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2172>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2183>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_9 = L_7;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10 = ___2_anchorMin;
 		NullCheck(L_9);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_9, L_10, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2173>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2184>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_11 = L_9;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12 = ___3_anchorMax;
 		NullCheck(L_11);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_11, L_12, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2174>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2185>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_13 = L_11;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14 = ___4_pivot;
 		NullCheck(L_13);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_13, L_14, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2175>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2186>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15 = L_13;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16 = ___5_position;
 		NullCheck(L_15);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_15, L_16, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2176>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2187>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_17 = L_15;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18 = ___6_size;
 		NullCheck(L_17);
 		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_17, L_18, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2177>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2188>
 		return L_17;
 	}
 }
-// Method Definition Index: 8420
+// Method Definition Index: 8425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_AnchorBottomLeft_mCFF3E4A0210B5B5D2281822710DE957C921344C5 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_rect, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2182>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2193>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_rect;
 		NullCheck(L_0);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_0, NULL);
 		V_0 = L_1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2183>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2194>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = ___0_rect;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
 		L_3 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_2);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_2, L_3, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2184>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2195>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = ___0_rect;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
 		L_5 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_4);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_4, L_5, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2185>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2196>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = ___0_rect;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7;
 		L_7 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_6);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_6, L_7, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2186>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2197>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = ___0_rect;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_0;
 		NullCheck(L_8);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_8, L_9, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2187>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2198>
 		return;
 	}
 }
-// Method Definition Index: 8421
+// Method Definition Index: 8426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_AnchorBottomCenter_mB2F7843E25E4D42687BCB53A7750684A3C1EAD87 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_rect, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2191>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2202>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_rect;
 		NullCheck(L_0);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_0, NULL);
 		V_0 = L_1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2192>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2203>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = ___0_rect;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
 		memset((&L_3), 0, sizeof(L_3));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_3), (0.5f), (0.0f), NULL);
 		NullCheck(L_2);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_2, L_3, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2193>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2204>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = ___0_rect;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
 		memset((&L_5), 0, sizeof(L_5));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_5), (0.5f), (0.0f), NULL);
 		NullCheck(L_4);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_4, L_5, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2194>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2205>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = ___0_rect;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7;
 		memset((&L_7), 0, sizeof(L_7));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_7), (0.5f), (0.0f), NULL);
 		NullCheck(L_6);
 		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_6, L_7, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2195>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2206>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = ___0_rect;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_0;
 		NullCheck(L_8);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_8, L_9, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2196>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2207>
 		return;
 	}
 }
-// Method Definition Index: 8422
+// Method Definition Index: 8427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin2FrontendController_FormatPlayTime_mD7F32F995C9C46389C9A79D3B84840C9F1639828 (int32_t ___0_minutes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22418,17 +22580,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin2FrontendController_FormatPlay
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2200>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2211>
 		int32_t L_0 = ___0_minutes;
 		int32_t L_1;
 		L_1 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, L_0, NULL);
 		V_0 = ((int32_t)(L_1/((int32_t)60)));
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2201>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2212>
 		int32_t L_2 = ___0_minutes;
 		int32_t L_3;
 		L_3 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, L_2, NULL);
 		V_1 = ((int32_t)(L_3%((int32_t)60)));
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2202>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2213>
 		int32_t L_4 = V_0;
 		if ((((int32_t)L_4) > ((int32_t)0)))
 		{
@@ -22454,7 +22616,7 @@ IL_002c:
 		return L_9;
 	}
 }
-// Method Definition Index: 8423
+// Method Definition Index: 8428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin2FrontendController_EmpireSymbol_mCEBBC03173D9A7398FEAA20E45186B7B496893C1 (int32_t ___0_empire, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22490,29 +22652,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Metin2FrontendController_EmpireSymb
 
 IL_0016:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2209>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2220>
 		return _stringLiteralDC56F325525B49F264A60592C129DFF9B9B62772;
 	}
 
 IL_001c:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2210>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2221>
 		return _stringLiteral883599330C7A90BDA0662A0CAD427F5425F11DD3;
 	}
 
 IL_0022:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2211>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2222>
 		return _stringLiteralE69E77180251974A1D206B0775379C3FACBBF76E;
 	}
 
 IL_0028:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2212>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2223>
 		return _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 	}
 }
-// Method Definition Index: 8424
+// Method Definition Index: 8429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_QuitApplication_mEC0C97AC15F541B999DBD07A7ED257D6FE7A2301 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22522,14 +22684,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_QuitApplication
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2221>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2232>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		Application_Quit_mE304382DB9A6455C2A474C8F364C7387F37E9281(NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2223>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:2234>
 		return;
 	}
 }
-// Method Definition Index: 8425
+// Method Definition Index: 8430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_TryShowDesignedEmpireScreen_m963845853BB599783A3543BCDA2C61E3CDEA5948 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22912,7 +23074,7 @@ IL_01c8:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 8426
+// Method Definition Index: 8431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_TryShowDesignedLogin_mDC999C150D143CEECD518E300E6C6AC1E06FD293 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23333,7 +23495,7 @@ IL_022b:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 8427
+// Method Definition Index: 8432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_get_CharacterCreationPending_m46E6C45ECB8FBC39CEEE295CFE91C719D546D279 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23342,7 +23504,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_get_CharacterCr
 		return L_0;
 	}
 }
-// Method Definition Index: 8428
+// Method Definition Index: 8433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_BindMet3CharacterSelection_mD4F1264C57CE57A3977826EA15FDD0645EE6B17D (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, Metin3CharacterSelectionView_tE5E2A02225F23DEA0C133C16907EDCEA70588AC7* ___0_view, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24510,7 +24672,7 @@ IL_0577:
 		return;
 	}
 }
-// Method Definition Index: 8429
+// Method Definition Index: 8434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController__ctor_m238FDF5F75DE0D0472E8A8B7FD2D83771E8B6516 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24609,7 +24771,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController__ctor_m238FDF5F
 		return;
 	}
 }
-// Method Definition Index: 8430
+// Method Definition Index: 8435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController__cctor_m625C5E9C4FF9F0EA991A7636DCD152CD742DA6EA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24841,7 +25003,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController__cctor_m625C5E9
 		return;
 	}
 }
-// Method Definition Index: 8431
+// Method Definition Index: 8436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedCharacterScreenU3Eb__9_5_m4E424DAD0585ED86883D4D8BFFE04CF8067AEAE0 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24863,7 +25025,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 8432
+// Method Definition Index: 8437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedCharacterScreenU3Eb__9_8_mE91CA8DD4745BDB04CD47C76A627427543959C7A (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_position, const RuntimeMethod* method) 
 {
 	{
@@ -24886,7 +25048,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 8433
+// Method Definition Index: 8438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedCharacterScreenU3Eb__9_9_m9D310C2F0719478745A2670F47FE8961C91E35A3 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24911,7 +25073,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 8434
+// Method Definition Index: 8439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedCharacterScreenU3Eb__9_10_mBCC60FE5E0B1E483792DEA7E26CBF60CA22CA80E (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24940,7 +25102,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 8435
+// Method Definition Index: 8440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedCharacterScreenU3Eb__9_0_mFE2A3993197FB30B58EC6F492A1273F201968554 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24962,7 +25124,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 8436
+// Method Definition Index: 8441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedCharacterScreenU3Eb__9_1_m5C73E9A2467AD93743DAAEEEB109261E6E3D0BCE (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25000,7 +25162,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 8437
+// Method Definition Index: 8442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedCharacterScreenU3Eb__9_2_mFE93CCA5B496B12A0D61FAC9BF10A971EAAF0E6B (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* G_B4_0 = NULL;
@@ -25053,7 +25215,7 @@ IL_0011:
 		return;
 	}
 }
-// Method Definition Index: 8438
+// Method Definition Index: 8443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedCharacterScreenU3Eb__9_3_mD55466752399471A3BC5ADF43667D1A27BE76BDF (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25064,7 +25226,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesig
 		return;
 	}
 }
-// Method Definition Index: 8439
+// Method Definition Index: 8444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedCharacterScreenU3Eb__9_4_mC848F4A763B3B52161E8CCD5DF628B7E4AC1C32A (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25073,7 +25235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesig
 		return;
 	}
 }
-// Method Definition Index: 8440
+// Method Definition Index: 8445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_U3CInstallMobileDesktopLayoutU3Eb__98_0_mB4648104AAD73F5ECE9AB1D06126F69A2C4EFC2A (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25098,7 +25260,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_U3CInstallMobil
 		return L_4;
 	}
 }
-// Method Definition Index: 8441
+// Method Definition Index: 8446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CShowEmpireSelectionU3Eb__104_0_m4A682E7D484B6E35C530102D78B57A3D6BA1F852 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25115,28 +25277,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CShowEmpireSe
 		return;
 	}
 }
-// Method Definition Index: 8442
+// Method Definition Index: 8447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CBindEditableEmpireU3Eb__113_0_mF7AC425BAA697AC6612B81E29A74C95AF238F491 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1209>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1210>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_0 = __this->___saveData;
 		int32_t L_1 = __this->___draftEmpire;
 		NullCheck(L_0);
 		L_0->___empire = L_1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1210>
-		Metin2FrontendController_Save_m5D18D21EDC8362344423861B5E8705B670AC5825(__this, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1211>
-		Metin2FrontendController_ContinueToCharacters_m50187DD1309B33BA8211F2404A5606DD26DBCFF8(__this, NULL);
+		Metin2FrontendController_Save_m5D18D21EDC8362344423861B5E8705B670AC5825(__this, NULL);
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1212>
+		Metin2FrontendController_ContinueToCharacters_m50187DD1309B33BA8211F2404A5606DD26DBCFF8(__this, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1213>
 		return;
 	}
 }
-// Method Definition Index: 8443
+// Method Definition Index: 8448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CBindEditableCharacterSelectionU3Eb__115_0_m7CBC7524031957E2C4892056223AFF2BB1AC1BF7 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1349>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1350>
 		Metin2FrontendSaveData_t69D9ADAC14BA9180B95869DDF6600E2798967D39* L_0 = __this->___saveData;
 		NullCheck(L_0);
 		Metin2CharacterDataU5BU5D_tDD1EEABDA0D1AF7AAD9ED872880B7E9B9E865016* L_1 = L_0->___characters;
@@ -25148,17 +25310,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CBindEditable
 		return;
 	}
 }
-// Method Definition Index: 8444
+// Method Definition Index: 8449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CBindEditableCharacterSelectionU3Eb__115_1_m692D4E29ADC6448967F0915D9F10765431BC25A7 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1355>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Frontend/Runtime/Metin2FrontendController.cs:1356>
 		int32_t L_0 = __this->___selectedSlot;
 		Metin2FrontendController_ShowDeleteConfirmation_m32AA7408AA78F154D31CDDE25DF72BBFFF878D99(__this, L_0, NULL);
 		return;
 	}
 }
-// Method Definition Index: 8445
+// Method Definition Index: 8450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedEmpireScreenU3Eb__158_0_mB471FC977FE01C244DCA02FE4B7CDCC19F1DC38C (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25223,7 +25385,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 8446
+// Method Definition Index: 8451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedEmpireScreenU3Eb__158_1_mF7F1AEF1FDCEAB756B6E82F754031715C459177D (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25249,7 +25411,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesig
 		return;
 	}
 }
-// Method Definition Index: 8447
+// Method Definition Index: 8452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Metin2FrontendController_U3CTryShowDesignedLoginU3Eb__160_0_mC1491D0FAD87B9FFAD4CA832906B614E1CF6260D (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25258,7 +25420,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Metin2FrontendController_U3CTryShowDe
 		return L_0;
 	}
 }
-// Method Definition Index: 8448
+// Method Definition Index: 8453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedLoginU3Eb__160_1_mA66815A40F8E9A01681AB6919D614835620FB2A5 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -25272,7 +25434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesig
 		return;
 	}
 }
-// Method Definition Index: 8449
+// Method Definition Index: 8454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Metin2FrontendController_U3CTryShowDesignedLoginU3Eb__160_2_m00D88F8C9F6E20A5E520B73209E060280CAB5AEF (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -25306,7 +25468,7 @@ IL_0018:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 8450
+// Method Definition Index: 8455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Metin2FrontendController_U3CTryShowDesignedLoginU3Eb__160_3_m41B38C2F082897021871C50D741D1129B61C3FA9 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -25342,7 +25504,7 @@ IL_0011:
 		return L_6;
 	}
 }
-// Method Definition Index: 8451
+// Method Definition Index: 8456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Metin2FrontendController_U3CTryShowDesignedLoginU3Eb__160_4_mC067B5672492100DE9FEB163717C1C5FBAE14395 (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25351,7 +25513,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Metin2FrontendController_U3CTryShowDe
 		return L_0;
 	}
 }
-// Method Definition Index: 8452
+// Method Definition Index: 8457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedLoginU3Eb__160_5_mC2105D0C483979E06EC0EF9D931542FAE59FF7CD (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25408,7 +25570,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 8453
+// Method Definition Index: 8458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesignedLoginU3Eb__160_6_m4205F27CBE6C17F81C44CF2776EBE5D72CFB0DDA (Metin2FrontendController_tF9780D5B9D8594C564F21550EFC26B57232C2FC8* __this, String_t* ___0_id, String_t* ___1_secret, Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___2_status, Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___3_button, const RuntimeMethod* method) 
 {
 	{
@@ -25424,7 +25586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Metin2FrontendController_U3CTryShowDesig
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 47038
+// Method Definition Index: 47055
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25438,7 +25600,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 47039
+// Method Definition Index: 47056
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25452,7 +25614,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 47005
+// Method Definition Index: 47022
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -25463,7 +25625,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 46977
+// Method Definition Index: 46994
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25488,7 +25650,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 46980
+// Method Definition Index: 46997
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline (int32_t ___0_value, int32_t ___1_min, int32_t ___2_max, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -25539,7 +25701,7 @@ IL_001d:
 		return L_9;
 	}
 }
-// Method Definition Index: 46975
+// Method Definition Index: 46992
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_CeilToInt_mF2BF9F4261B3431DC20E10A46CFEEED103C48963_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25564,7 +25726,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 46966
+// Method Definition Index: 46983
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -25601,7 +25763,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 9733
+// Method Definition Index: 9744
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25658,7 +25820,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Metin3OnlineClient_set_Selec
 		return;
 	}
 }
-// Method Definition Index: 40460
+// Method Definition Index: 40475
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* Keyboard_get_current_mDE773B54C9975CEFEAA469AD091C49E150A3FEC3_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25673,7 +25835,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Keyboard_t015BD1A6508137D20B43952
 		return L_0;
 	}
 }
-// Method Definition Index: 46704
+// Method Definition Index: 46721
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, const RuntimeMethod* method) 
 {
 	{
@@ -25687,7 +25849,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_mCD6889CDE39F187
 		return;
 	}
 }
-// Method Definition Index: 45272
+// Method Definition Index: 45289
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25695,7 +25857,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D6755137
 		return L_0;
 	}
 }
-// Method Definition Index: 46964
+// Method Definition Index: 46981
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -25732,7 +25894,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 81813
+// Method Definition Index: 81834
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_uiScaleMode_m064C83FFA35E2AED4E9FA7D5EC1AD19630D8FC2A_inline (CanvasScaler_t3BC095205EAD308CF3EAC27136A73387AC32FC3B* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25743,7 +25905,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_uiScaleMode
 		return;
 	}
 }
-// Method Definition Index: 81821
+// Method Definition Index: 81842
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_screenMatchMode_m926C437B408D2F2CA4900723BEEEE09504A6768F_inline (CanvasScaler_t3BC095205EAD308CF3EAC27136A73387AC32FC3B* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25754,7 +25916,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_screenMatch
 		return;
 	}
 }
-// Method Definition Index: 81823
+// Method Definition Index: 81844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_matchWidthOrHeight_m44635DC3E4424255C312814C325A48E37E6B6E30_inline (CanvasScaler_t3BC095205EAD308CF3EAC27136A73387AC32FC3B* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25765,7 +25927,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_matchWidthO
 		return;
 	}
 }
-// Method Definition Index: 46879
+// Method Definition Index: 46896
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25779,7 +25941,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 46736
+// Method Definition Index: 46753
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
 {
 	{
@@ -25789,7 +25951,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 81220
+// Method Definition Index: 81241
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline (Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25798,13 +25960,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1
 		return L_0;
 	}
 }
-// Method Definition Index: 9907
+// Method Definition Index: 9918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 81635
+// Method Definition Index: 81656
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EndEditEvent_t946A962BA13CF60BB0BE7AD091DA041FD788E655* InputField_get_onEndEdit_m92C86FF7CA6108C4B14392CED20C9ED9D39AD9A3_inline (InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25813,7 +25975,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EndEditEvent_t946A962BA13CF60BB0B
 		return L_0;
 	}
 }
-// Method Definition Index: 46703
+// Method Definition Index: 46720
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -25828,7 +25990,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 46961
+// Method Definition Index: 46978
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -25865,7 +26027,16 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 81641
+// Method Definition Index: 81664
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* InputField_get_onValidateInput_m370D93274B6040422092981DD3A34E4B88E96EBC_inline (InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@b9d1dd437cb9/Runtime/UGUI/UI/Core/InputField.cs:798>
+		OnValidateInput_t48916A4E9C9FD6204401FF0808C2B7A93D73418B* L_0 = __this->___m_OnValidateInput;
+		return L_0;
+	}
+}
+// Method Definition Index: 81662
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR OnChangeEvent_tE4829F88300B0E0E0D1B78B453AF25FC1AA55E2F* InputField_get_onValueChanged_mA9ABE178FE3EB05AEF3DC20C11349427C59916AE_inline (InputField_tABEA115F23FBD374EBE80D4FAC1D15BD6E37A140* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25874,7 +26045,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR OnChangeEvent_tE4829F88300B0E0E0D
 		return L_0;
 	}
 }
-// Method Definition Index: 45274
+// Method Definition Index: 45291
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25882,7 +26053,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C72
 		return L_0;
 	}
 }
-// Method Definition Index: 47026
+// Method Definition Index: 47043
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -25903,7 +26074,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 81221
+// Method Definition Index: 81242
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Button_set_onClick_m4CD77BD99635400BA18692D591BEA79A7ECC66C3_inline (Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* __this, ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25915,7 +26086,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Button_set_onClick_m4CD77BD9
 		return;
 	}
 }
-// Method Definition Index: 82100
+// Method Definition Index: 82121
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* RawImage_get_texture_m84CCFDF78F6886F73EBE5A7C78D6E9C3CA903813_inline (RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25924,7 +26095,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture_t791CBB51219779964E0E8A2E
 		return L_0;
 	}
 }
-// Method Definition Index: 46981
+// Method Definition Index: 46998
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -25972,7 +26143,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 82278
+// Method Definition Index: 82299
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11 Selectable_get_colors_mB53E365D02351D4B64084295C4B2A7AF2DEC4750_inline (Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25981,7 +26152,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ColorBlock_tDD7C62E7AFE442652FC98
 		return L_0;
 	}
 }
-// Method Definition Index: 81261
+// Method Definition Index: 81282
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_normalColor_m3EBF594F6FA2C6494ACA9FCB9B458807D85B96F8_inline (ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25992,7 +26163,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_normalColor_m
 		return;
 	}
 }
-// Method Definition Index: 81263
+// Method Definition Index: 81284
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_highlightedColor_m04E97DF2CCE7CAC47120D8F486E18BF62F16FF86_inline (ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26003,7 +26174,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_highlightedCo
 		return;
 	}
 }
-// Method Definition Index: 81265
+// Method Definition Index: 81286
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_pressedColor_m644C938090857AB07C57B25FE53F6DC2BB0DD5A8_inline (ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26014,7 +26185,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_pressedColor_
 		return;
 	}
 }
-// Method Definition Index: 81262
+// Method Definition Index: 81283
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ColorBlock_get_highlightedColor_m4D1A3D268CB00B351F56934F7F244DBC68855301_inline (ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26023,7 +26194,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 81267
+// Method Definition Index: 81288
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_selectedColor_m76FEFB1148798B7A356C974CDEA3BA2E2E3C1D21_inline (ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26034,7 +26205,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_selectedColor
 		return;
 	}
 }
-// Method Definition Index: 81269
+// Method Definition Index: 81290
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_disabledColor_m4D10D1F8525CCC7E8E200E3994AFB28ADABB1D8E_inline (ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26045,7 +26216,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_disabledColor
 		return;
 	}
 }
-// Method Definition Index: 81271
+// Method Definition Index: 81292
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_colorMultiplier_m920A048B95541DB0E92AF4AF3894BE7CD2D37102_inline (ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26056,7 +26227,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ColorBlock_set_colorMultipli
 		return;
 	}
 }
-// Method Definition Index: 45256
+// Method Definition Index: 45273
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_x, float ___1_y, float ___2_width, float ___3_height, const RuntimeMethod* method) 
 {
 	{
@@ -26071,7 +26242,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BE
 		return;
 	}
 }
-// Method Definition Index: 20142
+// Method Definition Index: 20157
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) 
 {
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_0 = NULL;
@@ -26109,7 +26280,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 20131
+// Method Definition Index: 20146
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26117,7 +26288,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mF590592
 		return L_0;
 	}
 }
-// Method Definition Index: 20083
+// Method Definition Index: 20098
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mB407E755F3B4C51C54D24338D00A352E5B16E7F3_gshared_inline (Enumerator_t44124D16E0B2F7308FF4069BE06369B5A83896EB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26125,7 +26296,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 20131
+// Method Definition Index: 20146
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26133,7 +26304,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 20194
+// Method Definition Index: 20209
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26141,7 +26312,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 20142
+// Method Definition Index: 20157
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
