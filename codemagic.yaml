@@ -8,6 +8,8 @@ workflows:
       app_store_connect: "Metin 3 Beta"
 
     environment:
+      vars:
+        APP_STORE_CONNECT_ALTOOL_ADDITIONAL_ARGUMENTS: "--apple-id 6819388270"
       ios_signing:
         distribution_type: app_store
         bundle_identifier: com.metin3online
