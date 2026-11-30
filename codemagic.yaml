@@ -1,4 +1,4 @@
-﻿workflows:
+workflows:
   metin3-ios-test:
     name: Metin3 iOS TestFlight
     instance_type: mac_mini_m2
@@ -12,7 +12,7 @@
         distribution_type: app_store
         bundle_identifier: com.metin3online
 
-      xcode: latest
+      xcode: "26.6"
 
     scripts:
       - name: Git LFS dosyalarını çek
