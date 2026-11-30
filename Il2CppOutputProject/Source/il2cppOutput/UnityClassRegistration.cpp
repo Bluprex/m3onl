@@ -33,6 +33,9 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_AssetBundle();
 	RegisterModule_AssetBundle();
 
+	void RegisterModule_InputLegacy();
+	RegisterModule_InputLegacy();
+
 	void RegisterModule_IMGUI();
 	RegisterModule_IMGUI();
 
@@ -44,9 +47,6 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 
 	void RegisterModule_Input();
 	RegisterModule_Input();
-
-	void RegisterModule_InputLegacy();
-	RegisterModule_InputLegacy();
 
 	void RegisterModule_InputForUI();
 	RegisterModule_InputForUI();
@@ -74,6 +74,9 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 
 	void RegisterModule_RuntimeInitializeOnLoadManagerInitializer();
 	RegisterModule_RuntimeInitializeOnLoadManagerInitializer();
+
+	void RegisterModule_ScreenCapture();
+	RegisterModule_ScreenCapture();
 
 	void RegisterModule_TLS();
 	RegisterModule_TLS();
@@ -113,6 +116,9 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 
 	void RegisterModule_UnityWebRequestAudio();
 	RegisterModule_UnityWebRequestAudio();
+
+	void RegisterModule_UnityWebRequestTexture();
+	RegisterModule_UnityWebRequestTexture();
 
 	void RegisterModule_VFX();
 	RegisterModule_VFX();

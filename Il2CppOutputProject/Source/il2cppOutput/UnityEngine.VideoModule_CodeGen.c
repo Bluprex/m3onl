@@ -15,9 +15,11 @@ extern void VideoClip_get_height_m425279B19CB8EB25DD480DC888DFB7B7108788B4 (void
 extern void VideoClip_get_width_Injected_m387F82C781B41BAE673A6A793BDBB31936D9E727 (void);
 extern void VideoClip_get_height_Injected_m9788245848A3954A811B5EAFE26C9CE818556F16 (void);
 extern void VideoPlayer_set_source_m31B8A16AF9B6FE58D5DCF549614BE6B53DE53052 (void);
+extern void VideoPlayer_set_timeUpdateMode_mF0E47114848B4AA565E45FA235E926C4209E8F9A (void);
 extern void VideoPlayer_set_url_m02AC2BB229F9441257D62F9ACFD96D09F51B4F14 (void);
 extern void VideoPlayer_set_clip_m85C09C15E184E9AAE117C1A534D8AC25175C8DC9 (void);
 extern void VideoPlayer_set_renderMode_m22880E02710AF2C055E27CDE2C96EAC8BA4CEFC0 (void);
+extern void VideoPlayer_get_targetTexture_m1022F791F3DD8FB6BE47E73C2DB25A5B4E768F8D (void);
 extern void VideoPlayer_set_targetTexture_mCFEE8D0342A11CD20CF51A3C467BA745BEB49E02 (void);
 extern void VideoPlayer_Prepare_mC0EF4CC2E5A6B7C04F9F810DD9406A6146BEE6EA (void);
 extern void VideoPlayer_get_isPrepared_mF2F3AD27BE0FD06695EE9DEE762B68F431E15767 (void);
@@ -25,6 +27,8 @@ extern void VideoPlayer_set_waitForFirstFrame_m43D97D5C3971060018A9BF5D04B9CEDDB
 extern void VideoPlayer_set_playOnAwake_m658E574E0109125AD1754D61FE81DD7BB02411A0 (void);
 extern void VideoPlayer_Play_m8E99607F39F1D214BDD704F3E130DD2418787ACE (void);
 extern void VideoPlayer_Stop_m1F2DE73183E042998140A56FF69432A200430BF1 (void);
+extern void VideoPlayer_get_isPlaying_mC4CCA87F909A3A14209D632D16D7C8FC34F01520 (void);
+extern void VideoPlayer_get_isLooping_m9E4671C5136760DDD572FFF425B48B56DC7C3B8B (void);
 extern void VideoPlayer_set_isLooping_m37563E7D24110FDBBBB4E48EA90E639BE778264E (void);
 extern void VideoPlayer_set_skipOnDrop_m3AF58ACDD78E0331942DA2C82075EE09D824B6B9 (void);
 extern void VideoPlayer_get_width_m7072FA6D715254FA6D46C1BC5E7F5F02940FF9A1 (void);
@@ -47,9 +51,11 @@ extern void VideoPlayer_InvokeSeekCompletedCallback_Internal_m62AEB9826ACE95B88C
 extern void VideoPlayer_InvokeClockResyncOccurredCallback_Internal_m743B8421E9538761141364EBDCEBC673BA58D8C6 (void);
 extern void VideoPlayer__ctor_m309536693DD1F20C0D1E6ABBF5FC48858746C6B6 (void);
 extern void VideoPlayer_set_source_Injected_m4E38E5A67DD6BB9746C481CEEED0608E75A1DDD1 (void);
+extern void VideoPlayer_set_timeUpdateMode_Injected_mE755103F02A684B4B8509D2B213062E7BE9A1432 (void);
 extern void VideoPlayer_set_url_Injected_m4A150A878AD11372E0FC794F53B7FC310222E9EC (void);
 extern void VideoPlayer_set_clip_Injected_m4B305EC48C31024B66AD6C641DF75F79AA9BE2C7 (void);
 extern void VideoPlayer_set_renderMode_Injected_m10EA4CC1A5F79D0BB472031B5C413FFB2AB53FAE (void);
+extern void VideoPlayer_get_targetTexture_Injected_m5047509F0324A670EAA80963BCB66F504AAD1B4C (void);
 extern void VideoPlayer_set_targetTexture_Injected_m6B6934A931A38D42F7F070755F46584D2AEE1B26 (void);
 extern void VideoPlayer_Prepare_Injected_m946CDD19D59354A22257F58821F870E0E6BE3066 (void);
 extern void VideoPlayer_get_isPrepared_Injected_m153FE64618686CFAF64685210AE685ED4DD3D378 (void);
@@ -57,6 +63,8 @@ extern void VideoPlayer_set_waitForFirstFrame_Injected_mBE8CF7E0550AEC37CD903277
 extern void VideoPlayer_set_playOnAwake_Injected_m8AEA7124AD5AB3A9C1DFF7833C32F4D1587B801D (void);
 extern void VideoPlayer_Play_Injected_m6AB297C015723C8F94E805F269EF8A03D1E7835A (void);
 extern void VideoPlayer_Stop_Injected_mD404E9FE0EE18FE42FAE2D9D927D211F18A934E7 (void);
+extern void VideoPlayer_get_isPlaying_Injected_mAE638F31F731B79322962B2B53A02BCB48B97C4B (void);
+extern void VideoPlayer_get_isLooping_Injected_mF6A20A50EA34AC17FAF9C7EAE417FDB75D48B545 (void);
 extern void VideoPlayer_set_isLooping_Injected_mDFF375EC3EA1A2167C2589C9D52836677A63F46D (void);
 extern void VideoPlayer_set_skipOnDrop_Injected_mD7771E4E8505EC86B4F7BE52936A6546C7491303 (void);
 extern void VideoPlayer_get_width_Injected_m31D2CE3B7071BA0E39AE32C41381B8E2ADCF4706 (void);
@@ -71,7 +79,7 @@ extern void FrameReadyEventHandler__ctor_mD875F736BCA2A2128427AB0546B5081ED3B22D
 extern void FrameReadyEventHandler_Invoke_m73FF71F81A620194421226D8A98C64FB82E7B235 (void);
 extern void TimeEventHandler__ctor_m7BF78A616C8FF71B3A7CA62B1A03446A5C581309 (void);
 extern void TimeEventHandler_Invoke_m2327761543815FB7181FFF73E87FC5EC0F84349D (void);
-static Il2CppMethodPointer s_methodPointers[64] = 
+static Il2CppMethodPointer s_methodPointers[72] = 
 {
 	VideoClipPlayable_GetHandle_m1D990903234220E9FE756F2DA895650EBDC1415D,
 	VideoClipPlayable_Equals_mDBA2CCE1368B628829B065EA8DEDE84512B2723E,
@@ -81,9 +89,11 @@ static Il2CppMethodPointer s_methodPointers[64] =
 	VideoClip_get_width_Injected_m387F82C781B41BAE673A6A793BDBB31936D9E727,
 	VideoClip_get_height_Injected_m9788245848A3954A811B5EAFE26C9CE818556F16,
 	VideoPlayer_set_source_m31B8A16AF9B6FE58D5DCF549614BE6B53DE53052,
+	VideoPlayer_set_timeUpdateMode_mF0E47114848B4AA565E45FA235E926C4209E8F9A,
 	VideoPlayer_set_url_m02AC2BB229F9441257D62F9ACFD96D09F51B4F14,
 	VideoPlayer_set_clip_m85C09C15E184E9AAE117C1A534D8AC25175C8DC9,
 	VideoPlayer_set_renderMode_m22880E02710AF2C055E27CDE2C96EAC8BA4CEFC0,
+	VideoPlayer_get_targetTexture_m1022F791F3DD8FB6BE47E73C2DB25A5B4E768F8D,
 	VideoPlayer_set_targetTexture_mCFEE8D0342A11CD20CF51A3C467BA745BEB49E02,
 	VideoPlayer_Prepare_mC0EF4CC2E5A6B7C04F9F810DD9406A6146BEE6EA,
 	VideoPlayer_get_isPrepared_mF2F3AD27BE0FD06695EE9DEE762B68F431E15767,
@@ -91,6 +101,8 @@ static Il2CppMethodPointer s_methodPointers[64] =
 	VideoPlayer_set_playOnAwake_m658E574E0109125AD1754D61FE81DD7BB02411A0,
 	VideoPlayer_Play_m8E99607F39F1D214BDD704F3E130DD2418787ACE,
 	VideoPlayer_Stop_m1F2DE73183E042998140A56FF69432A200430BF1,
+	VideoPlayer_get_isPlaying_mC4CCA87F909A3A14209D632D16D7C8FC34F01520,
+	VideoPlayer_get_isLooping_m9E4671C5136760DDD572FFF425B48B56DC7C3B8B,
 	VideoPlayer_set_isLooping_m37563E7D24110FDBBBB4E48EA90E639BE778264E,
 	VideoPlayer_set_skipOnDrop_m3AF58ACDD78E0331942DA2C82075EE09D824B6B9,
 	VideoPlayer_get_width_m7072FA6D715254FA6D46C1BC5E7F5F02940FF9A1,
@@ -113,9 +125,11 @@ static Il2CppMethodPointer s_methodPointers[64] =
 	VideoPlayer_InvokeClockResyncOccurredCallback_Internal_m743B8421E9538761141364EBDCEBC673BA58D8C6,
 	VideoPlayer__ctor_m309536693DD1F20C0D1E6ABBF5FC48858746C6B6,
 	VideoPlayer_set_source_Injected_m4E38E5A67DD6BB9746C481CEEED0608E75A1DDD1,
+	VideoPlayer_set_timeUpdateMode_Injected_mE755103F02A684B4B8509D2B213062E7BE9A1432,
 	VideoPlayer_set_url_Injected_m4A150A878AD11372E0FC794F53B7FC310222E9EC,
 	VideoPlayer_set_clip_Injected_m4B305EC48C31024B66AD6C641DF75F79AA9BE2C7,
 	VideoPlayer_set_renderMode_Injected_m10EA4CC1A5F79D0BB472031B5C413FFB2AB53FAE,
+	VideoPlayer_get_targetTexture_Injected_m5047509F0324A670EAA80963BCB66F504AAD1B4C,
 	VideoPlayer_set_targetTexture_Injected_m6B6934A931A38D42F7F070755F46584D2AEE1B26,
 	VideoPlayer_Prepare_Injected_m946CDD19D59354A22257F58821F870E0E6BE3066,
 	VideoPlayer_get_isPrepared_Injected_m153FE64618686CFAF64685210AE685ED4DD3D378,
@@ -123,6 +137,8 @@ static Il2CppMethodPointer s_methodPointers[64] =
 	VideoPlayer_set_playOnAwake_Injected_m8AEA7124AD5AB3A9C1DFF7833C32F4D1587B801D,
 	VideoPlayer_Play_Injected_m6AB297C015723C8F94E805F269EF8A03D1E7835A,
 	VideoPlayer_Stop_Injected_mD404E9FE0EE18FE42FAE2D9D927D211F18A934E7,
+	VideoPlayer_get_isPlaying_Injected_mAE638F31F731B79322962B2B53A02BCB48B97C4B,
+	VideoPlayer_get_isLooping_Injected_mF6A20A50EA34AC17FAF9C7EAE417FDB75D48B545,
 	VideoPlayer_set_isLooping_Injected_mDFF375EC3EA1A2167C2589C9D52836677A63F46D,
 	VideoPlayer_set_skipOnDrop_Injected_mD7771E4E8505EC86B4F7BE52936A6546C7491303,
 	VideoPlayer_get_width_Injected_m31D2CE3B7071BA0E39AE32C41381B8E2ADCF4706,
@@ -145,78 +161,86 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[2] =
 	{ 0x06000001, VideoClipPlayable_GetHandle_m1D990903234220E9FE756F2DA895650EBDC1415D_AdjustorThunk },
 	{ 0x06000002, VideoClipPlayable_Equals_mDBA2CCE1368B628829B065EA8DEDE84512B2723E_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[64] = 
+static const int32_t s_InvokerIndices[72] = 
 {
-	14111,
-	7801,
-	14289,
-	14269,
-	14269,
-	23358,
-	23358,
-	10786,
-	10849,
-	10849,
-	10786,
-	10849,
-	14289,
-	13884,
-	10652,
-	10652,
-	14289,
-	14289,
-	10652,
-	10652,
-	14269,
-	14269,
-	10786,
-	10849,
-	10849,
-	10849,
-	10849,
-	10652,
-	10849,
-	10849,
-	23510,
-	20863,
-	23510,
-	23510,
-	23510,
-	20870,
-	23510,
-	20855,
-	14289,
-	20701,
-	20698,
-	20702,
-	20701,
-	20702,
-	23508,
-	22780,
-	20699,
-	20699,
-	23508,
-	23508,
-	20699,
-	20699,
-	23358,
-	23358,
-	20701,
-	20699,
-	5450,
-	10849,
-	5450,
-	5458,
-	5450,
-	5449,
-	5450,
-	5437,
+	16238,
+	9179,
+	16424,
+	16399,
+	16399,
+	26365,
+	26365,
+	12540,
+	12540,
+	12609,
+	12609,
+	12540,
+	16208,
+	12609,
+	16424,
+	15994,
+	12397,
+	12397,
+	16424,
+	16424,
+	15994,
+	15994,
+	12397,
+	12397,
+	16399,
+	16399,
+	12540,
+	12609,
+	12609,
+	12609,
+	12609,
+	12397,
+	12609,
+	12609,
+	26522,
+	23550,
+	26522,
+	26522,
+	26522,
+	23557,
+	26522,
+	23542,
+	16424,
+	23387,
+	23387,
+	23384,
+	23388,
+	23387,
+	25984,
+	23388,
+	26520,
+	25739,
+	23385,
+	23385,
+	26520,
+	26520,
+	25739,
+	25739,
+	23385,
+	23385,
+	26365,
+	26365,
+	23387,
+	23385,
+	6432,
+	12609,
+	6432,
+	6440,
+	6432,
+	6431,
+	6432,
+	6419,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_VideoModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_VideoModule_CodeGenModule = 
 {
 	"UnityEngine.VideoModule.dll",
-	64,
+	72,
 	s_methodPointers,
 	2,
 	s_adjustorThunks,
