@@ -438,6 +438,10 @@ void RegisterAllStrippedInternalCalls()
 
 	//Start Registrations for type : Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderHandle
 
+		//System.Void Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderHandle::GetByName_Unsafe_Injected(Unity.Profiling.ProfilerCategory&,System.Char*,System.Int32,Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderHandle&)
+		void Register_Unity_Profiling_LowLevel_Unsafe_ProfilerRecorderHandle_GetByName_Unsafe_Injected();
+		Register_Unity_Profiling_LowLevel_Unsafe_ProfilerRecorderHandle_GetByName_Unsafe_Injected();
+
 		//System.Void Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderHandle::GetByName__Unmanaged_Injected(Unity.Profiling.ProfilerCategory&,System.Byte*,System.Int32,Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderHandle&)
 		void Register_Unity_Profiling_LowLevel_Unsafe_ProfilerRecorderHandle_GetByName__Unmanaged_Injected();
 		Register_Unity_Profiling_LowLevel_Unsafe_ProfilerRecorderHandle_GetByName__Unmanaged_Injected();
@@ -822,6 +826,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Animator_SetFloatID_Injected();
 		Register_UnityEngine_Animator_SetFloatID_Injected();
 
+		//System.Void UnityEngine.Animator::SetFloatStringDamp_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,System.Single,System.Single,System.Single)
+		void Register_UnityEngine_Animator_SetFloatStringDamp_Injected();
+		Register_UnityEngine_Animator_SetFloatStringDamp_Injected();
+
 		//System.Void UnityEngine.Animator::SetFloatString_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,System.Single)
 		void Register_UnityEngine_Animator_SetFloatString_Injected();
 		Register_UnityEngine_Animator_SetFloatString_Injected();
@@ -885,6 +893,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Boolean UnityEngine.Application::get_runInBackground()
 		void Register_UnityEngine_Application_get_runInBackground();
 		Register_UnityEngine_Application_get_runInBackground();
+
+		//System.Int32 UnityEngine.Application::get_targetFrameRate()
+		void Register_UnityEngine_Application_get_targetFrameRate();
+		Register_UnityEngine_Application_get_targetFrameRate();
 
 		//System.Int32 UnityEngine.Application::get_unityVersionMaj()
 		void Register_UnityEngine_Application_get_unityVersionMaj();
@@ -1149,6 +1161,10 @@ void RegisterAllStrippedInternalCalls()
 	//End Registrations for type : UnityEngine.Bindings.BindingsAllocator
 
 	//Start Registrations for type : UnityEngine.Bounds
+
+		//System.Boolean UnityEngine.Bounds::Internal_Contains(UnityEngine.Vector3&)
+		void Register_UnityEngine_Bounds_Internal_Contains();
+		Register_UnityEngine_Bounds_Internal_Contains();
 
 		//System.Boolean UnityEngine.Bounds::IntersectRayAABB(UnityEngine.Ray&,UnityEngine.Bounds&,System.Single&)
 		void Register_UnityEngine_Bounds_IntersectRayAABB();
@@ -2124,6 +2140,14 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Display
 
+	//Start Registrations for type : UnityEngine.DynamicGI
+
+		//System.Void UnityEngine.DynamicGI::UpdateEnvironment()
+		void Register_UnityEngine_DynamicGI_UpdateEnvironment();
+		Register_UnityEngine_DynamicGI_UpdateEnvironment();
+
+	//End Registrations for type : UnityEngine.DynamicGI
+
 	//Start Registrations for type : UnityEngine.Event
 
 		//System.Boolean UnityEngine.Event::PopEvent_Injected(System.IntPtr)
@@ -2417,6 +2441,10 @@ void RegisterAllStrippedInternalCalls()
 	//End Registrations for type : UnityEngine.Font
 
 	//Start Registrations for type : UnityEngine.FrameTimingManager
+
+		//System.Boolean UnityEngine.FrameTimingManager::IsFeatureEnabled()
+		void Register_UnityEngine_FrameTimingManager_IsFeatureEnabled();
+		Register_UnityEngine_FrameTimingManager_IsFeatureEnabled();
 
 		//System.UInt32 UnityEngine.FrameTimingManager::GetLatestTimings_Injected(System.UInt32,UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_FrameTimingManager_GetLatestTimings_Injected();
@@ -3502,6 +3530,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Light_set_range_Injected();
 		Register_UnityEngine_Light_set_range_Injected();
 
+		//System.Void UnityEngine.Light::set_renderMode_Injected(System.IntPtr,UnityEngine.LightRenderMode)
+		void Register_UnityEngine_Light_set_renderMode_Injected();
+		Register_UnityEngine_Light_set_renderMode_Injected();
+
 		//System.Void UnityEngine.Light::set_renderingLayerMask_Injected(System.IntPtr,System.Int32)
 		void Register_UnityEngine_Light_set_renderingLayerMask_Injected();
 		Register_UnityEngine_Light_set_renderingLayerMask_Injected();
@@ -3862,6 +3894,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Material_GetTagImpl_Injected();
 		Register_UnityEngine_Material_GetTagImpl_Injected();
 
+		//System.Void UnityEngine.Material::GetTextureScaleAndOffsetImpl_Injected(System.IntPtr,System.Int32,UnityEngine.Vector4&)
+		void Register_UnityEngine_Material_GetTextureScaleAndOffsetImpl_Injected();
+		Register_UnityEngine_Material_GetTextureScaleAndOffsetImpl_Injected();
+
 		//System.Void UnityEngine.Material::SetColorImpl_Injected(System.IntPtr,System.Int32,UnityEngine.Color&)
 		void Register_UnityEngine_Material_SetColorImpl_Injected();
 		Register_UnityEngine_Material_SetColorImpl_Injected();
@@ -3898,6 +3934,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Material_SetMatrixImpl_Injected();
 		Register_UnityEngine_Material_SetMatrixImpl_Injected();
 
+		//System.Void UnityEngine.Material::SetOverrideTag_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Material_SetOverrideTag_Injected();
+		Register_UnityEngine_Material_SetOverrideTag_Injected();
+
 		//System.Void UnityEngine.Material::SetShaderKeywords_Injected(System.IntPtr,System.String[])
 		void Register_UnityEngine_Material_SetShaderKeywords_Injected();
 		Register_UnityEngine_Material_SetShaderKeywords_Injected();
@@ -3906,6 +3946,14 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Material_SetTextureImpl_Injected();
 		Register_UnityEngine_Material_SetTextureImpl_Injected();
 
+		//System.Void UnityEngine.Material::SetTextureOffsetImpl_Injected(System.IntPtr,System.Int32,UnityEngine.Vector2&)
+		void Register_UnityEngine_Material_SetTextureOffsetImpl_Injected();
+		Register_UnityEngine_Material_SetTextureOffsetImpl_Injected();
+
+		//System.Void UnityEngine.Material::SetTextureScaleImpl_Injected(System.IntPtr,System.Int32,UnityEngine.Vector2&)
+		void Register_UnityEngine_Material_SetTextureScaleImpl_Injected();
+		Register_UnityEngine_Material_SetTextureScaleImpl_Injected();
+
 		//System.Void UnityEngine.Material::SetVectorArrayImpl_Injected(System.IntPtr,System.Int32,UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32)
 		void Register_UnityEngine_Material_SetVectorArrayImpl_Injected();
 		Register_UnityEngine_Material_SetVectorArrayImpl_Injected();
@@ -3913,6 +3961,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Material::set_enableInstancing_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_Material_set_enableInstancing_Injected();
 		Register_UnityEngine_Material_set_enableInstancing_Injected();
+
+		//System.Void UnityEngine.Material::set_globalIlluminationFlags_Injected(System.IntPtr,UnityEngine.MaterialGlobalIlluminationFlags)
+		void Register_UnityEngine_Material_set_globalIlluminationFlags_Injected();
+		Register_UnityEngine_Material_set_globalIlluminationFlags_Injected();
 
 		//System.Void UnityEngine.Material::set_renderQueue_Injected(System.IntPtr,System.Int32)
 		void Register_UnityEngine_Material_set_renderQueue_Injected();
@@ -4722,6 +4774,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_ParticleSystem_MainModule_set_duration();
 		Register_UnityEngine_ParticleSystem_MainModule_set_duration();
 
+		//System.Void UnityEngine.ParticleSystem/MainModule::set_gravityModifierBlittable_Injected(UnityEngine.ParticleSystem/MainModule&,UnityEngine.ParticleSystem/MinMaxCurveBlittable&)
+		void Register_UnityEngine_ParticleSystem_MainModule_set_gravityModifierBlittable_Injected();
+		Register_UnityEngine_ParticleSystem_MainModule_set_gravityModifierBlittable_Injected();
+
 		//System.Void UnityEngine.ParticleSystem/MainModule::set_loop(System.Boolean)
 		void Register_UnityEngine_ParticleSystem_MainModule_set_loop();
 		Register_UnityEngine_ParticleSystem_MainModule_set_loop();
@@ -4768,6 +4824,30 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.ParticleSystem/MainModule
 
+	//Start Registrations for type : UnityEngine.ParticleSystem/NoiseModule
+
+		//System.Void UnityEngine.ParticleSystem/NoiseModule::set_enabled(System.Boolean)
+		void Register_UnityEngine_ParticleSystem_NoiseModule_set_enabled();
+		Register_UnityEngine_ParticleSystem_NoiseModule_set_enabled();
+
+		//System.Void UnityEngine.ParticleSystem/NoiseModule::set_frequency(System.Single)
+		void Register_UnityEngine_ParticleSystem_NoiseModule_set_frequency();
+		Register_UnityEngine_ParticleSystem_NoiseModule_set_frequency();
+
+		//System.Void UnityEngine.ParticleSystem/NoiseModule::set_quality(UnityEngine.ParticleSystemNoiseQuality)
+		void Register_UnityEngine_ParticleSystem_NoiseModule_set_quality();
+		Register_UnityEngine_ParticleSystem_NoiseModule_set_quality();
+
+		//System.Void UnityEngine.ParticleSystem/NoiseModule::set_scrollSpeedBlittable_Injected(UnityEngine.ParticleSystem/NoiseModule&,UnityEngine.ParticleSystem/MinMaxCurveBlittable&)
+		void Register_UnityEngine_ParticleSystem_NoiseModule_set_scrollSpeedBlittable_Injected();
+		Register_UnityEngine_ParticleSystem_NoiseModule_set_scrollSpeedBlittable_Injected();
+
+		//System.Void UnityEngine.ParticleSystem/NoiseModule::set_strengthBlittable_Injected(UnityEngine.ParticleSystem/NoiseModule&,UnityEngine.ParticleSystem/MinMaxCurveBlittable&)
+		void Register_UnityEngine_ParticleSystem_NoiseModule_set_strengthBlittable_Injected();
+		Register_UnityEngine_ParticleSystem_NoiseModule_set_strengthBlittable_Injected();
+
+	//End Registrations for type : UnityEngine.ParticleSystem/NoiseModule
+
 	//Start Registrations for type : UnityEngine.ParticleSystem/ShapeModule
 
 		//System.Void UnityEngine.ParticleSystem/ShapeModule::set_angle(System.Single)
@@ -4782,11 +4862,39 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_ParticleSystem_ShapeModule_set_rotation_Injected();
 		Register_UnityEngine_ParticleSystem_ShapeModule_set_rotation_Injected();
 
+		//System.Void UnityEngine.ParticleSystem/ShapeModule::set_scale_Injected(UnityEngine.ParticleSystem/ShapeModule&,UnityEngine.Vector3&)
+		void Register_UnityEngine_ParticleSystem_ShapeModule_set_scale_Injected();
+		Register_UnityEngine_ParticleSystem_ShapeModule_set_scale_Injected();
+
 		//System.Void UnityEngine.ParticleSystem/ShapeModule::set_shapeType(UnityEngine.ParticleSystemShapeType)
 		void Register_UnityEngine_ParticleSystem_ShapeModule_set_shapeType();
 		Register_UnityEngine_ParticleSystem_ShapeModule_set_shapeType();
 
 	//End Registrations for type : UnityEngine.ParticleSystem/ShapeModule
+
+	//Start Registrations for type : UnityEngine.ParticleSystem/VelocityOverLifetimeModule
+
+		//System.Void UnityEngine.ParticleSystem/VelocityOverLifetimeModule::set_enabled(System.Boolean)
+		void Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_enabled();
+		Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_enabled();
+
+		//System.Void UnityEngine.ParticleSystem/VelocityOverLifetimeModule::set_space(UnityEngine.ParticleSystemSimulationSpace)
+		void Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_space();
+		Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_space();
+
+		//System.Void UnityEngine.ParticleSystem/VelocityOverLifetimeModule::set_xBlittable_Injected(UnityEngine.ParticleSystem/VelocityOverLifetimeModule&,UnityEngine.ParticleSystem/MinMaxCurveBlittable&)
+		void Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_xBlittable_Injected();
+		Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_xBlittable_Injected();
+
+		//System.Void UnityEngine.ParticleSystem/VelocityOverLifetimeModule::set_yBlittable_Injected(UnityEngine.ParticleSystem/VelocityOverLifetimeModule&,UnityEngine.ParticleSystem/MinMaxCurveBlittable&)
+		void Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_yBlittable_Injected();
+		Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_yBlittable_Injected();
+
+		//System.Void UnityEngine.ParticleSystem/VelocityOverLifetimeModule::set_zBlittable_Injected(UnityEngine.ParticleSystem/VelocityOverLifetimeModule&,UnityEngine.ParticleSystem/MinMaxCurveBlittable&)
+		void Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_zBlittable_Injected();
+		Register_UnityEngine_ParticleSystem_VelocityOverLifetimeModule_set_zBlittable_Injected();
+
+	//End Registrations for type : UnityEngine.ParticleSystem/VelocityOverLifetimeModule
 
 	//Start Registrations for type : UnityEngine.ParticleSystemRenderer
 
@@ -5105,6 +5213,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Int32 UnityEngine.QualitySettings::get_antiAliasing()
 		void Register_UnityEngine_QualitySettings_get_antiAliasing();
 		Register_UnityEngine_QualitySettings_get_antiAliasing();
+
+		//System.Int32 UnityEngine.QualitySettings::get_globalTextureMipmapLimit()
+		void Register_UnityEngine_QualitySettings_get_globalTextureMipmapLimit();
+		Register_UnityEngine_QualitySettings_get_globalTextureMipmapLimit();
 
 		//System.Int32 UnityEngine.QualitySettings::get_maximumLODLevel()
 		void Register_UnityEngine_QualitySettings_get_maximumLODLevel();
@@ -5489,6 +5601,10 @@ void RegisterAllStrippedInternalCalls()
 		//UnityEngine.Material[] UnityEngine.Renderer::GetSharedMaterialArray_Injected(System.IntPtr)
 		void Register_UnityEngine_Renderer_GetSharedMaterialArray_Injected();
 		Register_UnityEngine_Renderer_GetSharedMaterialArray_Injected();
+
+		//UnityEngine.Rendering.ShadowCastingMode UnityEngine.Renderer::get_shadowCastingMode_Injected(System.IntPtr)
+		void Register_UnityEngine_Renderer_get_shadowCastingMode_Injected();
+		Register_UnityEngine_Renderer_get_shadowCastingMode_Injected();
 
 	//End Registrations for type : UnityEngine.Renderer
 
@@ -7666,6 +7782,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Terrain_get_groupingID_Injected();
 		Register_UnityEngine_Terrain_get_groupingID_Injected();
 
+		//System.IntPtr UnityEngine.Terrain::get_materialTemplate_Injected(System.IntPtr)
+		void Register_UnityEngine_Terrain_get_materialTemplate_Injected();
+		Register_UnityEngine_Terrain_get_materialTemplate_Injected();
+
 		//System.IntPtr UnityEngine.Terrain::get_terrainData_Injected(System.IntPtr)
 		void Register_UnityEngine_Terrain_get_terrainData_Injected();
 		Register_UnityEngine_Terrain_get_terrainData_Injected();
@@ -7681,6 +7801,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Single UnityEngine.Terrain::get_treeDistance_Injected(System.IntPtr)
 		void Register_UnityEngine_Terrain_get_treeDistance_Injected();
 		Register_UnityEngine_Terrain_get_treeDistance_Injected();
+
+		//System.Void UnityEngine.Terrain::Flush_Injected(System.IntPtr)
+		void Register_UnityEngine_Terrain_Flush_Injected();
+		Register_UnityEngine_Terrain_Flush_Injected();
 
 		//System.Void UnityEngine.Terrain::GetPosition_Injected(System.IntPtr,UnityEngine.Vector3&)
 		void Register_UnityEngine_Terrain_GetPosition_Injected();
@@ -7801,6 +7925,38 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.TerrainLayer::Internal_Create(UnityEngine.TerrainLayer)
 		void Register_UnityEngine_TerrainLayer_Internal_Create();
 		Register_UnityEngine_TerrainLayer_Internal_Create();
+
+		//System.Void UnityEngine.TerrainLayer::get_maskMapRemapMax_Injected(System.IntPtr,UnityEngine.Vector4&)
+		void Register_UnityEngine_TerrainLayer_get_maskMapRemapMax_Injected();
+		Register_UnityEngine_TerrainLayer_get_maskMapRemapMax_Injected();
+
+		//System.Void UnityEngine.TerrainLayer::get_maskMapRemapMin_Injected(System.IntPtr,UnityEngine.Vector4&)
+		void Register_UnityEngine_TerrainLayer_get_maskMapRemapMin_Injected();
+		Register_UnityEngine_TerrainLayer_get_maskMapRemapMin_Injected();
+
+		//System.Void UnityEngine.TerrainLayer::set_maskMapRemapMax_Injected(System.IntPtr,UnityEngine.Vector4&)
+		void Register_UnityEngine_TerrainLayer_set_maskMapRemapMax_Injected();
+		Register_UnityEngine_TerrainLayer_set_maskMapRemapMax_Injected();
+
+		//System.Void UnityEngine.TerrainLayer::set_maskMapRemapMin_Injected(System.IntPtr,UnityEngine.Vector4&)
+		void Register_UnityEngine_TerrainLayer_set_maskMapRemapMin_Injected();
+		Register_UnityEngine_TerrainLayer_set_maskMapRemapMin_Injected();
+
+		//System.Void UnityEngine.TerrainLayer::set_metallic_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_TerrainLayer_set_metallic_Injected();
+		Register_UnityEngine_TerrainLayer_set_metallic_Injected();
+
+		//System.Void UnityEngine.TerrainLayer::set_smoothnessSource_Injected(System.IntPtr,UnityEngine.TerrainLayerSmoothnessSource)
+		void Register_UnityEngine_TerrainLayer_set_smoothnessSource_Injected();
+		Register_UnityEngine_TerrainLayer_set_smoothnessSource_Injected();
+
+		//System.Void UnityEngine.TerrainLayer::set_smoothness_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_TerrainLayer_set_smoothness_Injected();
+		Register_UnityEngine_TerrainLayer_set_smoothness_Injected();
+
+		//System.Void UnityEngine.TerrainLayer::set_specular_Injected(System.IntPtr,UnityEngine.Color&)
+		void Register_UnityEngine_TerrainLayer_set_specular_Injected();
+		Register_UnityEngine_TerrainLayer_set_specular_Injected();
 
 	//End Registrations for type : UnityEngine.TerrainLayer
 

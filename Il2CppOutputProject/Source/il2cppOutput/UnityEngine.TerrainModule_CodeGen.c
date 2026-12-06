@@ -13,6 +13,7 @@ extern void Terrain_set_treeDistance_m8836D1691B1C7BDC76725A624601E6543806C14C (
 extern void Terrain_get_detailObjectDistance_m230A961919F3B468A7F79312C164C1D50C648EBA (void);
 extern void Terrain_set_detailObjectDistance_mE8B84B8EDE307BEB41E477CC9C35F8BA3A969EDE (void);
 extern void Terrain_set_heightmapPixelError_mEE31EA7AF7F41EB82C643468B52F4B10109C7FFF (void);
+extern void Terrain_get_materialTemplate_mB3BE06B73866CF772A9B2B42069CE3AECA288DE7 (void);
 extern void Terrain_get_drawHeightmap_m41EBA9E260C303324FD8A24A9FD155001D4715FE (void);
 extern void Terrain_set_drawHeightmap_m39CA641057F8C3482CF7BADD65B1FD89106195F9 (void);
 extern void Terrain_get_allowAutoConnect_m4E9CB87D130BB118517C5504C8FB4A5CC3AA91D7 (void);
@@ -22,6 +23,7 @@ extern void Terrain_set_drawTreesAndFoliage_mCF36A66A7AC9072D3EC5706A9213CFC46D3
 extern void Terrain_SampleHeight_m460F9060BC4D5F05275391A6AC05570047EF3177 (void);
 extern void Terrain_SetNeighbors_m2FFA89D199120125D264EF7EE0BC749A35514C1E (void);
 extern void Terrain_GetPosition_m5A1020F22CA4B1818E69A3B9687668AFAB2C43F5 (void);
+extern void Terrain_Flush_m960CA9087AB6C18BE3C6B54DD993B5E728E5FA95 (void);
 extern void Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701 (void);
 extern void Terrain__ctor_m11F03EC6C1E68752DDCAE8EF2DED99CFD939FCDC (void);
 extern void Terrain_get_terrainData_Injected_m3FC31FFCC4C519951263DF3FA656AC9F74172893 (void);
@@ -30,6 +32,7 @@ extern void Terrain_set_treeDistance_Injected_m390E800853A3825EBB0E2C81D2AEB7949
 extern void Terrain_get_detailObjectDistance_Injected_mD1CCE6D59449856FDC52BC09337695F0FD212C08 (void);
 extern void Terrain_set_detailObjectDistance_Injected_m3923B4A332155FE147B50DE346AFF56B133F18FA (void);
 extern void Terrain_set_heightmapPixelError_Injected_m3100C2735FAE503656BCF831D73CA751D1737A05 (void);
+extern void Terrain_get_materialTemplate_Injected_mFF5D43AD4E441665E3CA44D692291450A1AD3A3F (void);
 extern void Terrain_get_drawHeightmap_Injected_mF0F9D18A32BD41C7C7E5D61270D1FEEA789E8210 (void);
 extern void Terrain_set_drawHeightmap_Injected_mE2A57AAA6EA7A51E3ED398692F2DC8F05D1C3D87 (void);
 extern void Terrain_get_allowAutoConnect_Injected_m74E9E8819248B352E4ED1137195ACE399A555051 (void);
@@ -39,6 +42,7 @@ extern void Terrain_set_drawTreesAndFoliage_Injected_m4E2DA7B70F4C32647D83024379
 extern void Terrain_SampleHeight_Injected_m1EAE62B9FA454DD81536367601AA303A7F872287 (void);
 extern void Terrain_SetNeighbors_Injected_m1F6944296C8F749845DD36AFC524E75B5C4EEE87 (void);
 extern void Terrain_GetPosition_Injected_m5ED8678D88B1C06DA6DBA93D6BE6040EFFB69BED (void);
+extern void Terrain_Flush_Injected_m2B22608ACE3D05577B5B3F1BDF6CDB4B078C342C (void);
 extern void TerrainCallbacks_InvokeHeightmapChangedCallback_m731ED939CBD563CCCE503062602DF5908205AD04 (void);
 extern void TerrainCallbacks_InvokeTextureChangedCallback_mB508E8B7A884854AA01AE5B88AB33E1AE40F4318 (void);
 extern void HeightmapChangedCallback__ctor_m6A7E4189E0A7A1B70EE73818B93B0FC9F613648C (void);
@@ -101,7 +105,23 @@ extern void TerrainData_get_users_Injected_m611BB0CB4A97F4E083D4A4855EDF05B6375E
 extern void TerrainLayer__ctor_m3B6D12B4296D98B5813C08DF87D09022BD8FDC74 (void);
 extern void TerrainLayer_Internal_Create_mA5EB262D9B9D9B3180705A14040FBEAA4257D3E1 (void);
 extern void TerrainLayer_get_diffuseTexture_mAF75D09F08293C26B26D7D422B4A0ACC9732DD31 (void);
+extern void TerrainLayer_set_specular_mE0E85F57BCD6D771826D57562E6EADDA4E14F538 (void);
+extern void TerrainLayer_set_metallic_mAD23C76C3953D3A6D54CFC9B399A13841F8F1E87 (void);
+extern void TerrainLayer_set_smoothness_mB79F6272E5AA2F3F103B22382A2FFEB418EB1172 (void);
+extern void TerrainLayer_get_maskMapRemapMin_m7DF5C3CD76EA311585C8AC7102DF8FE843465368 (void);
+extern void TerrainLayer_set_maskMapRemapMin_mD8778273503FD0FD05869EB86DB6EADDA553856F (void);
+extern void TerrainLayer_get_maskMapRemapMax_mE05D91C74E45DE9F2A5AB6ABE75B2BC561ED6342 (void);
+extern void TerrainLayer_set_maskMapRemapMax_m7E81C871C9AABC01E2F743E690FD3E9002DB008C (void);
+extern void TerrainLayer_set_smoothnessSource_mA80EB172154EF9768404F5D6F422254CF01CBAA6 (void);
 extern void TerrainLayer_get_diffuseTexture_Injected_m8A71C85C52DCD92A21503BD10ECD372D9CE4A314 (void);
+extern void TerrainLayer_set_specular_Injected_m4BEDC697B5CA3583E1560541A7832956A257A863 (void);
+extern void TerrainLayer_set_metallic_Injected_mE65038D85AF50D001D3F94FD39FFC00DF807024B (void);
+extern void TerrainLayer_set_smoothness_Injected_m336A8A2F366B1ECAE8311A46246323E11DA13405 (void);
+extern void TerrainLayer_get_maskMapRemapMin_Injected_m286A8A4225F5A964A639D158B963C730EA3C8063 (void);
+extern void TerrainLayer_set_maskMapRemapMin_Injected_m8B6A49438AD1B79271CABE3C61A2A6987E83AAA5 (void);
+extern void TerrainLayer_get_maskMapRemapMax_Injected_m28675FA058E9DCD09A0551A56AA4C232B416CB51 (void);
+extern void TerrainLayer_set_maskMapRemapMax_Injected_m4F681E55355E816D05632B967C12EFC113329017 (void);
+extern void TerrainLayer_set_smoothnessSource_Injected_m5182C59F36277AC7DBBF6BB297A444EA565D8B45 (void);
 extern void TerrainTileCoord__ctor_m6B6744655B9C3BA9B1A92076F07002B4B4EB899A (void);
 extern void TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC (void);
 extern void TerrainMap_CreateFromPlacement_mC7822A5F4FC2A2CB119259A48F19D364ACEC5AE7 (void);
@@ -123,7 +143,7 @@ extern void U3CU3Ec__DisplayClass2_1__ctor_mA329ED5B221AE8787EAEA1124A2A95675FDD
 extern void U3CU3Ec__DisplayClass2_1_U3CCollectTerrainsU3Eb__0_m57E871EB2399E5FB7DF78B3C9EBFBF152116AC2C (void);
 extern void SpeedTreeWindManager_UpdateWindAndWriteBufferWindParams_m23A5F63BB153D53BFFC964F460A96FBCED2E2365 (void);
 extern void SpeedTreeWindManager_UpdateWindAndWriteBufferWindParams_Injected_mD0F1307B49EF30CE91F21648F9D72849EA26A693 (void);
-static Il2CppMethodPointer s_methodPointers[116] = 
+static Il2CppMethodPointer s_methodPointers[136] = 
 {
 	Terrain_get_terrainData_m3B6C1D89471A4E1C60FC19C168DB37A011B924FD,
 	Terrain_get_treeDistance_mE5394C9AAD12F1BD5474B51615D2E3906404F77A,
@@ -131,6 +151,7 @@ static Il2CppMethodPointer s_methodPointers[116] =
 	Terrain_get_detailObjectDistance_m230A961919F3B468A7F79312C164C1D50C648EBA,
 	Terrain_set_detailObjectDistance_mE8B84B8EDE307BEB41E477CC9C35F8BA3A969EDE,
 	Terrain_set_heightmapPixelError_mEE31EA7AF7F41EB82C643468B52F4B10109C7FFF,
+	Terrain_get_materialTemplate_mB3BE06B73866CF772A9B2B42069CE3AECA288DE7,
 	Terrain_get_drawHeightmap_m41EBA9E260C303324FD8A24A9FD155001D4715FE,
 	Terrain_set_drawHeightmap_m39CA641057F8C3482CF7BADD65B1FD89106195F9,
 	Terrain_get_allowAutoConnect_m4E9CB87D130BB118517C5504C8FB4A5CC3AA91D7,
@@ -140,6 +161,7 @@ static Il2CppMethodPointer s_methodPointers[116] =
 	Terrain_SampleHeight_m460F9060BC4D5F05275391A6AC05570047EF3177,
 	Terrain_SetNeighbors_m2FFA89D199120125D264EF7EE0BC749A35514C1E,
 	Terrain_GetPosition_m5A1020F22CA4B1818E69A3B9687668AFAB2C43F5,
+	Terrain_Flush_m960CA9087AB6C18BE3C6B54DD993B5E728E5FA95,
 	Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701,
 	Terrain__ctor_m11F03EC6C1E68752DDCAE8EF2DED99CFD939FCDC,
 	Terrain_get_terrainData_Injected_m3FC31FFCC4C519951263DF3FA656AC9F74172893,
@@ -148,6 +170,7 @@ static Il2CppMethodPointer s_methodPointers[116] =
 	Terrain_get_detailObjectDistance_Injected_mD1CCE6D59449856FDC52BC09337695F0FD212C08,
 	Terrain_set_detailObjectDistance_Injected_m3923B4A332155FE147B50DE346AFF56B133F18FA,
 	Terrain_set_heightmapPixelError_Injected_m3100C2735FAE503656BCF831D73CA751D1737A05,
+	Terrain_get_materialTemplate_Injected_mFF5D43AD4E441665E3CA44D692291450A1AD3A3F,
 	Terrain_get_drawHeightmap_Injected_mF0F9D18A32BD41C7C7E5D61270D1FEEA789E8210,
 	Terrain_set_drawHeightmap_Injected_mE2A57AAA6EA7A51E3ED398692F2DC8F05D1C3D87,
 	Terrain_get_allowAutoConnect_Injected_m74E9E8819248B352E4ED1137195ACE399A555051,
@@ -157,6 +180,7 @@ static Il2CppMethodPointer s_methodPointers[116] =
 	Terrain_SampleHeight_Injected_m1EAE62B9FA454DD81536367601AA303A7F872287,
 	Terrain_SetNeighbors_Injected_m1F6944296C8F749845DD36AFC524E75B5C4EEE87,
 	Terrain_GetPosition_Injected_m5ED8678D88B1C06DA6DBA93D6BE6040EFFB69BED,
+	Terrain_Flush_Injected_m2B22608ACE3D05577B5B3F1BDF6CDB4B078C342C,
 	TerrainCallbacks_InvokeHeightmapChangedCallback_m731ED939CBD563CCCE503062602DF5908205AD04,
 	TerrainCallbacks_InvokeTextureChangedCallback_mB508E8B7A884854AA01AE5B88AB33E1AE40F4318,
 	HeightmapChangedCallback__ctor_m6A7E4189E0A7A1B70EE73818B93B0FC9F613648C,
@@ -219,7 +243,23 @@ static Il2CppMethodPointer s_methodPointers[116] =
 	TerrainLayer__ctor_m3B6D12B4296D98B5813C08DF87D09022BD8FDC74,
 	TerrainLayer_Internal_Create_mA5EB262D9B9D9B3180705A14040FBEAA4257D3E1,
 	TerrainLayer_get_diffuseTexture_mAF75D09F08293C26B26D7D422B4A0ACC9732DD31,
+	TerrainLayer_set_specular_mE0E85F57BCD6D771826D57562E6EADDA4E14F538,
+	TerrainLayer_set_metallic_mAD23C76C3953D3A6D54CFC9B399A13841F8F1E87,
+	TerrainLayer_set_smoothness_mB79F6272E5AA2F3F103B22382A2FFEB418EB1172,
+	TerrainLayer_get_maskMapRemapMin_m7DF5C3CD76EA311585C8AC7102DF8FE843465368,
+	TerrainLayer_set_maskMapRemapMin_mD8778273503FD0FD05869EB86DB6EADDA553856F,
+	TerrainLayer_get_maskMapRemapMax_mE05D91C74E45DE9F2A5AB6ABE75B2BC561ED6342,
+	TerrainLayer_set_maskMapRemapMax_m7E81C871C9AABC01E2F743E690FD3E9002DB008C,
+	TerrainLayer_set_smoothnessSource_mA80EB172154EF9768404F5D6F422254CF01CBAA6,
 	TerrainLayer_get_diffuseTexture_Injected_m8A71C85C52DCD92A21503BD10ECD372D9CE4A314,
+	TerrainLayer_set_specular_Injected_m4BEDC697B5CA3583E1560541A7832956A257A863,
+	TerrainLayer_set_metallic_Injected_mE65038D85AF50D001D3F94FD39FFC00DF807024B,
+	TerrainLayer_set_smoothness_Injected_m336A8A2F366B1ECAE8311A46246323E11DA13405,
+	TerrainLayer_get_maskMapRemapMin_Injected_m286A8A4225F5A964A639D158B963C730EA3C8063,
+	TerrainLayer_set_maskMapRemapMin_Injected_m8B6A49438AD1B79271CABE3C61A2A6987E83AAA5,
+	TerrainLayer_get_maskMapRemapMax_Injected_m28675FA058E9DCD09A0551A56AA4C232B416CB51,
+	TerrainLayer_set_maskMapRemapMax_Injected_m4F681E55355E816D05632B967C12EFC113329017,
+	TerrainLayer_set_smoothnessSource_Injected_m5182C59F36277AC7DBBF6BB297A444EA565D8B45,
 	TerrainTileCoord__ctor_m6B6744655B9C3BA9B1A92076F07002B4B4EB899A,
 	TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC,
 	TerrainMap_CreateFromPlacement_mC7822A5F4FC2A2CB119259A48F19D364ACEC5AE7,
@@ -245,132 +285,152 @@ static Il2CppMethodPointer s_methodPointers[116] =
 extern void TerrainTileCoord__ctor_m6B6744655B9C3BA9B1A92076F07002B4B4EB899A_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[1] = 
 {
-	{ 0x06000060, TerrainTileCoord__ctor_m6B6744655B9C3BA9B1A92076F07002B4B4EB899A_AdjustorThunk },
+	{ 0x06000074, TerrainTileCoord__ctor_m6B6744655B9C3BA9B1A92076F07002B4B4EB899A_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[116] = 
+static const int32_t s_InvokerIndices[136] = 
 {
-	16208,
-	16316,
-	12708,
-	16316,
-	12708,
-	12708,
-	15994,
-	12397,
-	15994,
-	16136,
-	15994,
-	12397,
-	10947,
-	2190,
-	16412,
-	27893,
-	16424,
+	16257,
+	16365,
+	12746,
+	16365,
+	12746,
+	12746,
+	16257,
+	16043,
+	12435,
+	16043,
+	16185,
+	16043,
+	12435,
+	10980,
+	2195,
+	16461,
+	16473,
+	27953,
+	16473,
+	26043,
+	26325,
+	23449,
+	26325,
+	23449,
+	23449,
+	26043,
+	25798,
+	23444,
+	25798,
+	25986,
+	25798,
+	23444,
+	22876,
+	18396,
+	23443,
+	26580,
+	21303,
+	19694,
+	6448,
+	3049,
+	6448,
+	2197,
+	16257,
+	16365,
+	16185,
+	16473,
+	9009,
+	16185,
+	9009,
 	25984,
-	26265,
-	23390,
-	26265,
-	23390,
-	23390,
-	25739,
-	23385,
-	25739,
-	25927,
-	25739,
-	23385,
-	22816,
-	18341,
-	23384,
-	21244,
-	19637,
-	6432,
-	3042,
-	6432,
-	2192,
-	16208,
-	16316,
-	16136,
-	16424,
-	8981,
-	16136,
-	8981,
-	25925,
-	16208,
-	16136,
-	16136,
-	16412,
-	16136,
-	16412,
-	15989,
-	1871,
-	1871,
-	4015,
-	1871,
-	1871,
-	4015,
-	5074,
-	5133,
-	16208,
-	16208,
-	16208,
-	1871,
-	1871,
-	16136,
-	16316,
-	16136,
-	16136,
-	16136,
-	16208,
-	16208,
-	27993,
-	25984,
-	25927,
-	23384,
-	23384,
-	23384,
-	17923,
-	17923,
-	20188,
-	20612,
-	19577,
-	23384,
-	26118,
-	17923,
-	26265,
-	25927,
-	26118,
-	26118,
-	16424,
-	26522,
-	16208,
-	25984,
-	5927,
-	4988,
-	20548,
-	19396,
-	16208,
-	16424,
-	2910,
-	2369,
-	5927,
-	16136,
-	16424,
-	8981,
-	27832,
-	27993,
-	26104,
-	27993,
-	16424,
-	16424,
-	8981,
-	20969,
-	20974,
+	16257,
+	16185,
+	16185,
+	16461,
+	16185,
+	16461,
+	16038,
+	1876,
+	1876,
+	4023,
+	1876,
+	1876,
+	4023,
+	5084,
+	5143,
+	16257,
+	16257,
+	16257,
+	1876,
+	1876,
+	16185,
+	16365,
+	16185,
+	16185,
+	16185,
+	16257,
+	16257,
+	28053,
+	26043,
+	25986,
+	23443,
+	23443,
+	23443,
+	17977,
+	17977,
+	20245,
+	20671,
+	19634,
+	23443,
+	26177,
+	17977,
+	26325,
+	25986,
+	26177,
+	26177,
+	16473,
+	26582,
+	16257,
+	12442,
+	12746,
+	12746,
+	16464,
+	12843,
+	16464,
+	12843,
+	12578,
+	26043,
+	23443,
+	23449,
+	23449,
+	23443,
+	23443,
+	23443,
+	23443,
+	23446,
+	5942,
+	4998,
+	20607,
+	19452,
+	16257,
+	16473,
+	2917,
+	2375,
+	5942,
+	16185,
+	16473,
+	9009,
+	27892,
+	28053,
+	26163,
+	28053,
+	16473,
+	16473,
+	9009,
+	21028,
+	21033,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_TerrainModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_TerrainModule_CodeGenModule = 
 {
 	"UnityEngine.TerrainModule.dll",
-	116,
+	136,
 	s_methodPointers,
 	1,
 	s_adjustorThunks,

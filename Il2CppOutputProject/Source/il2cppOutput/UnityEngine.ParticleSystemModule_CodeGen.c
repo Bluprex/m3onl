@@ -27,7 +27,9 @@ extern void ParticleSystem_EmitOld_Internal_mD22E235F6AB32455147A7DAF814AC8B4949
 extern void ParticleSystem_get_main_mD86DFCD96150E2CE760CD2F37052BB3BCA33C189 (void);
 extern void ParticleSystem_get_emission_mD9402CE632A3607DA0B0486F9F58F7FB2B44CF08 (void);
 extern void ParticleSystem_get_shape_mD7F072CC18587858138AA7B3A882995493AA7C80 (void);
+extern void ParticleSystem_get_velocityOverLifetime_m84189E42E4B97EF44B66BC1FBB9FA0F15F05B535 (void);
 extern void ParticleSystem_get_colorOverLifetime_mD8C72661EFE9BB063126752E744544EE2FF5814C (void);
+extern void ParticleSystem_get_noise_mD4AE98A6B9E105221D85EC9940FEA8C3C0CEF8D2 (void);
 extern void ParticleSystem__ctor_mABC4A409D6EC077A89AD3AEF259CE48D32EC47EF (void);
 extern void ParticleSystem_get_isPlaying_Injected_mCA306D63F4BAA0ABD4EB33C1E16EE7A5D91C7B6D (void);
 extern void ParticleSystem_GetParticleCurrentSize3D_Injected_m16309D12ED0149235899898D68B1A4E4B4656603 (void);
@@ -55,6 +57,8 @@ extern void MainModule_set_startSize_m44C3A39EAF1AE9A526A126D93160128223BE827B (
 extern void MainModule_set_startSizeBlittable_mC7D089E7A8B49C778B902E0F8EDD4F36F5CEB75F (void);
 extern void MainModule_set_startColor_m504911284CAC53A7C1B97B5D01BBDD2FA67D0E7A (void);
 extern void MainModule_set_startColorBlittable_m2749A717664C1823302C3C43B4BED4E5A54FD88F (void);
+extern void MainModule_set_gravityModifier_m398D2C7F10E389C0EA365640A54D2C0C151A42A7 (void);
+extern void MainModule_set_gravityModifierBlittable_mE28D3D73C81DD163F2D7F10A843470049AA27523 (void);
 extern void MainModule_get_simulationSpace_m03E205A92F6CF911F0CD82DA457D156609C02ADC (void);
 extern void MainModule_set_simulationSpace_m23D533E66925AABF0C336894FBF2FF03FF3891BC (void);
 extern void MainModule_get_customSimulationSpace_mCCB54D66ACBD9DFDC0A8DF80EB569658C1F6FAEF (void);
@@ -70,6 +74,7 @@ extern void MainModule_set_startLifetimeBlittable_Injected_m721D7068C637B742782A
 extern void MainModule_set_startSpeedBlittable_Injected_mA2CD338051BB687B6FB2517E1DE7C516C0A35268 (void);
 extern void MainModule_set_startSizeBlittable_Injected_mCB39D7026130FFA9FF065421C5207911C874B1E9 (void);
 extern void MainModule_set_startColorBlittable_Injected_mC318434462FDD5AC859AC1333FEAA69B449C9ADF (void);
+extern void MainModule_set_gravityModifierBlittable_Injected_m6AEA81C2E683B3C5377098DA8064C0BAF156CE6C (void);
 extern void MainModule_get_customSimulationSpace_Injected_mB04EC5D81FD0D133F2F8B649B447B833E5D5DD2D (void);
 extern void EmissionModule__ctor_m6AE98CC2103BECB52B7551D1304E733AE8BD70B1 (void);
 extern void EmissionModule_set_rateOverTime_m71BF3C0A80EA572CD87EFF5944E8FA680F51DC20 (void);
@@ -85,7 +90,9 @@ extern void ShapeModule_set_shapeType_m4B5D1EA91037AD7065FE1D23652D919FED4D6D7F 
 extern void ShapeModule_set_radius_m37F79E13EB60FA39EAE36B49DAC4AC880416E89C (void);
 extern void ShapeModule_set_angle_m62F5F037CD1DF55172B2D64DBF8271F9F917133A (void);
 extern void ShapeModule_set_rotation_mC7C4460F6428F4680557054777FB4B91E2803679 (void);
+extern void ShapeModule_set_scale_mDA84B80016FDA6B6EE181B108C3E59A2FFF9143D (void);
 extern void ShapeModule_set_rotation_Injected_mF26EE507062238EC86CC8F1911B65CE42320E0C9 (void);
+extern void ShapeModule_set_scale_Injected_m4E8142F9DBC7E863A3BF62FA1FA2FB5F7AEF44FA (void);
 extern void Particle_set_lifetime_m29360AF093721364BF46996EE1D400256DB95911 (void);
 extern void Particle_get_position_m3EDB68F03D6EC0F086D6FF6F25ABE7D0E1111837 (void);
 extern void Particle_set_position_mE9103000DB4EA6CE09D25650F5A2915731F7A63E (void);
@@ -124,11 +131,33 @@ extern void MinMaxGradient_op_Implicit_mAA6154D6644E72BBA49EB34DC957538EE929DE02
 extern void MinMaxGradient_op_Implicit_m8568E0D8DD06940C6A710801B3FC41BB5307298B (void);
 extern void MinMaxGradientBlittable_op_Implicit_mF9288E878F5C6F9419BF1D7C4FE49BF0398479E2 (void);
 extern void MinMaxGradientBlittable_FromMixMaxGradient_m2DD237B2AFD0891D932D04A572960448DA49FD42 (void);
+extern void VelocityOverLifetimeModule__ctor_m64A15E09916657384A99217570EB78F31A09E10A (void);
+extern void VelocityOverLifetimeModule_set_enabled_m51615A28ABE90C2535928EA53410DDDF22758F47 (void);
+extern void VelocityOverLifetimeModule_set_x_m667368604CF8D09F133E552E21CBD3DC344281A0 (void);
+extern void VelocityOverLifetimeModule_set_xBlittable_m891E563C2CF7D0C8AB96165547ED62B1DBDA9110 (void);
+extern void VelocityOverLifetimeModule_set_y_m4B08D16D7F274567CC18790702C8F3C53A443089 (void);
+extern void VelocityOverLifetimeModule_set_yBlittable_mB2278F6021E970BFE52F8F9D8FC9EAB4FD6AF24A (void);
+extern void VelocityOverLifetimeModule_set_z_m8B5A03C2D6E06CD7C6177BD321E9121E96D1D889 (void);
+extern void VelocityOverLifetimeModule_set_zBlittable_m48666295F00678401380ED6AE6257AA162A8AD7C (void);
+extern void VelocityOverLifetimeModule_set_space_mF83B9ADF51257F5DB3D657FA3D446A479E10A0AE (void);
+extern void VelocityOverLifetimeModule_set_xBlittable_Injected_mB3FA9E4B51F1A98B5C19DEFD35A5C0E11366F66F (void);
+extern void VelocityOverLifetimeModule_set_yBlittable_Injected_mF9A904D56A66EAFFADBF3E9620149408B782C66A (void);
+extern void VelocityOverLifetimeModule_set_zBlittable_Injected_m51B3EC30F730BF1250241386E1DF90B526BB8ED7 (void);
 extern void ColorOverLifetimeModule__ctor_m3870A84520D71E559FF26F8592B98865763E42F3 (void);
 extern void ColorOverLifetimeModule_set_enabled_m356D3ABCE0A5B979105F546C2EAA54702297059C (void);
 extern void ColorOverLifetimeModule_set_color_m054950B589DA58FFD5BDBC10A70304BF89E3C86B (void);
 extern void ColorOverLifetimeModule_set_colorBlittable_m22CA883F85BE04046D41E0DC1577433E9CF7AE82 (void);
 extern void ColorOverLifetimeModule_set_colorBlittable_Injected_m0F955F732244BC32336E95D31EBF3258FE4898EB (void);
+extern void NoiseModule__ctor_mAE186A9753FFAE5BAE558B5CF190DAAB7DE90893 (void);
+extern void NoiseModule_set_enabled_m2BC18924D45F2AB9E6D7558A299B06C42FE0E655 (void);
+extern void NoiseModule_set_strength_m244E401B03D2704B76D7F98F8C393EE47D8D0812 (void);
+extern void NoiseModule_set_strengthBlittable_mACDFEC84BE4D392ABC5BFE6485D75BB75C6B9D04 (void);
+extern void NoiseModule_set_frequency_m70759B0A2D3852CF45F5F387C14F9AEA25E3E828 (void);
+extern void NoiseModule_set_quality_m40D2AAC19BE53F0BF9A41A9761D1E940438C8AC4 (void);
+extern void NoiseModule_set_scrollSpeed_m205B2E8602998D007EFA9F550C633F30633FB6DC (void);
+extern void NoiseModule_set_scrollSpeedBlittable_mAFE6670CF3E0D4CA8A963FC12E2F953BF87DB56B (void);
+extern void NoiseModule_set_strengthBlittable_Injected_m5C5E46CF313FD0E44A44788B1C763325E4E82513 (void);
+extern void NoiseModule_set_scrollSpeedBlittable_Injected_mF16796BB5E405A0B90C677C54806BE7B8AE69C5B (void);
 extern void ParticleSystemRenderer_set_renderMode_mB2FE8134522E19C9C0C2E8DE371303BCE834016F (void);
 extern void ParticleSystemRenderer_set_lengthScale_mBC3566F36C55B29E8CB53DFB9E18E397F34A0861 (void);
 extern void ParticleSystemRenderer_set_velocityScale_mA1DB4F7A8E093F8E12D7A8523A733752B25D862F (void);
@@ -138,7 +167,7 @@ extern void ParticleSystemRenderer_set_renderMode_Injected_m5F86A91E8B33FFB404CF
 extern void ParticleSystemRenderer_set_lengthScale_Injected_m67FFD39991C78CD21CA2F97285A262ED269A82D9 (void);
 extern void ParticleSystemRenderer_set_velocityScale_Injected_m88B858CCC9108F983DDDBCA92A024083AA82A08C (void);
 extern void ParticleSystemRenderer_GetMeshes_Injected_m6DADBA008313172FAE4E6150C67ADA770858C483 (void);
-static Il2CppMethodPointer s_methodPointers[131] = 
+static Il2CppMethodPointer s_methodPointers[160] = 
 {
 	ParticleSystem_Emit_m27ED2FE38DEE11C9C98F7D30392BB5B39B6A16ED,
 	ParticleSystem_Emit_m329091E7F55C972CE85A100CA624192AD8442688,
@@ -160,7 +189,9 @@ static Il2CppMethodPointer s_methodPointers[131] =
 	ParticleSystem_get_main_mD86DFCD96150E2CE760CD2F37052BB3BCA33C189,
 	ParticleSystem_get_emission_mD9402CE632A3607DA0B0486F9F58F7FB2B44CF08,
 	ParticleSystem_get_shape_mD7F072CC18587858138AA7B3A882995493AA7C80,
+	ParticleSystem_get_velocityOverLifetime_m84189E42E4B97EF44B66BC1FBB9FA0F15F05B535,
 	ParticleSystem_get_colorOverLifetime_mD8C72661EFE9BB063126752E744544EE2FF5814C,
+	ParticleSystem_get_noise_mD4AE98A6B9E105221D85EC9940FEA8C3C0CEF8D2,
 	ParticleSystem__ctor_mABC4A409D6EC077A89AD3AEF259CE48D32EC47EF,
 	ParticleSystem_get_isPlaying_Injected_mCA306D63F4BAA0ABD4EB33C1E16EE7A5D91C7B6D,
 	ParticleSystem_GetParticleCurrentSize3D_Injected_m16309D12ED0149235899898D68B1A4E4B4656603,
@@ -188,6 +219,8 @@ static Il2CppMethodPointer s_methodPointers[131] =
 	MainModule_set_startSizeBlittable_mC7D089E7A8B49C778B902E0F8EDD4F36F5CEB75F,
 	MainModule_set_startColor_m504911284CAC53A7C1B97B5D01BBDD2FA67D0E7A,
 	MainModule_set_startColorBlittable_m2749A717664C1823302C3C43B4BED4E5A54FD88F,
+	MainModule_set_gravityModifier_m398D2C7F10E389C0EA365640A54D2C0C151A42A7,
+	MainModule_set_gravityModifierBlittable_mE28D3D73C81DD163F2D7F10A843470049AA27523,
 	MainModule_get_simulationSpace_m03E205A92F6CF911F0CD82DA457D156609C02ADC,
 	MainModule_set_simulationSpace_m23D533E66925AABF0C336894FBF2FF03FF3891BC,
 	MainModule_get_customSimulationSpace_mCCB54D66ACBD9DFDC0A8DF80EB569658C1F6FAEF,
@@ -203,6 +236,7 @@ static Il2CppMethodPointer s_methodPointers[131] =
 	MainModule_set_startSpeedBlittable_Injected_mA2CD338051BB687B6FB2517E1DE7C516C0A35268,
 	MainModule_set_startSizeBlittable_Injected_mCB39D7026130FFA9FF065421C5207911C874B1E9,
 	MainModule_set_startColorBlittable_Injected_mC318434462FDD5AC859AC1333FEAA69B449C9ADF,
+	MainModule_set_gravityModifierBlittable_Injected_m6AEA81C2E683B3C5377098DA8064C0BAF156CE6C,
 	MainModule_get_customSimulationSpace_Injected_mB04EC5D81FD0D133F2F8B649B447B833E5D5DD2D,
 	EmissionModule__ctor_m6AE98CC2103BECB52B7551D1304E733AE8BD70B1,
 	EmissionModule_set_rateOverTime_m71BF3C0A80EA572CD87EFF5944E8FA680F51DC20,
@@ -218,7 +252,9 @@ static Il2CppMethodPointer s_methodPointers[131] =
 	ShapeModule_set_radius_m37F79E13EB60FA39EAE36B49DAC4AC880416E89C,
 	ShapeModule_set_angle_m62F5F037CD1DF55172B2D64DBF8271F9F917133A,
 	ShapeModule_set_rotation_mC7C4460F6428F4680557054777FB4B91E2803679,
+	ShapeModule_set_scale_mDA84B80016FDA6B6EE181B108C3E59A2FFF9143D,
 	ShapeModule_set_rotation_Injected_mF26EE507062238EC86CC8F1911B65CE42320E0C9,
+	ShapeModule_set_scale_Injected_m4E8142F9DBC7E863A3BF62FA1FA2FB5F7AEF44FA,
 	Particle_set_lifetime_m29360AF093721364BF46996EE1D400256DB95911,
 	Particle_get_position_m3EDB68F03D6EC0F086D6FF6F25ABE7D0E1111837,
 	Particle_set_position_mE9103000DB4EA6CE09D25650F5A2915731F7A63E,
@@ -257,11 +293,33 @@ static Il2CppMethodPointer s_methodPointers[131] =
 	MinMaxGradient_op_Implicit_m8568E0D8DD06940C6A710801B3FC41BB5307298B,
 	MinMaxGradientBlittable_op_Implicit_mF9288E878F5C6F9419BF1D7C4FE49BF0398479E2,
 	MinMaxGradientBlittable_FromMixMaxGradient_m2DD237B2AFD0891D932D04A572960448DA49FD42,
+	VelocityOverLifetimeModule__ctor_m64A15E09916657384A99217570EB78F31A09E10A,
+	VelocityOverLifetimeModule_set_enabled_m51615A28ABE90C2535928EA53410DDDF22758F47,
+	VelocityOverLifetimeModule_set_x_m667368604CF8D09F133E552E21CBD3DC344281A0,
+	VelocityOverLifetimeModule_set_xBlittable_m891E563C2CF7D0C8AB96165547ED62B1DBDA9110,
+	VelocityOverLifetimeModule_set_y_m4B08D16D7F274567CC18790702C8F3C53A443089,
+	VelocityOverLifetimeModule_set_yBlittable_mB2278F6021E970BFE52F8F9D8FC9EAB4FD6AF24A,
+	VelocityOverLifetimeModule_set_z_m8B5A03C2D6E06CD7C6177BD321E9121E96D1D889,
+	VelocityOverLifetimeModule_set_zBlittable_m48666295F00678401380ED6AE6257AA162A8AD7C,
+	VelocityOverLifetimeModule_set_space_mF83B9ADF51257F5DB3D657FA3D446A479E10A0AE,
+	VelocityOverLifetimeModule_set_xBlittable_Injected_mB3FA9E4B51F1A98B5C19DEFD35A5C0E11366F66F,
+	VelocityOverLifetimeModule_set_yBlittable_Injected_mF9A904D56A66EAFFADBF3E9620149408B782C66A,
+	VelocityOverLifetimeModule_set_zBlittable_Injected_m51B3EC30F730BF1250241386E1DF90B526BB8ED7,
 	ColorOverLifetimeModule__ctor_m3870A84520D71E559FF26F8592B98865763E42F3,
 	ColorOverLifetimeModule_set_enabled_m356D3ABCE0A5B979105F546C2EAA54702297059C,
 	ColorOverLifetimeModule_set_color_m054950B589DA58FFD5BDBC10A70304BF89E3C86B,
 	ColorOverLifetimeModule_set_colorBlittable_m22CA883F85BE04046D41E0DC1577433E9CF7AE82,
 	ColorOverLifetimeModule_set_colorBlittable_Injected_m0F955F732244BC32336E95D31EBF3258FE4898EB,
+	NoiseModule__ctor_mAE186A9753FFAE5BAE558B5CF190DAAB7DE90893,
+	NoiseModule_set_enabled_m2BC18924D45F2AB9E6D7558A299B06C42FE0E655,
+	NoiseModule_set_strength_m244E401B03D2704B76D7F98F8C393EE47D8D0812,
+	NoiseModule_set_strengthBlittable_mACDFEC84BE4D392ABC5BFE6485D75BB75C6B9D04,
+	NoiseModule_set_frequency_m70759B0A2D3852CF45F5F387C14F9AEA25E3E828,
+	NoiseModule_set_quality_m40D2AAC19BE53F0BF9A41A9761D1E940438C8AC4,
+	NoiseModule_set_scrollSpeed_m205B2E8602998D007EFA9F550C633F30633FB6DC,
+	NoiseModule_set_scrollSpeedBlittable_mAFE6670CF3E0D4CA8A963FC12E2F953BF87DB56B,
+	NoiseModule_set_strengthBlittable_Injected_m5C5E46CF313FD0E44A44788B1C763325E4E82513,
+	NoiseModule_set_scrollSpeedBlittable_Injected_mF16796BB5E405A0B90C677C54806BE7B8AE69C5B,
 	ParticleSystemRenderer_set_renderMode_mB2FE8134522E19C9C0C2E8DE371303BCE834016F,
 	ParticleSystemRenderer_set_lengthScale_mBC3566F36C55B29E8CB53DFB9E18E397F34A0861,
 	ParticleSystemRenderer_set_velocityScale_mA1DB4F7A8E093F8E12D7A8523A733752B25D862F,
@@ -288,6 +346,8 @@ extern void MainModule_set_startSize_m44C3A39EAF1AE9A526A126D93160128223BE827B_A
 extern void MainModule_set_startSizeBlittable_mC7D089E7A8B49C778B902E0F8EDD4F36F5CEB75F_AdjustorThunk (void);
 extern void MainModule_set_startColor_m504911284CAC53A7C1B97B5D01BBDD2FA67D0E7A_AdjustorThunk (void);
 extern void MainModule_set_startColorBlittable_m2749A717664C1823302C3C43B4BED4E5A54FD88F_AdjustorThunk (void);
+extern void MainModule_set_gravityModifier_m398D2C7F10E389C0EA365640A54D2C0C151A42A7_AdjustorThunk (void);
+extern void MainModule_set_gravityModifierBlittable_mE28D3D73C81DD163F2D7F10A843470049AA27523_AdjustorThunk (void);
 extern void MainModule_get_simulationSpace_m03E205A92F6CF911F0CD82DA457D156609C02ADC_AdjustorThunk (void);
 extern void MainModule_set_simulationSpace_m23D533E66925AABF0C336894FBF2FF03FF3891BC_AdjustorThunk (void);
 extern void MainModule_get_customSimulationSpace_mCCB54D66ACBD9DFDC0A8DF80EB569658C1F6FAEF_AdjustorThunk (void);
@@ -309,6 +369,7 @@ extern void ShapeModule_set_shapeType_m4B5D1EA91037AD7065FE1D23652D919FED4D6D7F_
 extern void ShapeModule_set_radius_m37F79E13EB60FA39EAE36B49DAC4AC880416E89C_AdjustorThunk (void);
 extern void ShapeModule_set_angle_m62F5F037CD1DF55172B2D64DBF8271F9F917133A_AdjustorThunk (void);
 extern void ShapeModule_set_rotation_mC7C4460F6428F4680557054777FB4B91E2803679_AdjustorThunk (void);
+extern void ShapeModule_set_scale_mDA84B80016FDA6B6EE181B108C3E59A2FFF9143D_AdjustorThunk (void);
 extern void Particle_set_lifetime_m29360AF093721364BF46996EE1D400256DB95911_AdjustorThunk (void);
 extern void Particle_get_position_m3EDB68F03D6EC0F086D6FF6F25ABE7D0E1111837_AdjustorThunk (void);
 extern void Particle_set_position_mE9103000DB4EA6CE09D25650F5A2915731F7A63E_AdjustorThunk (void);
@@ -338,224 +399,290 @@ extern void MinMaxCurve_get_constantMax_mBC9884017B40BDF911C768F521950370A6B4146
 extern void MinMaxCurve_get_constantMin_mB39AF05209B993DC31AB4247D9BE8D4F80E5D710_AdjustorThunk (void);
 extern void MinMaxGradient__ctor_m982C2A8AD071EA714E5583F90727C306B126F062_AdjustorThunk (void);
 extern void MinMaxGradient__ctor_m1C456463FD9B1BD7A72A31C95A851A0ECF249858_AdjustorThunk (void);
+extern void VelocityOverLifetimeModule__ctor_m64A15E09916657384A99217570EB78F31A09E10A_AdjustorThunk (void);
+extern void VelocityOverLifetimeModule_set_enabled_m51615A28ABE90C2535928EA53410DDDF22758F47_AdjustorThunk (void);
+extern void VelocityOverLifetimeModule_set_x_m667368604CF8D09F133E552E21CBD3DC344281A0_AdjustorThunk (void);
+extern void VelocityOverLifetimeModule_set_xBlittable_m891E563C2CF7D0C8AB96165547ED62B1DBDA9110_AdjustorThunk (void);
+extern void VelocityOverLifetimeModule_set_y_m4B08D16D7F274567CC18790702C8F3C53A443089_AdjustorThunk (void);
+extern void VelocityOverLifetimeModule_set_yBlittable_mB2278F6021E970BFE52F8F9D8FC9EAB4FD6AF24A_AdjustorThunk (void);
+extern void VelocityOverLifetimeModule_set_z_m8B5A03C2D6E06CD7C6177BD321E9121E96D1D889_AdjustorThunk (void);
+extern void VelocityOverLifetimeModule_set_zBlittable_m48666295F00678401380ED6AE6257AA162A8AD7C_AdjustorThunk (void);
+extern void VelocityOverLifetimeModule_set_space_mF83B9ADF51257F5DB3D657FA3D446A479E10A0AE_AdjustorThunk (void);
 extern void ColorOverLifetimeModule__ctor_m3870A84520D71E559FF26F8592B98865763E42F3_AdjustorThunk (void);
 extern void ColorOverLifetimeModule_set_enabled_m356D3ABCE0A5B979105F546C2EAA54702297059C_AdjustorThunk (void);
 extern void ColorOverLifetimeModule_set_color_m054950B589DA58FFD5BDBC10A70304BF89E3C86B_AdjustorThunk (void);
 extern void ColorOverLifetimeModule_set_colorBlittable_m22CA883F85BE04046D41E0DC1577433E9CF7AE82_AdjustorThunk (void);
-static Il2CppTokenAdjustorThunkPair s_adjustorThunks[70] = 
+extern void NoiseModule__ctor_mAE186A9753FFAE5BAE558B5CF190DAAB7DE90893_AdjustorThunk (void);
+extern void NoiseModule_set_enabled_m2BC18924D45F2AB9E6D7558A299B06C42FE0E655_AdjustorThunk (void);
+extern void NoiseModule_set_strength_m244E401B03D2704B76D7F98F8C393EE47D8D0812_AdjustorThunk (void);
+extern void NoiseModule_set_strengthBlittable_mACDFEC84BE4D392ABC5BFE6485D75BB75C6B9D04_AdjustorThunk (void);
+extern void NoiseModule_set_frequency_m70759B0A2D3852CF45F5F387C14F9AEA25E3E828_AdjustorThunk (void);
+extern void NoiseModule_set_quality_m40D2AAC19BE53F0BF9A41A9761D1E940438C8AC4_AdjustorThunk (void);
+extern void NoiseModule_set_scrollSpeed_m205B2E8602998D007EFA9F550C633F30633FB6DC_AdjustorThunk (void);
+extern void NoiseModule_set_scrollSpeedBlittable_mAFE6670CF3E0D4CA8A963FC12E2F953BF87DB56B_AdjustorThunk (void);
+static Il2CppTokenAdjustorThunkPair s_adjustorThunks[90] = 
 {
-	{ 0x06000021, MainModule__ctor_m5F7D2DD815C741DE3FA18A0C1BB2F2776612EF7A_AdjustorThunk },
-	{ 0x06000022, MainModule_get_duration_mDCB80E6BD3B6B2DFB92E41FBCCA154D7E7150EB1_AdjustorThunk },
-	{ 0x06000023, MainModule_set_duration_m3B328F1E542EEE7BAE101B309512E0E3B4638B77_AdjustorThunk },
-	{ 0x06000024, MainModule_set_loop_mB3FC83A6DA8D248D15C53388D6B9B7711ADD89BE_AdjustorThunk },
-	{ 0x06000025, MainModule_get_startDelay_m548FABFC02F1542B2B84EB3EBD9148C7CEB5DB6D_AdjustorThunk },
-	{ 0x06000026, MainModule_get_startDelayBlittable_m302E8DB2935992607CF1847DF7ECC6F917172AA8_AdjustorThunk },
-	{ 0x06000027, MainModule_get_startLifetime_m09FB4B0E4B44A5B76E2DB11F177F770682BEA654_AdjustorThunk },
-	{ 0x06000028, MainModule_set_startLifetime_mDFC2433853CB12C0C93C8BF16FEDB4EA2E0B3514_AdjustorThunk },
-	{ 0x06000029, MainModule_get_startLifetimeBlittable_mB7E8914FC2F040588F523825DD39D88F6063AB6C_AdjustorThunk },
-	{ 0x0600002A, MainModule_set_startLifetimeBlittable_m14A3D81BF2CF881F37C0153077B65FCD745B394F_AdjustorThunk },
-	{ 0x0600002B, MainModule_set_startSpeed_mE6041E4BA54F01117AF6B81B1E53C5C9C669AC75_AdjustorThunk },
-	{ 0x0600002C, MainModule_set_startSpeedBlittable_m5E5F0CB1A600D6230F85B61901E92FBCD7580E34_AdjustorThunk },
-	{ 0x0600002D, MainModule_set_startSize_m44C3A39EAF1AE9A526A126D93160128223BE827B_AdjustorThunk },
-	{ 0x0600002E, MainModule_set_startSizeBlittable_mC7D089E7A8B49C778B902E0F8EDD4F36F5CEB75F_AdjustorThunk },
-	{ 0x0600002F, MainModule_set_startColor_m504911284CAC53A7C1B97B5D01BBDD2FA67D0E7A_AdjustorThunk },
-	{ 0x06000030, MainModule_set_startColorBlittable_m2749A717664C1823302C3C43B4BED4E5A54FD88F_AdjustorThunk },
-	{ 0x06000031, MainModule_get_simulationSpace_m03E205A92F6CF911F0CD82DA457D156609C02ADC_AdjustorThunk },
-	{ 0x06000032, MainModule_set_simulationSpace_m23D533E66925AABF0C336894FBF2FF03FF3891BC_AdjustorThunk },
-	{ 0x06000033, MainModule_get_customSimulationSpace_mCCB54D66ACBD9DFDC0A8DF80EB569658C1F6FAEF_AdjustorThunk },
-	{ 0x06000034, MainModule_get_scalingMode_m2C235E61B1ABBD31F471DC80EF15EA315EA3F0FA_AdjustorThunk },
-	{ 0x06000035, MainModule_set_scalingMode_m08A4399A0E64E5894509084A42BB528BE16A648D_AdjustorThunk },
-	{ 0x06000036, MainModule_set_playOnAwake_mC86DBF96156C8783FAC2AD1628529F354FB1C6D8_AdjustorThunk },
-	{ 0x06000037, MainModule_get_maxParticles_m7E3A0D115823903F57BEAA9E3D2EDA019FD09198_AdjustorThunk },
-	{ 0x06000038, MainModule_set_maxParticles_mF9E7A56D7E1A528904BE1A8C0E14F15C3AF0F748_AdjustorThunk },
-	{ 0x06000039, MainModule_set_cullingMode_m6610CE244888058C593ADE580D3A7160391B6B31_AdjustorThunk },
-	{ 0x06000041, EmissionModule__ctor_m6AE98CC2103BECB52B7551D1304E733AE8BD70B1_AdjustorThunk },
-	{ 0x06000042, EmissionModule_set_rateOverTime_m71BF3C0A80EA572CD87EFF5944E8FA680F51DC20_AdjustorThunk },
-	{ 0x06000043, EmissionModule_set_rateOverTimeBlittable_m8613C43D3A4D0E5DF91B7095C342CB4AED444967_AdjustorThunk },
-	{ 0x06000044, EmissionModule_SetBursts_mD309779B6F8852E7F415A08F340798EA7FA13F1E_AdjustorThunk },
-	{ 0x06000045, EmissionModule_SetBursts_m08B9E686EAF2691981D8DEC7791BF77818150B31_AdjustorThunk },
-	{ 0x06000046, EmissionModule_SetBurst_mE73709190EBF66BFA9064A18B6D5B27D8A2585E8_AdjustorThunk },
-	{ 0x06000047, EmissionModule_set_burstCount_m25190308EDE6BDEE704494ACAA98D155C609751F_AdjustorThunk },
-	{ 0x0600004A, ShapeModule__ctor_m951B06AF6BDA194E8111B2B72C104562F41CB0AD_AdjustorThunk },
-	{ 0x0600004B, ShapeModule_set_shapeType_m4B5D1EA91037AD7065FE1D23652D919FED4D6D7F_AdjustorThunk },
-	{ 0x0600004C, ShapeModule_set_radius_m37F79E13EB60FA39EAE36B49DAC4AC880416E89C_AdjustorThunk },
-	{ 0x0600004D, ShapeModule_set_angle_m62F5F037CD1DF55172B2D64DBF8271F9F917133A_AdjustorThunk },
-	{ 0x0600004E, ShapeModule_set_rotation_mC7C4460F6428F4680557054777FB4B91E2803679_AdjustorThunk },
-	{ 0x06000050, Particle_set_lifetime_m29360AF093721364BF46996EE1D400256DB95911_AdjustorThunk },
-	{ 0x06000051, Particle_get_position_m3EDB68F03D6EC0F086D6FF6F25ABE7D0E1111837_AdjustorThunk },
-	{ 0x06000052, Particle_set_position_mE9103000DB4EA6CE09D25650F5A2915731F7A63E_AdjustorThunk },
-	{ 0x06000053, Particle_set_velocity_mF4C1DE326CCABE480F44D3DF3873241E85A6303B_AdjustorThunk },
-	{ 0x06000054, Particle_get_totalVelocity_mA8917E1B20DB0515B21ABB6199CD714A671B0485_AdjustorThunk },
-	{ 0x06000055, Particle_get_remainingLifetime_m0677284AA2A1518AFC954CD0E8DCCE8F519055A9_AdjustorThunk },
-	{ 0x06000056, Particle_set_remainingLifetime_m3E58D8B3599B0BA6790D43022C3DF16E6896D018_AdjustorThunk },
-	{ 0x06000057, Particle_get_startLifetime_m393EE5F4A45F3106D2F5C52CA747ED5FDBC3F664_AdjustorThunk },
-	{ 0x06000058, Particle_set_startLifetime_mCD0B16F2B1F2E2AEED84C4FCD85D5AD96F853A77_AdjustorThunk },
-	{ 0x06000059, Particle_set_startColor_mC3031F4238B0C003DFA5BF9AB4B3141B7CF71538_AdjustorThunk },
-	{ 0x0600005A, Particle_get_randomSeed_mB745504EB688476456151AE354392AC1BDF105DF_AdjustorThunk },
-	{ 0x0600005B, Particle_set_randomSeed_mCC3C02CCBF9C0EA80E2CE01EC47AD30F31D5F6C2_AdjustorThunk },
-	{ 0x0600005C, Particle_set_startSize_mBBEBF7365A4E68FF2044E2ECEACC562376EA4A1F_AdjustorThunk },
-	{ 0x0600005D, Particle_get_rotation_mA3A5978F95EDA141FE91C3423DE46DE9B91B49A2_AdjustorThunk },
-	{ 0x0600005E, Particle_set_rotation3D_mC0B19BFEBA780F95C763DE14C80B29764E519D62_AdjustorThunk },
-	{ 0x0600005F, Particle_set_angularVelocity3D_m56AE22FE7AFB178DD206EA2A7E0DA64B360D7EA8_AdjustorThunk },
-	{ 0x06000060, Particle_GetCurrentSize3D_mB2B228A8315674A2FD790BDC3EB9BC7FA48B2F67_AdjustorThunk },
-	{ 0x06000061, Particle_GetCurrentColor_m793DDF1AC5043A8991B6663D965404B1B3855C78_AdjustorThunk },
-	{ 0x06000062, Burst__ctor_m5F971EB74D6A40967CFF4E8590758F899D5AC261_AdjustorThunk },
-	{ 0x06000063, MinMaxCurve__ctor_m1D3846251475D7BBC7B128CCD7DFF40B16AAEF9E_AdjustorThunk },
-	{ 0x06000064, MinMaxCurve__ctor_m02A81CDCC1009C0D466A4A59ED57CD3371A89E7B_AdjustorThunk },
-	{ 0x06000065, MinMaxCurve_get_mode_m3501926642278B695E0CDFE2E24B641A560B9526_AdjustorThunk },
-	{ 0x06000066, MinMaxCurve_get_curveMultiplier_m3C3EF4A373A3B2E51A4D27B88F7D1ADEA5B35936_AdjustorThunk },
-	{ 0x06000067, MinMaxCurve_get_curveMax_m455705B0A048A51461E94DACD1503EA1DEAB68B8_AdjustorThunk },
-	{ 0x06000068, MinMaxCurve_get_curveMin_m2F6041CAA8760D21D39A6204973B411D7109CF00_AdjustorThunk },
-	{ 0x06000069, MinMaxCurve_get_constantMax_mBC9884017B40BDF911C768F521950370A6B41463_AdjustorThunk },
-	{ 0x0600006A, MinMaxCurve_get_constantMin_mB39AF05209B993DC31AB4247D9BE8D4F80E5D710_AdjustorThunk },
-	{ 0x06000070, MinMaxGradient__ctor_m982C2A8AD071EA714E5583F90727C306B126F062_AdjustorThunk },
-	{ 0x06000071, MinMaxGradient__ctor_m1C456463FD9B1BD7A72A31C95A851A0ECF249858_AdjustorThunk },
-	{ 0x06000076, ColorOverLifetimeModule__ctor_m3870A84520D71E559FF26F8592B98865763E42F3_AdjustorThunk },
-	{ 0x06000077, ColorOverLifetimeModule_set_enabled_m356D3ABCE0A5B979105F546C2EAA54702297059C_AdjustorThunk },
-	{ 0x06000078, ColorOverLifetimeModule_set_color_m054950B589DA58FFD5BDBC10A70304BF89E3C86B_AdjustorThunk },
-	{ 0x06000079, ColorOverLifetimeModule_set_colorBlittable_m22CA883F85BE04046D41E0DC1577433E9CF7AE82_AdjustorThunk },
+	{ 0x06000023, MainModule__ctor_m5F7D2DD815C741DE3FA18A0C1BB2F2776612EF7A_AdjustorThunk },
+	{ 0x06000024, MainModule_get_duration_mDCB80E6BD3B6B2DFB92E41FBCCA154D7E7150EB1_AdjustorThunk },
+	{ 0x06000025, MainModule_set_duration_m3B328F1E542EEE7BAE101B309512E0E3B4638B77_AdjustorThunk },
+	{ 0x06000026, MainModule_set_loop_mB3FC83A6DA8D248D15C53388D6B9B7711ADD89BE_AdjustorThunk },
+	{ 0x06000027, MainModule_get_startDelay_m548FABFC02F1542B2B84EB3EBD9148C7CEB5DB6D_AdjustorThunk },
+	{ 0x06000028, MainModule_get_startDelayBlittable_m302E8DB2935992607CF1847DF7ECC6F917172AA8_AdjustorThunk },
+	{ 0x06000029, MainModule_get_startLifetime_m09FB4B0E4B44A5B76E2DB11F177F770682BEA654_AdjustorThunk },
+	{ 0x0600002A, MainModule_set_startLifetime_mDFC2433853CB12C0C93C8BF16FEDB4EA2E0B3514_AdjustorThunk },
+	{ 0x0600002B, MainModule_get_startLifetimeBlittable_mB7E8914FC2F040588F523825DD39D88F6063AB6C_AdjustorThunk },
+	{ 0x0600002C, MainModule_set_startLifetimeBlittable_m14A3D81BF2CF881F37C0153077B65FCD745B394F_AdjustorThunk },
+	{ 0x0600002D, MainModule_set_startSpeed_mE6041E4BA54F01117AF6B81B1E53C5C9C669AC75_AdjustorThunk },
+	{ 0x0600002E, MainModule_set_startSpeedBlittable_m5E5F0CB1A600D6230F85B61901E92FBCD7580E34_AdjustorThunk },
+	{ 0x0600002F, MainModule_set_startSize_m44C3A39EAF1AE9A526A126D93160128223BE827B_AdjustorThunk },
+	{ 0x06000030, MainModule_set_startSizeBlittable_mC7D089E7A8B49C778B902E0F8EDD4F36F5CEB75F_AdjustorThunk },
+	{ 0x06000031, MainModule_set_startColor_m504911284CAC53A7C1B97B5D01BBDD2FA67D0E7A_AdjustorThunk },
+	{ 0x06000032, MainModule_set_startColorBlittable_m2749A717664C1823302C3C43B4BED4E5A54FD88F_AdjustorThunk },
+	{ 0x06000033, MainModule_set_gravityModifier_m398D2C7F10E389C0EA365640A54D2C0C151A42A7_AdjustorThunk },
+	{ 0x06000034, MainModule_set_gravityModifierBlittable_mE28D3D73C81DD163F2D7F10A843470049AA27523_AdjustorThunk },
+	{ 0x06000035, MainModule_get_simulationSpace_m03E205A92F6CF911F0CD82DA457D156609C02ADC_AdjustorThunk },
+	{ 0x06000036, MainModule_set_simulationSpace_m23D533E66925AABF0C336894FBF2FF03FF3891BC_AdjustorThunk },
+	{ 0x06000037, MainModule_get_customSimulationSpace_mCCB54D66ACBD9DFDC0A8DF80EB569658C1F6FAEF_AdjustorThunk },
+	{ 0x06000038, MainModule_get_scalingMode_m2C235E61B1ABBD31F471DC80EF15EA315EA3F0FA_AdjustorThunk },
+	{ 0x06000039, MainModule_set_scalingMode_m08A4399A0E64E5894509084A42BB528BE16A648D_AdjustorThunk },
+	{ 0x0600003A, MainModule_set_playOnAwake_mC86DBF96156C8783FAC2AD1628529F354FB1C6D8_AdjustorThunk },
+	{ 0x0600003B, MainModule_get_maxParticles_m7E3A0D115823903F57BEAA9E3D2EDA019FD09198_AdjustorThunk },
+	{ 0x0600003C, MainModule_set_maxParticles_mF9E7A56D7E1A528904BE1A8C0E14F15C3AF0F748_AdjustorThunk },
+	{ 0x0600003D, MainModule_set_cullingMode_m6610CE244888058C593ADE580D3A7160391B6B31_AdjustorThunk },
+	{ 0x06000046, EmissionModule__ctor_m6AE98CC2103BECB52B7551D1304E733AE8BD70B1_AdjustorThunk },
+	{ 0x06000047, EmissionModule_set_rateOverTime_m71BF3C0A80EA572CD87EFF5944E8FA680F51DC20_AdjustorThunk },
+	{ 0x06000048, EmissionModule_set_rateOverTimeBlittable_m8613C43D3A4D0E5DF91B7095C342CB4AED444967_AdjustorThunk },
+	{ 0x06000049, EmissionModule_SetBursts_mD309779B6F8852E7F415A08F340798EA7FA13F1E_AdjustorThunk },
+	{ 0x0600004A, EmissionModule_SetBursts_m08B9E686EAF2691981D8DEC7791BF77818150B31_AdjustorThunk },
+	{ 0x0600004B, EmissionModule_SetBurst_mE73709190EBF66BFA9064A18B6D5B27D8A2585E8_AdjustorThunk },
+	{ 0x0600004C, EmissionModule_set_burstCount_m25190308EDE6BDEE704494ACAA98D155C609751F_AdjustorThunk },
+	{ 0x0600004F, ShapeModule__ctor_m951B06AF6BDA194E8111B2B72C104562F41CB0AD_AdjustorThunk },
+	{ 0x06000050, ShapeModule_set_shapeType_m4B5D1EA91037AD7065FE1D23652D919FED4D6D7F_AdjustorThunk },
+	{ 0x06000051, ShapeModule_set_radius_m37F79E13EB60FA39EAE36B49DAC4AC880416E89C_AdjustorThunk },
+	{ 0x06000052, ShapeModule_set_angle_m62F5F037CD1DF55172B2D64DBF8271F9F917133A_AdjustorThunk },
+	{ 0x06000053, ShapeModule_set_rotation_mC7C4460F6428F4680557054777FB4B91E2803679_AdjustorThunk },
+	{ 0x06000054, ShapeModule_set_scale_mDA84B80016FDA6B6EE181B108C3E59A2FFF9143D_AdjustorThunk },
+	{ 0x06000057, Particle_set_lifetime_m29360AF093721364BF46996EE1D400256DB95911_AdjustorThunk },
+	{ 0x06000058, Particle_get_position_m3EDB68F03D6EC0F086D6FF6F25ABE7D0E1111837_AdjustorThunk },
+	{ 0x06000059, Particle_set_position_mE9103000DB4EA6CE09D25650F5A2915731F7A63E_AdjustorThunk },
+	{ 0x0600005A, Particle_set_velocity_mF4C1DE326CCABE480F44D3DF3873241E85A6303B_AdjustorThunk },
+	{ 0x0600005B, Particle_get_totalVelocity_mA8917E1B20DB0515B21ABB6199CD714A671B0485_AdjustorThunk },
+	{ 0x0600005C, Particle_get_remainingLifetime_m0677284AA2A1518AFC954CD0E8DCCE8F519055A9_AdjustorThunk },
+	{ 0x0600005D, Particle_set_remainingLifetime_m3E58D8B3599B0BA6790D43022C3DF16E6896D018_AdjustorThunk },
+	{ 0x0600005E, Particle_get_startLifetime_m393EE5F4A45F3106D2F5C52CA747ED5FDBC3F664_AdjustorThunk },
+	{ 0x0600005F, Particle_set_startLifetime_mCD0B16F2B1F2E2AEED84C4FCD85D5AD96F853A77_AdjustorThunk },
+	{ 0x06000060, Particle_set_startColor_mC3031F4238B0C003DFA5BF9AB4B3141B7CF71538_AdjustorThunk },
+	{ 0x06000061, Particle_get_randomSeed_mB745504EB688476456151AE354392AC1BDF105DF_AdjustorThunk },
+	{ 0x06000062, Particle_set_randomSeed_mCC3C02CCBF9C0EA80E2CE01EC47AD30F31D5F6C2_AdjustorThunk },
+	{ 0x06000063, Particle_set_startSize_mBBEBF7365A4E68FF2044E2ECEACC562376EA4A1F_AdjustorThunk },
+	{ 0x06000064, Particle_get_rotation_mA3A5978F95EDA141FE91C3423DE46DE9B91B49A2_AdjustorThunk },
+	{ 0x06000065, Particle_set_rotation3D_mC0B19BFEBA780F95C763DE14C80B29764E519D62_AdjustorThunk },
+	{ 0x06000066, Particle_set_angularVelocity3D_m56AE22FE7AFB178DD206EA2A7E0DA64B360D7EA8_AdjustorThunk },
+	{ 0x06000067, Particle_GetCurrentSize3D_mB2B228A8315674A2FD790BDC3EB9BC7FA48B2F67_AdjustorThunk },
+	{ 0x06000068, Particle_GetCurrentColor_m793DDF1AC5043A8991B6663D965404B1B3855C78_AdjustorThunk },
+	{ 0x06000069, Burst__ctor_m5F971EB74D6A40967CFF4E8590758F899D5AC261_AdjustorThunk },
+	{ 0x0600006A, MinMaxCurve__ctor_m1D3846251475D7BBC7B128CCD7DFF40B16AAEF9E_AdjustorThunk },
+	{ 0x0600006B, MinMaxCurve__ctor_m02A81CDCC1009C0D466A4A59ED57CD3371A89E7B_AdjustorThunk },
+	{ 0x0600006C, MinMaxCurve_get_mode_m3501926642278B695E0CDFE2E24B641A560B9526_AdjustorThunk },
+	{ 0x0600006D, MinMaxCurve_get_curveMultiplier_m3C3EF4A373A3B2E51A4D27B88F7D1ADEA5B35936_AdjustorThunk },
+	{ 0x0600006E, MinMaxCurve_get_curveMax_m455705B0A048A51461E94DACD1503EA1DEAB68B8_AdjustorThunk },
+	{ 0x0600006F, MinMaxCurve_get_curveMin_m2F6041CAA8760D21D39A6204973B411D7109CF00_AdjustorThunk },
+	{ 0x06000070, MinMaxCurve_get_constantMax_mBC9884017B40BDF911C768F521950370A6B41463_AdjustorThunk },
+	{ 0x06000071, MinMaxCurve_get_constantMin_mB39AF05209B993DC31AB4247D9BE8D4F80E5D710_AdjustorThunk },
+	{ 0x06000077, MinMaxGradient__ctor_m982C2A8AD071EA714E5583F90727C306B126F062_AdjustorThunk },
+	{ 0x06000078, MinMaxGradient__ctor_m1C456463FD9B1BD7A72A31C95A851A0ECF249858_AdjustorThunk },
+	{ 0x0600007D, VelocityOverLifetimeModule__ctor_m64A15E09916657384A99217570EB78F31A09E10A_AdjustorThunk },
+	{ 0x0600007E, VelocityOverLifetimeModule_set_enabled_m51615A28ABE90C2535928EA53410DDDF22758F47_AdjustorThunk },
+	{ 0x0600007F, VelocityOverLifetimeModule_set_x_m667368604CF8D09F133E552E21CBD3DC344281A0_AdjustorThunk },
+	{ 0x06000080, VelocityOverLifetimeModule_set_xBlittable_m891E563C2CF7D0C8AB96165547ED62B1DBDA9110_AdjustorThunk },
+	{ 0x06000081, VelocityOverLifetimeModule_set_y_m4B08D16D7F274567CC18790702C8F3C53A443089_AdjustorThunk },
+	{ 0x06000082, VelocityOverLifetimeModule_set_yBlittable_mB2278F6021E970BFE52F8F9D8FC9EAB4FD6AF24A_AdjustorThunk },
+	{ 0x06000083, VelocityOverLifetimeModule_set_z_m8B5A03C2D6E06CD7C6177BD321E9121E96D1D889_AdjustorThunk },
+	{ 0x06000084, VelocityOverLifetimeModule_set_zBlittable_m48666295F00678401380ED6AE6257AA162A8AD7C_AdjustorThunk },
+	{ 0x06000085, VelocityOverLifetimeModule_set_space_mF83B9ADF51257F5DB3D657FA3D446A479E10A0AE_AdjustorThunk },
+	{ 0x06000089, ColorOverLifetimeModule__ctor_m3870A84520D71E559FF26F8592B98865763E42F3_AdjustorThunk },
+	{ 0x0600008A, ColorOverLifetimeModule_set_enabled_m356D3ABCE0A5B979105F546C2EAA54702297059C_AdjustorThunk },
+	{ 0x0600008B, ColorOverLifetimeModule_set_color_m054950B589DA58FFD5BDBC10A70304BF89E3C86B_AdjustorThunk },
+	{ 0x0600008C, ColorOverLifetimeModule_set_colorBlittable_m22CA883F85BE04046D41E0DC1577433E9CF7AE82_AdjustorThunk },
+	{ 0x0600008E, NoiseModule__ctor_mAE186A9753FFAE5BAE558B5CF190DAAB7DE90893_AdjustorThunk },
+	{ 0x0600008F, NoiseModule_set_enabled_m2BC18924D45F2AB9E6D7558A299B06C42FE0E655_AdjustorThunk },
+	{ 0x06000090, NoiseModule_set_strength_m244E401B03D2704B76D7F98F8C393EE47D8D0812_AdjustorThunk },
+	{ 0x06000091, NoiseModule_set_strengthBlittable_mACDFEC84BE4D392ABC5BFE6485D75BB75C6B9D04_AdjustorThunk },
+	{ 0x06000092, NoiseModule_set_frequency_m70759B0A2D3852CF45F5F387C14F9AEA25E3E828_AdjustorThunk },
+	{ 0x06000093, NoiseModule_set_quality_m40D2AAC19BE53F0BF9A41A9761D1E940438C8AC4_AdjustorThunk },
+	{ 0x06000094, NoiseModule_set_scrollSpeed_m205B2E8602998D007EFA9F550C633F30633FB6DC_AdjustorThunk },
+	{ 0x06000095, NoiseModule_set_scrollSpeedBlittable_mAFE6670CF3E0D4CA8A963FC12E2F953BF87DB56B_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[131] = 
+static const int32_t s_InvokerIndices[160] = 
 {
-	1118,
-	13014,
-	15994,
-	11128,
-	9468,
-	2993,
-	6430,
-	2531,
-	4690,
-	10231,
-	12397,
-	16424,
-	5407,
-	12540,
-	12540,
-	6689,
-	12364,
-	16602,
-	16601,
-	16606,
-	16600,
-	16424,
-	25739,
-	21173,
-	21173,
-	19551,
-	18858,
-	23385,
-	21181,
-	23387,
-	21175,
-	23384,
-	12609,
-	16316,
-	12708,
-	12397,
-	16603,
-	16604,
-	16603,
-	13010,
-	16604,
-	13011,
-	13010,
-	13011,
-	13010,
-	13011,
-	13012,
-	13013,
-	16136,
-	12540,
-	16208,
-	16136,
-	12540,
-	12397,
-	16136,
-	12540,
-	12540,
-	23332,
-	23332,
-	23332,
-	23332,
-	23332,
-	23332,
-	25979,
-	12609,
-	13010,
-	13011,
-	12609,
-	6430,
-	6256,
-	12540,
-	23332,
-	20991,
-	12609,
-	12540,
-	12708,
-	12708,
-	12802,
-	23332,
-	12708,
-	16412,
-	12802,
-	12802,
-	16412,
-	16316,
-	12708,
-	16316,
-	12708,
-	12405,
-	16399,
-	12789,
-	12708,
-	16316,
-	12802,
-	12802,
-	11130,
-	9471,
-	6561,
-	12708,
-	6564,
-	16136,
-	16316,
-	16208,
-	16208,
-	16316,
-	16316,
-	27279,
-	27280,
-	27282,
-	27281,
-	27278,
-	12404,
-	12609,
-	27283,
-	27284,
-	27286,
-	27285,
-	12609,
-	12397,
-	13012,
-	13013,
-	23332,
-	12540,
-	12708,
-	12708,
-	10231,
-	16424,
-	23387,
-	23390,
-	23390,
-	22503,
+	1122,
+	13052,
+	16043,
+	11161,
+	9496,
+	3000,
+	6446,
+	2539,
+	4700,
+	10264,
+	12435,
+	16473,
+	5417,
+	12578,
+	12578,
+	6706,
+	12402,
+	16651,
+	16650,
+	16656,
+	16657,
+	16649,
+	16654,
+	16473,
+	25798,
+	21232,
+	21232,
+	19608,
+	18914,
+	23444,
+	21240,
+	23446,
+	21234,
+	23443,
+	12647,
+	16365,
+	12746,
+	12435,
+	16652,
+	16653,
+	16652,
+	13048,
+	16653,
+	13049,
+	13048,
+	13049,
+	13048,
+	13049,
+	13050,
+	13051,
+	13048,
+	13049,
+	16185,
+	12578,
+	16257,
+	16185,
+	12578,
+	12435,
+	16185,
+	12578,
+	12578,
+	23391,
+	23391,
+	23391,
+	23391,
+	23391,
+	23391,
+	23391,
+	26038,
+	12647,
+	13048,
+	13049,
+	12647,
+	6446,
+	6271,
+	12578,
+	23391,
+	21050,
+	12647,
+	12578,
+	12746,
+	12746,
+	12840,
+	12840,
+	23391,
+	23391,
+	12746,
+	16461,
+	12840,
+	12840,
+	16461,
+	16365,
+	12746,
+	16365,
+	12746,
+	12443,
+	16448,
+	12827,
+	12746,
+	16365,
+	12840,
+	12840,
+	11163,
+	9499,
+	6577,
+	12746,
+	6580,
+	16185,
+	16365,
+	16257,
+	16257,
+	16365,
+	16365,
+	27339,
+	27340,
+	27342,
+	27341,
+	27338,
+	12442,
+	12647,
+	27343,
+	27344,
+	27346,
+	27345,
+	12647,
+	12435,
+	13048,
+	13049,
+	13048,
+	13049,
+	13048,
+	13049,
+	12578,
+	23391,
+	23391,
+	23391,
+	12647,
+	12435,
+	13050,
+	13051,
+	23391,
+	12647,
+	12435,
+	13048,
+	13049,
+	12746,
+	12578,
+	13048,
+	13049,
+	23391,
+	23391,
+	12578,
+	12746,
+	12746,
+	10264,
+	16473,
+	23446,
+	23449,
+	23449,
+	22563,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_ParticleSystemModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_ParticleSystemModule_CodeGenModule = 
 {
 	"UnityEngine.ParticleSystemModule.dll",
-	131,
+	160,
 	s_methodPointers,
-	70,
+	90,
 	s_adjustorThunks,
 	s_InvokerIndices,
 	0,
