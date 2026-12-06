@@ -2855,6 +2855,10 @@
 					"-weak_framework",
 					CoreMotion,
 					"-weak-lSystem",
+					"-framework",
+					WebKit,
+					"-framework",
+					UniformTypeIdentifiers,
 					"$(OTHER_LDFLAGS_FRAMEWORK)",
 					"\"$CONFIGURATION_BUILD_DIR/il2cpp.a\"",
 				);
@@ -2932,6 +2936,10 @@
 					"-weak_framework",
 					CoreMotion,
 					"-weak-lSystem",
+					"-framework",
+					WebKit,
+					"-framework",
+					UniformTypeIdentifiers,
 					"$(OTHER_LDFLAGS_FRAMEWORK)",
 					"\"$CONFIGURATION_BUILD_DIR/il2cpp.a\"",
 				);
@@ -3009,6 +3017,10 @@
 					"-weak_framework",
 					CoreMotion,
 					"-weak-lSystem",
+					"-framework",
+					WebKit,
+					"-framework",
+					UniformTypeIdentifiers,
 					"$(OTHER_LDFLAGS_FRAMEWORK)",
 					"\"$CONFIGURATION_BUILD_DIR/il2cpp.a\"",
 				);
@@ -3088,6 +3100,10 @@
 					"-weak_framework",
 					CoreMotion,
 					"-weak-lSystem",
+					"-framework",
+					WebKit,
+					"-framework",
+					UniformTypeIdentifiers,
 					"$(OTHER_LDFLAGS_FRAMEWORK)",
 					"\"$CONFIGURATION_BUILD_DIR/il2cpp.a\"",
 				);
