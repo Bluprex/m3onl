@@ -176,7 +176,6 @@ class LightProbeProxyVolume; template <> void RegisterUnityClass<LightProbeProxy
 class LightProbes; template <> void RegisterUnityClass<LightProbes>(const char*);
 class LightingSettings; template <> void RegisterUnityClass<LightingSettings>(const char*);
 class LightmapSettings; template <> void RegisterUnityClass<LightmapSettings>(const char*);
-class LineRenderer; template <> void RegisterUnityClass<LineRenderer>(const char*);
 class LowerResBlitTexture; template <> void RegisterUnityClass<LowerResBlitTexture>(const char*);
 class Material; template <> void RegisterUnityClass<Material>(const char*);
 class Mesh; template <> void RegisterUnityClass<Mesh>(const char*);
@@ -248,7 +247,7 @@ void RegisterAllClasses()
 {
 void RegisterBuiltinTypes();
 RegisterBuiltinTypes();
-	//Total: 107 non stripped classes
+	//Total: 106 non stripped classes
 	//0. NavMeshData
 	RegisterUnityClass<NavMeshData>("AI");
 	//1. NavMeshProjectSettings
@@ -329,139 +328,137 @@ RegisterBuiltinTypes();
 	RegisterUnityClass<LightingSettings>("Core");
 	//39. LightmapSettings
 	RegisterUnityClass<LightmapSettings>("Core");
-	//40. LineRenderer
-	RegisterUnityClass<LineRenderer>("Core");
-	//41. LowerResBlitTexture
+	//40. LowerResBlitTexture
 	RegisterUnityClass<LowerResBlitTexture>("Core");
-	//42. Material
+	//41. Material
 	RegisterUnityClass<Material>("Core");
-	//43. Mesh
+	//42. Mesh
 	RegisterUnityClass<Mesh>("Core");
-	//44. MeshFilter
+	//43. MeshFilter
 	RegisterUnityClass<MeshFilter>("Core");
-	//45. MeshRenderer
+	//44. MeshRenderer
 	RegisterUnityClass<MeshRenderer>("Core");
-	//46. MonoBehaviour
+	//45. MonoBehaviour
 	RegisterUnityClass<MonoBehaviour>("Core");
-	//47. MonoManager
+	//46. MonoManager
 	RegisterUnityClass<MonoManager>("Core");
-	//48. MonoScript
+	//47. MonoScript
 	RegisterUnityClass<MonoScript>("Core");
-	//49. NamedObject
+	//48. NamedObject
 	RegisterUnityClass<NamedObject>("Core");
-	//50. Object
+	//49. Object
 	//Skipping Object
-	//51. PlayerSettings
+	//50. PlayerSettings
 	RegisterUnityClass<PlayerSettings>("Core");
-	//52. PreloadData
+	//51. PreloadData
 	RegisterUnityClass<PreloadData>("Core");
-	//53. QualitySettings
+	//52. QualitySettings
 	RegisterUnityClass<QualitySettings>("Core");
-	//54. RayTracingShader
+	//53. RayTracingShader
 	RegisterUnityClass<RayTracingShader>("Core");
-	//55. RectTransform
+	//54. RectTransform
 	RegisterUnityClass<UI::RectTransform>("Core");
-	//56. ReflectionProbe
+	//55. ReflectionProbe
 	RegisterUnityClass<ReflectionProbe>("Core");
-	//57. RenderSettings
+	//56. RenderSettings
 	RegisterUnityClass<RenderSettings>("Core");
-	//58. RenderTexture
+	//57. RenderTexture
 	RegisterUnityClass<RenderTexture>("Core");
-	//59. Renderer
+	//58. Renderer
 	RegisterUnityClass<Renderer>("Core");
-	//60. ResourceManager
+	//59. ResourceManager
 	RegisterUnityClass<ResourceManager>("Core");
-	//61. RuntimeInitializeOnLoadManager
+	//60. RuntimeInitializeOnLoadManager
 	RegisterUnityClass<RuntimeInitializeOnLoadManager>("Core");
-	//62. Shader
+	//61. Shader
 	RegisterUnityClass<Shader>("Core");
-	//63. ShaderNameRegistry
+	//62. ShaderNameRegistry
 	RegisterUnityClass<ShaderNameRegistry>("Core");
-	//64. SkinnedMeshRenderer
+	//63. SkinnedMeshRenderer
 	RegisterUnityClass<SkinnedMeshRenderer>("Core");
-	//65. Skybox
+	//64. Skybox
 	RegisterUnityClass<Skybox>("Core");
-	//66. SortingGroup
+	//65. SortingGroup
 	RegisterUnityClass<SortingGroup>("Core");
-	//67. Sprite
+	//66. Sprite
 	RegisterUnityClass<Sprite>("Core");
-	//68. SpriteAtlas
+	//67. SpriteAtlas
 	RegisterUnityClass<SpriteAtlas>("Core");
-	//69. SpriteRenderer
+	//68. SpriteRenderer
 	RegisterUnityClass<SpriteRenderer>("Core");
-	//70. TagManager
+	//69. TagManager
 	RegisterUnityClass<TagManager>("Core");
-	//71. TextAsset
+	//70. TextAsset
 	RegisterUnityClass<TextAsset>("Core");
-	//72. Texture
+	//71. Texture
 	RegisterUnityClass<Texture>("Core");
-	//73. Texture2D
+	//72. Texture2D
 	RegisterUnityClass<Texture2D>("Core");
-	//74. Texture2DArray
+	//73. Texture2DArray
 	RegisterUnityClass<Texture2DArray>("Core");
-	//75. Texture3D
+	//74. Texture3D
 	RegisterUnityClass<Texture3D>("Core");
-	//76. TimeManager
+	//75. TimeManager
 	RegisterUnityClass<TimeManager>("Core");
-	//77. TrailRenderer
+	//76. TrailRenderer
 	RegisterUnityClass<TrailRenderer>("Core");
-	//78. Transform
+	//77. Transform
 	RegisterUnityClass<Transform>("Core");
-	//79. ParticleSystem
+	//78. ParticleSystem
 	RegisterUnityClass<ParticleSystem>("ParticleSystem");
-	//80. ParticleSystemRenderer
+	//79. ParticleSystemRenderer
 	RegisterUnityClass<ParticleSystemRenderer>("ParticleSystem");
-	//81. BoxCollider
+	//80. BoxCollider
 	RegisterUnityClass<BoxCollider>("Physics");
-	//82. CapsuleCollider
+	//81. CapsuleCollider
 	RegisterUnityClass<CapsuleCollider>("Physics");
-	//83. CharacterController
+	//82. CharacterController
 	RegisterUnityClass<CharacterController>("Physics");
-	//84. Collider
+	//83. Collider
 	RegisterUnityClass<Collider>("Physics");
-	//85. MeshCollider
+	//84. MeshCollider
 	RegisterUnityClass<MeshCollider>("Physics");
-	//86. PhysicsManager
+	//85. PhysicsManager
 	RegisterUnityClass<PhysicsManager>("Physics");
-	//87. Rigidbody
+	//86. Rigidbody
 	RegisterUnityClass<Rigidbody>("Physics");
-	//88. SphereCollider
+	//87. SphereCollider
 	RegisterUnityClass<SphereCollider>("Physics");
-	//89. Physics2DSettings
+	//88. Physics2DSettings
 	RegisterUnityClass<Physics2DSettings>("Physics2D");
-	//90. Terrain
+	//89. Terrain
 	RegisterUnityClass<Terrain>("Terrain");
-	//91. TerrainData
+	//90. TerrainData
 	RegisterUnityClass<TerrainData>("Terrain");
-	//92. TerrainLayer
+	//91. TerrainLayer
 	RegisterUnityClass<TerrainLayer>("Terrain");
-	//93. Font
+	//92. Font
 	RegisterUnityClass<TextRendering::Font>("TextRendering");
-	//94. TextMesh
+	//93. TextMesh
 	RegisterUnityClass<TextRenderingPrivate::TextMesh>("TextRendering");
-	//95. Canvas
+	//94. Canvas
 	RegisterUnityClass<UI::Canvas>("UI");
-	//96. CanvasGroup
+	//95. CanvasGroup
 	RegisterUnityClass<UI::CanvasGroup>("UI");
-	//97. CanvasRenderer
+	//96. CanvasRenderer
 	RegisterUnityClass<UI::CanvasRenderer>("UI");
-	//98. UIRenderer
+	//97. UIRenderer
 	RegisterUnityClass<UIRenderer>("UIElements");
-	//99. UnityConnectSettings
+	//98. UnityConnectSettings
 	RegisterUnityClass<UnityConnectSettings>("UnityConnect");
-	//100. VFXManager
+	//99. VFXManager
 	RegisterUnityClass<VFXManager>("VFX");
-	//101. VFXRenderer
+	//100. VFXRenderer
 	RegisterUnityClass<VFXRenderer>("VFX");
-	//102. VisualEffect
+	//101. VisualEffect
 	RegisterUnityClass<VisualEffect>("VFX");
-	//103. VisualEffectAsset
+	//102. VisualEffectAsset
 	RegisterUnityClass<VisualEffectAsset>("VFX");
-	//104. VisualEffectObject
+	//103. VisualEffectObject
 	RegisterUnityClass<VisualEffectObject>("VFX");
-	//105. VideoClip
+	//104. VideoClip
 	RegisterUnityClass<VideoClip>("Video");
-	//106. VideoPlayer
+	//105. VideoPlayer
 	RegisterUnityClass<VideoPlayer>("Video");
 
 }
