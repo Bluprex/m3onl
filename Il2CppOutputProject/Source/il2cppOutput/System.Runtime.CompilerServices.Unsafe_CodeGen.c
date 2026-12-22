@@ -32,15 +32,15 @@ static const int32_t s_InvokerIndices[12] =
 	-1,
 	-1,
 	-1,
-	21074,
+	21138,
 	-1,
 	-1,
 	-1,
 	-1,
-	16490,
-	16490,
-	16490,
-	16490,
+	16548,
+	16548,
+	16548,
+	16548,
 };
 static const Il2CppTokenRangePair s_rgctxIndices[7] = 
 {
