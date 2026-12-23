@@ -121,10 +121,10 @@ static const int32_t s_InvokerIndices[36] =
 	9086,
 	16388,
 	16316,
-	19641,
-	23120,
-	26355,
-	26332,
+	19642,
+	23121,
+	26356,
+	26333,
 	16604,
 	5026,
 	16604,
@@ -140,7 +140,7 @@ static const int32_t s_InvokerIndices[36] =
 	10873,
 	16604,
 	16604,
-	28227,
+	28228,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Microsoft_NET_StringTools_CodeGenModule;
 const Il2CppCodeGenModule g_Microsoft_NET_StringTools_CodeGenModule = 

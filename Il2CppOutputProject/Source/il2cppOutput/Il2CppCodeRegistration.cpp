@@ -177,7 +177,7 @@ const Il2CppCodeRegistration g_CodeRegistration =
 	137785,
 	g_Il2CppGenericMethodPointers,
 	g_Il2CppGenericAdjustorThunks,
-	28269,
+	28270,
 	g_Il2CppInvokerPointers,
 	4215,
 	g_UnresolvedVirtualMethodPointers,
