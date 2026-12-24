@@ -2570,6 +2570,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_GameObject_get_scene_Injected();
 		Register_UnityEngine_GameObject_get_scene_Injected();
 
+		//System.Void UnityEngine.GameObject::get_tag_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_GameObject_get_tag_Injected();
+		Register_UnityEngine_GameObject_get_tag_Injected();
+
 		//System.Void UnityEngine.GameObject::set_layer_Injected(System.IntPtr,System.Int32)
 		void Register_UnityEngine_GameObject_set_layer_Injected();
 		Register_UnityEngine_GameObject_set_layer_Injected();
@@ -3646,6 +3650,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_LODGroup_get_localReferencePoint_Injected();
 		Register_UnityEngine_LODGroup_get_localReferencePoint_Injected();
 
+		//System.Void UnityEngine.LODGroup::set_fadeMode_Injected(System.IntPtr,UnityEngine.LODFadeMode)
+		void Register_UnityEngine_LODGroup_set_fadeMode_Injected();
+		Register_UnityEngine_LODGroup_set_fadeMode_Injected();
+
 		//UnityEngine.LOD[] UnityEngine.LODGroup::GetLODs_Injected(System.IntPtr)
 		void Register_UnityEngine_LODGroup_GetLODs_Injected();
 		Register_UnityEngine_LODGroup_GetLODs_Injected();
@@ -4173,6 +4181,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Int32 UnityEngine.Mesh::GetVertexBufferStride_Injected(System.IntPtr,System.Int32)
 		void Register_UnityEngine_Mesh_GetVertexBufferStride_Injected();
 		Register_UnityEngine_Mesh_GetVertexBufferStride_Injected();
+
+		//System.Int32 UnityEngine.Mesh::get_blendShapeCount_Injected(System.IntPtr)
+		void Register_UnityEngine_Mesh_get_blendShapeCount_Injected();
+		Register_UnityEngine_Mesh_get_blendShapeCount_Injected();
 
 		//System.Int32 UnityEngine.Mesh::get_subMeshCount_Injected(System.IntPtr)
 		void Register_UnityEngine_Mesh_get_subMeshCount_Injected();
@@ -5630,6 +5642,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Renderer_get_receiveShadows_Injected();
 		Register_UnityEngine_Renderer_get_receiveShadows_Injected();
 
+		//System.Int32 UnityEngine.Renderer::GetLightmapIndex_Injected(System.IntPtr,UnityEngineInternal.LightmapType)
+		void Register_UnityEngine_Renderer_GetLightmapIndex_Injected();
+		Register_UnityEngine_Renderer_GetLightmapIndex_Injected();
+
 		//System.Int32 UnityEngine.Renderer::GetMaterialCount_Injected(System.IntPtr)
 		void Register_UnityEngine_Renderer_GetMaterialCount_Injected();
 		Register_UnityEngine_Renderer_GetMaterialCount_Injected();
@@ -5657,6 +5673,14 @@ void RegisterAllStrippedInternalCalls()
 		//System.IntPtr UnityEngine.Renderer::GetSharedMaterial_Injected(System.IntPtr)
 		void Register_UnityEngine_Renderer_GetSharedMaterial_Injected();
 		Register_UnityEngine_Renderer_GetSharedMaterial_Injected();
+
+		//System.IntPtr UnityEngine.Renderer::get_probeAnchor_Injected(System.IntPtr)
+		void Register_UnityEngine_Renderer_get_probeAnchor_Injected();
+		Register_UnityEngine_Renderer_get_probeAnchor_Injected();
+
+		//System.UInt32 UnityEngine.Renderer::get_renderingLayerMask_Injected(System.IntPtr)
+		void Register_UnityEngine_Renderer_get_renderingLayerMask_Injected();
+		Register_UnityEngine_Renderer_get_renderingLayerMask_Injected();
 
 		//System.Void UnityEngine.Renderer::CopySharedMaterialArray_Injected(System.IntPtr,UnityEngine.Material[])
 		void Register_UnityEngine_Renderer_CopySharedMaterialArray_Injected();
@@ -5698,13 +5722,33 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Renderer_set_forceRenderingOff_Injected();
 		Register_UnityEngine_Renderer_set_forceRenderingOff_Injected();
 
+		//System.Void UnityEngine.Renderer::set_lightProbeUsage_Injected(System.IntPtr,UnityEngine.Rendering.LightProbeUsage)
+		void Register_UnityEngine_Renderer_set_lightProbeUsage_Injected();
+		Register_UnityEngine_Renderer_set_lightProbeUsage_Injected();
+
 		//System.Void UnityEngine.Renderer::set_localBounds_Injected(System.IntPtr,UnityEngine.Bounds&)
 		void Register_UnityEngine_Renderer_set_localBounds_Injected();
 		Register_UnityEngine_Renderer_set_localBounds_Injected();
 
+		//System.Void UnityEngine.Renderer::set_motionVectorGenerationMode_Injected(System.IntPtr,UnityEngine.MotionVectorGenerationMode)
+		void Register_UnityEngine_Renderer_set_motionVectorGenerationMode_Injected();
+		Register_UnityEngine_Renderer_set_motionVectorGenerationMode_Injected();
+
+		//System.Void UnityEngine.Renderer::set_probeAnchor_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Renderer_set_probeAnchor_Injected();
+		Register_UnityEngine_Renderer_set_probeAnchor_Injected();
+
 		//System.Void UnityEngine.Renderer::set_receiveShadows_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_Renderer_set_receiveShadows_Injected();
 		Register_UnityEngine_Renderer_set_receiveShadows_Injected();
+
+		//System.Void UnityEngine.Renderer::set_reflectionProbeUsage_Injected(System.IntPtr,UnityEngine.Rendering.ReflectionProbeUsage)
+		void Register_UnityEngine_Renderer_set_reflectionProbeUsage_Injected();
+		Register_UnityEngine_Renderer_set_reflectionProbeUsage_Injected();
+
+		//System.Void UnityEngine.Renderer::set_renderingLayerMask_Injected(System.IntPtr,System.UInt32)
+		void Register_UnityEngine_Renderer_set_renderingLayerMask_Injected();
+		Register_UnityEngine_Renderer_set_renderingLayerMask_Injected();
 
 		//System.Void UnityEngine.Renderer::set_shadowCastingMode_Injected(System.IntPtr,UnityEngine.Rendering.ShadowCastingMode)
 		void Register_UnityEngine_Renderer_set_shadowCastingMode_Injected();
@@ -5729,6 +5773,14 @@ void RegisterAllStrippedInternalCalls()
 		//UnityEngine.Material[] UnityEngine.Renderer::GetSharedMaterialArray_Injected(System.IntPtr)
 		void Register_UnityEngine_Renderer_GetSharedMaterialArray_Injected();
 		Register_UnityEngine_Renderer_GetSharedMaterialArray_Injected();
+
+		//UnityEngine.Rendering.LightProbeUsage UnityEngine.Renderer::get_lightProbeUsage_Injected(System.IntPtr)
+		void Register_UnityEngine_Renderer_get_lightProbeUsage_Injected();
+		Register_UnityEngine_Renderer_get_lightProbeUsage_Injected();
+
+		//UnityEngine.Rendering.ReflectionProbeUsage UnityEngine.Renderer::get_reflectionProbeUsage_Injected(System.IntPtr)
+		void Register_UnityEngine_Renderer_get_reflectionProbeUsage_Injected();
+		Register_UnityEngine_Renderer_get_reflectionProbeUsage_Injected();
 
 		//UnityEngine.Rendering.ShadowCastingMode UnityEngine.Renderer::get_shadowCastingMode_Injected(System.IntPtr)
 		void Register_UnityEngine_Renderer_get_shadowCastingMode_Injected();
@@ -8006,6 +8058,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Terrain_set_drawHeightmap_Injected();
 		Register_UnityEngine_Terrain_set_drawHeightmap_Injected();
 
+		//System.Void UnityEngine.Terrain::set_drawInstanced_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Terrain_set_drawInstanced_Injected();
+		Register_UnityEngine_Terrain_set_drawInstanced_Injected();
+
 		//System.Void UnityEngine.Terrain::set_drawTreesAndFoliage_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_Terrain_set_drawTreesAndFoliage_Injected();
 		Register_UnityEngine_Terrain_set_drawTreesAndFoliage_Injected();
@@ -8013,6 +8069,14 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Terrain::set_heightmapPixelError_Injected(System.IntPtr,System.Single)
 		void Register_UnityEngine_Terrain_set_heightmapPixelError_Injected();
 		Register_UnityEngine_Terrain_set_heightmapPixelError_Injected();
+
+		//System.Void UnityEngine.Terrain::set_materialTemplate_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Terrain_set_materialTemplate_Injected();
+		Register_UnityEngine_Terrain_set_materialTemplate_Injected();
+
+		//System.Void UnityEngine.Terrain::set_shadowCastingMode_Injected(System.IntPtr,UnityEngine.Rendering.ShadowCastingMode)
+		void Register_UnityEngine_Terrain_set_shadowCastingMode_Injected();
+		Register_UnityEngine_Terrain_set_shadowCastingMode_Injected();
 
 		//System.Void UnityEngine.Terrain::set_terrainData_Injected(System.IntPtr,System.IntPtr)
 		void Register_UnityEngine_Terrain_set_terrainData_Injected();

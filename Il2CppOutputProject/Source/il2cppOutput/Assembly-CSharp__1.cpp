@@ -239,6 +239,7 @@ struct GmBonusU5BU5D_t83A8883BF3BF5BAD62E65F57D434D22B3FE7CB4F;
 struct Met3EventCardU5BU5D_t85204C7ED60600602F9F1DE342CCC991646FD6E3;
 struct Met3EventDayU5BU5D_t66CE134A80C5B19A7D1788A74D495582F7EAFC89;
 struct Met3PatchNoteU5BU5D_t1C39746C54EDDE74080D0561C78A8A25F5A554A5;
+struct Met3TransferBoxU5BU5D_t5267D48276D12CF88BEB6F3452141291EA06AE46;
 struct MobEntryU5BU5D_t5A5DA5DAEECFC708A03DDD60519957F21C0EDD52;
 struct FolderOverrideU5BU5D_t86B4419215F1719A4ECF1214DAFCB1F8D16F2AB8;
 struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
@@ -3415,8 +3416,21 @@ struct Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB  : public Mono
 	float ___met3BagCoinNext;
 	Dictionary_2_tC7B9BD0CA755DD1E643DB18A74765E15DC3D9516* ___met3BagSprites;
 	Dictionary_2_t37206EDF4E89F7D6A7F290DEAEA15D6F9FF9094D* ___met3BagPlaceholders;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___met3Pick;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___met3PickWindow;
 	String_t* ___storeCoinPackage;
 	String_t* ___communityGuildMessage;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___met3Transfer;
+	Met3TransferBoxU5BU5D_t5267D48276D12CF88BEB6F3452141291EA06AE46* ___met3TransferBoxes;
+	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___met3TransferStatus;
+	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___met3TransferBonuses;
+	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___met3TransferButtonLabel;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___met3TransferButtonBack;
+	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___met3TransferButton;
+	RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* ___met3TransferTool;
+	int32_t ___met3TransferToolSlot;
+	bool ___met3TransferSending;
+	float ___met3TransferSendUntil;
 	ValueTuple_2U5BU5D_tAA57E1EB66D1D4DCB7CAA34884580E1D0BFED401* ___met3EscapeWindows;
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___met3EscapeStamp;
 	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___met3EscapeWasOpen;
@@ -3516,10 +3530,12 @@ struct Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB  : public Mono
 	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___met3MountName;
 	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___met3MountLevel;
 	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___met3MountStamina;
-	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___met3MountSpeed;
 	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___met3MountRide;
 	RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* ___met3MountBar;
 	float ___met3MountBarWidth;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___met3Choice;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___met3ChoiceWindow;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___met3ChoiceIds;
 	Queue_1_t2DCBED3A4114A372D35BF7CBF1D701F841E51DC5* ___met3NoticeQueue;
 	Met3NoticeJob_t924A955DE37E49C2CC4278F89DB311D6A1FFF5DA* ___met3NoticeJob;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___met3NoticeRoot;
@@ -4076,7 +4092,7 @@ struct Metin2PlayerController_tEEFDC8D299C66972173CAC87363B1116257B9C2F  : publi
 	Metin2StairClimb_tD6AA9F78A85E15275302702938D9C9175D79D505* ___stairs;
 	float ___actionPlaybackRate;
 	int32_t ___kmpMountedVnum;
-	float ___nextAutoLoot;
+	float ___rideKeyDownAt;
 	bool ___returnSeal;
 	float ___resumeMountUntil;
 	bool ___sealRemountTried;
@@ -4927,6 +4943,10 @@ struct Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB_StaticFields
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___Met3BagPlateBorder;
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___Met3BagCellBorder;
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___Met3BagCream;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___kingdomNames;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___kingdomFlags;
+	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___Met3TransferSource;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___Met3TransferGame;
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___Met3EventSource;
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___Met3EventGame;
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___Met3EventCardTop;
@@ -6847,9 +6867,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRemoveRuntimeDuplicateHudsU3E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:139>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:140>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:141>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:143>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:144>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:145>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_candidate;
 		NullCheck(L_0);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
@@ -6914,7 +6934,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRemoveRuntimeDuplicateHudsU3E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:142>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:146>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_candidate;
 		NullCheck(L_0);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
@@ -6950,19 +6970,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_Configure_m3A1A68E
 	}
 	Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* V_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:675>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:679>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_0 = ___0_bridge;
 		__this->___inputBridge = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___inputBridge), (void*)L_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:676>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:680>
 		int32_t L_1 = ___1_configuredAction;
 		__this->___action = L_1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:677>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:681>
 		int32_t L_2 = ___2_slot;
 		int32_t L_3;
 		L_3 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_2, 0, 7, NULL);
 		__this->___quickSlot = L_3;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:678>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:682>
 		int32_t L_4 = __this->___action;
 		if ((!(((uint32_t)L_4) == ((uint32_t)5))))
 		{
@@ -6970,12 +6990,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_Configure_m3A1A68E
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:680>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:684>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_5;
 		L_5 = Component_GetComponent_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_m56775E1085C53732A0C2D919F000176C7BC11C3D(__this, Component_GetComponent_TisRawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179_m56775E1085C53732A0C2D919F000176C7BC11C3D_RuntimeMethod_var);
 		__this->___cameraIcon = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___cameraIcon), (void*)L_5);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:681>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:685>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_6 = __this->___cameraIcon;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_7;
@@ -6999,22 +7019,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_Configure_m3A1A68E
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:683>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:687>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_11 = __this->___cameraIcon;
 		NullCheck(L_11);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_12;
 		L_12 = RawImage_get_uvRect_m83D2C4632C6AE437D1DC775904AC2FA8CB83D823_inline(L_11, NULL);
 		__this->___cameraNormalUv = L_12;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:684>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:688>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_13 = __this->___cameraIcon;
 		NullCheck(L_13);
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_14;
 		L_14 = RawImage_get_texture_m84CCFDF78F6886F73EBE5A7C78D6E9C3CA903813_inline(L_13, NULL);
 		V_0 = L_14;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:685>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:686>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:687>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:688>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:689>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:690>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:691>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:692>
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_15 = V_0;
 		NullCheck(L_15);
 		int32_t L_16;
@@ -7035,7 +7055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_Configure_m3A1A68E
 
 IL_00af:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:691>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:695>
 		return;
 	}
 }
@@ -7054,7 +7074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnPointerDown_m107
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B6_0 = NULL;
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B5_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:695>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:699>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_0 = __this->___inputBridge;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -7065,7 +7085,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnPointerDown_m107
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:696>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:700>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_2;
 		L_2 = Component_GetComponentInParent_TisMobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_m643E68ABA23713F836DAFA36ECAEE7FBBAE47EFD(__this, Component_GetComponentInParent_TisMobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_m643E68ABA23713F836DAFA36ECAEE7FBBAE47EFD_RuntimeMethod_var);
 		__this->___inputBridge = L_2;
@@ -7074,7 +7094,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnPointerDown_m107
 
 IL_001a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:697>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:701>
 		int32_t L_3 = __this->___action;
 		V_0 = L_3;
 		int32_t L_4 = V_0;
@@ -7132,7 +7152,7 @@ IL_001a:
 
 IL_0054:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:700>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:704>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_5 = __this->___inputBridge;
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_6 = L_5;
 		if (L_6)
@@ -7150,107 +7170,107 @@ IL_005f:
 	{
 		NullCheck(G_B6_0);
 		MobileHUDInputBridge_SetAttackHeld_mF6DE15E6783BB93D27B20AE8CB2CFBB0A368A98D(G_B6_0, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:701>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:705>
 		return;
 	}
 
 IL_0066:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:703>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:707>
 		__this->___quickSlotGestureActive = (bool)1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:704>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:708>
 		__this->___quickSlotWasDragged = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:705>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:709>
 		return;
 	}
 
 IL_0075:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:707>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:711>
 		il2cpp_codegen_runtime_class_init_inline(Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB_il2cpp_TypeInfo_var);
 		Metin2GameplayUI_OpenSystemMenu_mD1F2305133ED5A4A43D914554DC6A915B9FDA2B8(NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:708>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:712>
 		return;
 	}
 
 IL_007b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:710>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:714>
 		il2cpp_codegen_runtime_class_init_inline(Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB_il2cpp_TypeInfo_var);
 		Metin2GameplayUI_OpenMobileWindow_mB1EAEDCC0587812DD9985255CB9A0FFDF8651F42((bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:711>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:715>
 		return;
 	}
 
 IL_0082:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:713>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:717>
 		il2cpp_codegen_runtime_class_init_inline(Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB_il2cpp_TypeInfo_var);
 		Metin2GameplayUI_OpenMobileWindow_mB1EAEDCC0587812DD9985255CB9A0FFDF8651F42((bool)0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:714>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:718>
 		return;
 	}
 
 IL_0089:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:716>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:720>
 		il2cpp_codegen_runtime_class_init_inline(Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB_il2cpp_TypeInfo_var);
 		Metin2GameplayUI_OpenMapSelection_m2C53ABE3F0F978A3DC59E4729CE24B37B4F55651(NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:717>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:721>
 		return;
 	}
 
 IL_008f:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:718>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:722>
 		il2cpp_codegen_runtime_class_init_inline(Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB_il2cpp_TypeInfo_var);
 		Metin2GameplayUI_OpenMobileShortcut_m50BBD52FAA330176042435770758323FA0D2E3CA(0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:718>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:722>
 		return;
 	}
 
 IL_0096:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:719>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:723>
 		il2cpp_codegen_runtime_class_init_inline(Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB_il2cpp_TypeInfo_var);
 		Metin2GameplayUI_OpenMobileShortcut_m50BBD52FAA330176042435770758323FA0D2E3CA(1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:719>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:723>
 		return;
 	}
 
 IL_009d:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:720>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:724>
 		il2cpp_codegen_runtime_class_init_inline(Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB_il2cpp_TypeInfo_var);
 		Metin2GameplayUI_OpenMobileShortcut_m50BBD52FAA330176042435770758323FA0D2E3CA(2, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:720>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:724>
 		return;
 	}
 
 IL_00a4:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:721>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:725>
 		il2cpp_codegen_runtime_class_init_inline(Metin2GameplayUI_tB2E0035108F36CAF258F967F528DD9DA7DDC77FB_il2cpp_TypeInfo_var);
 		Metin2GameplayUI_OpenMobileShortcut_m50BBD52FAA330176042435770758323FA0D2E3CA(3, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:721>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:725>
 		return;
 	}
 
 IL_00ab:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:723>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:727>
 		__this->___cameraGestureActive = (bool)1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:724>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:728>
 		__this->___cameraWasDragged = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:725>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:729>
 		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_7 = ___0_eventData;
 		NullCheck(L_7);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
 		L_8 = PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline(L_7, NULL);
 		__this->___cameraPointerDownPosition = L_8;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:726>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:730>
 		MobileHUDActionButton_SetCameraPressedVisual_m441A140F3FBB366F55F4D08A9F7CB41A9C024D34(__this, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:729>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:733>
 		return;
 	}
 }
@@ -7260,7 +7280,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnDrag_mD2F23AB8A0
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B11_0 = NULL;
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B10_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:733>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:737>
 		int32_t L_0 = __this->___action;
 		if ((!(((uint32_t)L_0) == ((uint32_t)1))))
 		{
@@ -7275,15 +7295,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnDrag_mD2F23AB8A0
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:735>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:739>
 		__this->___quickSlotWasDragged = (bool)1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:736>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:740>
 		return;
 	}
 
 IL_0019:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:738>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:742>
 		int32_t L_2 = __this->___action;
 		if ((!(((uint32_t)L_2) == ((uint32_t)5))))
 		{
@@ -7300,13 +7320,13 @@ IL_0019:
 
 IL_002a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:739>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:743>
 		return;
 	}
 
 IL_002b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:740>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:744>
 		bool L_4 = __this->___cameraWasDragged;
 		if (L_4)
 		{
@@ -7329,15 +7349,15 @@ IL_002b:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:741>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:745>
 		return;
 	}
 
 IL_0057:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:742>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:746>
 		__this->___cameraWasDragged = (bool)1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:743>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:747>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_11 = __this->___inputBridge;
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_12 = L_11;
 		if (L_12)
@@ -7364,7 +7384,7 @@ IL_0069:
 		L_17 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(1, L_16, NULL);
 		NullCheck(G_B11_0);
 		MobileHUDInputBridge_AdjustCameraZoom_mC694B5EC2923800A756316410E369B627C4880AB(G_B11_0, ((float)il2cpp_codegen_multiply(L_15, ((float)((1080.0f)/((float)L_17))))), NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:744>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:748>
 		return;
 	}
 }
@@ -7378,7 +7398,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnPointerUp_mC9BC7
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B17_0 = NULL;
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B16_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:748>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:752>
 		int32_t L_0 = __this->___action;
 		if ((!(((uint32_t)L_0) == ((uint32_t)1))))
 		{
@@ -7386,7 +7406,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnPointerUp_mC9BC7
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:750>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:754>
 		bool L_1 = __this->___quickSlotGestureActive;
 		if (!L_1)
 		{
@@ -7401,7 +7421,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnPointerUp_mC9BC7
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:751>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:755>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_3 = __this->___inputBridge;
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_4 = L_3;
 		if (L_4)
@@ -7424,15 +7444,15 @@ IL_0025:
 
 IL_0030:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:752>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:756>
 		__this->___quickSlotGestureActive = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:753>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:757>
 		return;
 	}
 
 IL_0038:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:755>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:759>
 		int32_t L_6 = __this->___action;
 		if ((!(((uint32_t)L_6) == ((uint32_t)5))))
 		{
@@ -7440,9 +7460,9 @@ IL_0038:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:757>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:761>
 		MobileHUDActionButton_SetCameraPressedVisual_m441A140F3FBB366F55F4D08A9F7CB41A9C024D34(__this, (bool)0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:758>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:762>
 		bool L_7 = __this->___cameraGestureActive;
 		if (!L_7)
 		{
@@ -7457,7 +7477,7 @@ IL_0038:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:759>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:763>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_9 = __this->___inputBridge;
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_10 = L_9;
 		if (L_10)
@@ -7479,15 +7499,15 @@ IL_0064:
 
 IL_0069:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:760>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:764>
 		__this->___cameraGestureActive = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:761>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:765>
 		return;
 	}
 
 IL_0071:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:763>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:767>
 		int32_t L_11 = __this->___action;
 		if (L_11)
 		{
@@ -7495,7 +7515,7 @@ IL_0071:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:764>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:768>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_12 = __this->___inputBridge;
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_13 = L_12;
 		if (L_13)
@@ -7517,7 +7537,7 @@ IL_0084:
 
 IL_008a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:765>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:769>
 		return;
 	}
 }
@@ -7527,7 +7547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnPointerExit_m1E5
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B5_0 = NULL;
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B4_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:769>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:773>
 		int32_t L_0 = __this->___action;
 		if ((!(((uint32_t)L_0) == ((uint32_t)5))))
 		{
@@ -7535,13 +7555,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnPointerExit_m1E5
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:770>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:774>
 		MobileHUDActionButton_SetCameraPressedVisual_m441A140F3FBB366F55F4D08A9F7CB41A9C024D34(__this, (bool)0, NULL);
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:771>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:775>
 		int32_t L_1 = __this->___action;
 		if (L_1)
 		{
@@ -7549,7 +7569,7 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:772>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:776>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_2 = __this->___inputBridge;
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_3 = L_2;
 		if (L_3)
@@ -7571,7 +7591,7 @@ IL_0023:
 
 IL_0029:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:773>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:777>
 		return;
 	}
 }
@@ -7590,7 +7610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_SetCameraPressedVi
 	memset((&G_B4_0), 0, sizeof(G_B4_0));
 	RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* G_B4_1 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:777>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:781>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_0 = __this->___cameraIcon;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -7601,7 +7621,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_SetCameraPressedVi
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:778>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:782>
 		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_2 = __this->___cameraIcon;
 		bool L_3 = ___0_pressed;
 		if (L_3)
@@ -7633,7 +7653,7 @@ IL_0025:
 
 IL_002a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:779>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:783>
 		return;
 	}
 }
@@ -7643,17 +7663,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnDisable_m721C1D1
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B3_0 = NULL;
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B2_0 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:783>
-		__this->___cameraGestureActive = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:784>
-		__this->___cameraWasDragged = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:785>
-		__this->___quickSlotGestureActive = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:786>
-		__this->___quickSlotWasDragged = (bool)0;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:787>
-		MobileHUDActionButton_SetCameraPressedVisual_m441A140F3FBB366F55F4D08A9F7CB41A9C024D34(__this, (bool)0, NULL);
+		__this->___cameraGestureActive = (bool)0;
 		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:788>
+		__this->___cameraWasDragged = (bool)0;
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:789>
+		__this->___quickSlotGestureActive = (bool)0;
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:790>
+		__this->___quickSlotWasDragged = (bool)0;
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:791>
+		MobileHUDActionButton_SetCameraPressedVisual_m441A140F3FBB366F55F4D08A9F7CB41A9C024D34(__this, (bool)0, NULL);
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:792>
 		int32_t L_0 = __this->___action;
 		if (L_0)
 		{
@@ -7661,7 +7681,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDActionButton_OnDisable_m721C1D1
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:789>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:793>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_1 = __this->___inputBridge;
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_2 = L_1;
 		if (L_2)
@@ -7683,7 +7703,7 @@ IL_0036:
 
 IL_003c:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:790>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:794>
 		return;
 	}
 }
@@ -7721,9 +7741,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileMapTestTeleporter_ResetState_m2F5C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:805>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:809>
 		((MobileMapTestTeleporter_t6F29DFDB04C3F6E3D9CEC419F31E53A832C3677D_StaticFields*)il2cpp_codegen_static_fields_for(MobileMapTestTeleporter_t6F29DFDB04C3F6E3D9CEC419F31E53A832C3677D_il2cpp_TypeInfo_var))->___sceneLoadInProgress = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:806>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:810>
 		return;
 	}
 }
@@ -7763,7 +7783,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileMapTestTeleporter_TeleportNext_m43
 	Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* G_B19_0 = NULL;
 	AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* G_B19_1 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:810>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:814>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
@@ -7782,18 +7802,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileMapTestTeleporter_TeleportNext_m43
 
 IL_000e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:811>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:815>
 		return;
 	}
 
 IL_000f:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:813>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:817>
 		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
 		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_2;
 		L_2 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
 		V_0 = L_2;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:814>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:818>
 		bool L_3;
 		L_3 = Scene_IsValid_m0D5200731D3E26ECBBB55803F9242965A14A4599((&V_0), NULL);
 		if (!L_3)
@@ -7812,13 +7832,13 @@ IL_000f:
 
 IL_0027:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:815>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:819>
 		return;
 	}
 
 IL_0028:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:817>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:821>
 		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_5 = V_0;
 		bool L_6;
 		L_6 = MobileMapTestTeleporter_TryTeleportToAuthoredSpawn_mC2D57A5BC5E953E4A3138B716C9BF2F30F3BA3F8(L_5, NULL);
@@ -7828,17 +7848,17 @@ IL_0028:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:818>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:822>
 		return;
 	}
 
 IL_0031:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:820>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:824>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_7;
 		L_7 = MobileMapTestTeleporter_FindGameplayMapBuildIndices_mAFB6F1252E1FABC99248D6E4B1881495C3CA1CD3(NULL);
 		V_1 = L_7;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:821>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:825>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_8 = V_1;
 		NullCheck(L_8);
 		int32_t L_9;
@@ -7849,16 +7869,16 @@ IL_0031:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:823>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:827>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral718C9E20E7F5E3C046300F28638246A25A089E3F, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:824>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:828>
 		return;
 	}
 
 IL_004a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:827>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:831>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_10 = V_1;
 		int32_t L_11;
 		L_11 = Scene_get_buildIndex_m82B6E0C96C85C952B7A2D794DB73CDA99AA9A57E((&V_0), NULL);
@@ -7866,7 +7886,7 @@ IL_004a:
 		int32_t L_12;
 		L_12 = List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450(L_10, L_11, List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450_RuntimeMethod_var);
 		V_2 = L_12;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:828>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:832>
 		int32_t L_13 = V_2;
 		if ((((int32_t)L_13) >= ((int32_t)0)))
 		{
@@ -7891,14 +7911,14 @@ IL_005f:
 IL_0069:
 	{
 		V_3 = G_B13_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:829>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:833>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_17 = V_1;
 		int32_t L_18 = V_3;
 		NullCheck(L_17);
 		int32_t L_19;
 		L_19 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_17, L_18, List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D_RuntimeMethod_var);
 		V_4 = L_19;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:830>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:834>
 		int32_t L_20 = V_4;
 		int32_t L_21;
 		L_21 = Scene_get_buildIndex_m82B6E0C96C85C952B7A2D794DB73CDA99AA9A57E((&V_0), NULL);
@@ -7918,29 +7938,29 @@ IL_0069:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:832>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:836>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral594F50821EB2E3CE2A636EBE506BCC3C927C7CD9, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:833>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:837>
 		return;
 	}
 
 IL_0092:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:836>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:840>
 		int32_t L_24 = V_4;
 		String_t* L_25;
 		L_25 = SceneUtility_GetScenePathByBuildIndex_mB0848A585AFBB0C15CB344C43BD7BF79B1FEE860(L_24, NULL);
 		V_5 = L_25;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:837>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:841>
 		((MobileMapTestTeleporter_t6F29DFDB04C3F6E3D9CEC419F31E53A832C3677D_StaticFields*)il2cpp_codegen_static_fields_for(MobileMapTestTeleporter_t6F29DFDB04C3F6E3D9CEC419F31E53A832C3677D_il2cpp_TypeInfo_var))->___sceneLoadInProgress = (bool)1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:838>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:842>
 		int32_t L_26 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
 		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_27;
 		L_27 = SceneManager_LoadSceneAsync_m153C00133E040E2728737D582FA4A95B7728D142(L_26, 0, NULL);
 		V_6 = L_27;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:839>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:843>
 		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_28 = V_6;
 		if (L_28)
 		{
@@ -7948,21 +7968,21 @@ IL_0092:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:841>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:845>
 		((MobileMapTestTeleporter_t6F29DFDB04C3F6E3D9CEC419F31E53A832C3677D_StaticFields*)il2cpp_codegen_static_fields_for(MobileMapTestTeleporter_t6F29DFDB04C3F6E3D9CEC419F31E53A832C3677D_il2cpp_TypeInfo_var))->___sceneLoadInProgress = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:842>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:846>
 		String_t* L_29 = V_5;
 		String_t* L_30;
 		L_30 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral9DBA79C2C6F0616B861B3EA37D1F5B8768E59D41, L_29, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_30, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:843>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:847>
 		return;
 	}
 
 IL_00c7:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:845>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:849>
 		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_31 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_tEF1918B907255F17CBE3F5C28AE3E42E4EA0E832_il2cpp_TypeInfo_var);
 		Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* L_32 = ((U3CU3Ec_tEF1918B907255F17CBE3F5C28AE3E42E4EA0E832_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tEF1918B907255F17CBE3F5C28AE3E42E4EA0E832_il2cpp_TypeInfo_var))->___U3CU3E9__3_0;
@@ -7992,13 +8012,13 @@ IL_00e8:
 	{
 		NullCheck(G_B20_1);
 		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(G_B20_1, G_B20_0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:846>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:850>
 		String_t* L_37 = V_5;
 		String_t* L_38;
 		L_38 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral42B259564E7A80A94C47FA6681FDAE0A36EDC27F, L_37, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_38, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:847>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:851>
 		return;
 	}
 }
@@ -8039,12 +8059,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MobileMapTestTeleporter_TryTeleportToAut
 	int32_t G_B17_0 = 0;
 	int32_t G_B23_0 = 0;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:851>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:855>
 		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_0 = ___0_scene;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
 		L_1 = MobileMapTestTeleporter_FindPlayer_mB0EDDD8421354267E91C7A5F6B87CEAFF8ACEE7D(L_0, NULL);
 		V_0 = L_1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:852>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:856>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
@@ -8055,17 +8075,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MobileMapTestTeleporter_TryTeleportToAut
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:853>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:857>
 		return (bool)0;
 	}
 
 IL_0012:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:855>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:859>
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_4 = (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*)il2cpp_codegen_object_new(List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D_il2cpp_TypeInfo_var);
 		List_1__ctor_mDC3E95DC5C927A867B9B42EDE1945F909B894268(L_4, List_1__ctor_mDC3E95DC5C927A867B9B42EDE1945F909B894268_RuntimeMethod_var);
 		V_1 = L_4;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:856>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:860>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_5;
 		L_5 = Scene_GetRootGameObjects_mFDE0BF9EA926F30EC9AE71F33E0AE4D5D4EC5C5B((&___0_scene), NULL);
 		V_8 = L_5;
@@ -8075,20 +8095,20 @@ IL_0012:
 
 IL_0026:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:856>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:860>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_6 = V_8;
 		int32_t L_7 = V_9;
 		NullCheck(L_6);
 		int32_t L_8 = L_7;
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:858>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:862>
 		NullCheck(L_9);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
 		L_10 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_9, NULL);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
 		L_11 = MobileMapTestTeleporter_FindDeep_mE2C374333C02ABB3E4CF83A84DDBE442CDD01BFE(L_10, _stringLiteral03E95BA997B51D2BF75A1D39E1524D50D19D3B62, NULL);
 		V_10 = L_11;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:859>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:863>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = V_10;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_13;
@@ -8099,7 +8119,7 @@ IL_0026:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:861>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:865>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = V_10;
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_15 = V_1;
 		MobileMapTestTeleporter_CollectSpawnChildren_m624E46DEA88428E6372C583FE28A3C49BE32C284(L_14, L_15, NULL);
@@ -8113,7 +8133,7 @@ IL_004e:
 
 IL_0054:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:856>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:860>
 		int32_t L_17 = V_9;
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_18 = V_8;
 		NullCheck(L_18);
@@ -8123,7 +8143,7 @@ IL_0054:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:863>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:867>
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_19 = V_1;
 		NullCheck(L_19);
 		int32_t L_20;
@@ -8134,24 +8154,24 @@ IL_0054:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:864>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:868>
 		return (bool)0;
 	}
 
 IL_0066:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:866>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:870>
 		V_2 = 0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:867>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:871>
 		V_3 = (std::numeric_limits<float>::infinity());
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:868>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:872>
 		V_11 = 0;
 		goto IL_00a7;
 	}
 
 IL_0073:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:870>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:874>
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_21 = V_1;
 		int32_t L_22 = V_11;
 		NullCheck(L_21);
@@ -8170,7 +8190,7 @@ IL_0073:
 		float L_28;
 		L_28 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_13), NULL);
 		V_12 = L_28;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:871>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:875>
 		float L_29 = V_12;
 		float L_30 = V_3;
 		if ((((float)L_29) >= ((float)L_30)))
@@ -8179,24 +8199,24 @@ IL_0073:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:873>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:877>
 		float L_31 = V_12;
 		V_3 = L_31;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:874>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:878>
 		int32_t L_32 = V_11;
 		V_2 = L_32;
 	}
 
 IL_00a1:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:868>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:872>
 		int32_t L_33 = V_11;
 		V_11 = ((int32_t)il2cpp_codegen_add(L_33, 1));
 	}
 
 IL_00a7:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:868>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:872>
 		int32_t L_34 = V_11;
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_35 = V_1;
 		NullCheck(L_35);
@@ -8208,7 +8228,7 @@ IL_00a7:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:877>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:881>
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_37 = V_1;
 		NullCheck(L_37);
 		int32_t L_38;
@@ -8236,7 +8256,7 @@ IL_00bd:
 IL_00c7:
 	{
 		V_4 = G_B17_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:878>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:882>
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_42 = V_1;
 		NullCheck(L_42);
 		int32_t L_43;
@@ -8254,13 +8274,13 @@ IL_00c7:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:879>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:883>
 		return (bool)0;
 	}
 
 IL_00dc:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:881>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:885>
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_45 = V_1;
 		int32_t L_46 = V_4;
 		NullCheck(L_45);
@@ -8272,13 +8292,13 @@ IL_00dc:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_49;
 		L_49 = MobileMapTestTeleporter_Ground_m5D80E673394AD7B4147F2B45034E8A94BB704CEC(L_48, NULL);
 		V_5 = L_49;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:882>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:886>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_50 = V_0;
 		NullCheck(L_50);
 		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_51;
 		L_51 = Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040(L_50, Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040_RuntimeMethod_var);
 		V_6 = L_51;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:883>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:887>
 		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_52 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_53;
@@ -8305,7 +8325,7 @@ IL_010b:
 IL_010c:
 	{
 		V_7 = (bool)G_B23_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:884>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:888>
 		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_56 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_57;
@@ -8316,7 +8336,7 @@ IL_010c:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:885>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:889>
 		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_58 = V_6;
 		NullCheck(L_58);
 		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_58, (bool)0, NULL);
@@ -8324,7 +8344,7 @@ IL_010c:
 
 IL_0120:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:886>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:890>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_59 = V_0;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_60 = V_5;
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_61 = V_1;
@@ -8337,7 +8357,7 @@ IL_0120:
 		L_64 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_63, NULL);
 		NullCheck(L_59);
 		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_59, L_60, L_64, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:887>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:891>
 		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_65 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_66;
@@ -8348,7 +8368,7 @@ IL_0120:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:888>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:892>
 		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_67 = V_6;
 		bool L_68 = V_7;
 		NullCheck(L_67);
@@ -8357,10 +8377,10 @@ IL_0120:
 
 IL_0148:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:889>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:893>
 		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
 		Physics_SyncTransforms_mB88B6B27C24234D18846F614F9AE674976A5F1CA(NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:890>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:894>
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_69 = V_1;
 		int32_t L_70 = V_4;
 		NullCheck(L_69);
@@ -8373,7 +8393,7 @@ IL_0148:
 		L_73 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral30992BF208B043A8DCCA64BD6B9F140C756AC28A, L_72, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_73, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:891>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:895>
 		return (bool)1;
 	}
 }
@@ -8402,36 +8422,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t05915E9237850A58106982B7FE4BC5DA4E872
 	int32_t G_B4_0 = 0;
 	int32_t G_B4_1 = 0;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:896>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:900>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_0 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
 		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_0, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
 		V_0 = L_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:897>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:901>
 		V_1 = 0;
 		goto IL_005e;
 	}
 
 IL_000a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:899>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:903>
 		int32_t L_1 = V_1;
 		String_t* L_2;
 		L_2 = SceneUtility_GetScenePathByBuildIndex_mB0848A585AFBB0C15CB344C43BD7BF79B1FEE860(L_1, NULL);
 		NullCheck(L_2);
 		String_t* L_3;
 		L_3 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_2, ((int32_t)92), ((int32_t)47), NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:900>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:904>
 		String_t* L_4 = L_3;
 		il2cpp_codegen_runtime_class_init_inline(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var);
 		String_t* L_5;
 		L_5 = Path_GetFileNameWithoutExtension_m2D14CCBAB9C60DC8D32C2443CCE3D34644822FAF(L_4, NULL);
 		V_2 = L_5;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:901>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:905>
 		NullCheck(L_4);
 		int32_t L_6;
 		L_6 = String_IndexOf_m490810CB7ADA9230AC0F8D78E213A8EFED129F55(L_4, _stringLiteral8089923E1F42571A420ACD280D5094438A0622D3, 5, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:902>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:903>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:906>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:907>
 		String_t* L_7 = V_2;
 		NullCheck(L_7);
 		bool L_8;
@@ -8462,7 +8482,7 @@ IL_004d:
 IL_004e:
 	{
 		V_3 = (bool)G_B4_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:904>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:908>
 		bool L_11 = V_3;
 		if (!((int32_t)(G_B4_1|(int32_t)L_11)))
 		{
@@ -8470,7 +8490,7 @@ IL_004e:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:905>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:909>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_12 = V_0;
 		int32_t L_13 = V_1;
 		NullCheck(L_12);
@@ -8479,14 +8499,14 @@ IL_004e:
 
 IL_005a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:897>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:901>
 		int32_t L_14 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_005e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:897>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:901>
 		int32_t L_15 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
 		int32_t L_16;
@@ -8497,7 +8517,7 @@ IL_005e:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:907>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:911>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_17 = V_0;
 		return L_17;
 	}
@@ -8521,7 +8541,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 	MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* V_3 = NULL;
 	MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* V_4 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:912>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:916>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_0;
 		L_0 = Scene_GetRootGameObjects_mFDE0BF9EA926F30EC9AE71F33E0AE4D5D4EC5C5B((&___0_scene), NULL);
 		V_0 = L_0;
@@ -8531,14 +8551,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 
 IL_000c:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:912>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:916>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_2 = L_4;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:913>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:917>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = V_2;
 		NullCheck(L_5);
 		String_t* L_6;
@@ -8552,7 +8572,7 @@ IL_000c:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:914>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:918>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = V_2;
 		NullCheck(L_8);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
@@ -8568,7 +8588,7 @@ IL_002a:
 
 IL_002e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:912>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:916>
 		int32_t L_11 = V_1;
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_12 = V_0;
 		NullCheck(L_12);
@@ -8578,12 +8598,12 @@ IL_002e:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:916>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:917>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:920>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:921>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* L_13;
 		L_13 = Object_FindObjectsByType_TisMonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71_m400C680E89984F9117B680465E67424AD0164BD1(0, 0, Object_FindObjectsByType_TisMonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71_m400C680E89984F9117B680465E67424AD0164BD1_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:918>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:922>
 		V_3 = L_13;
 		V_1 = 0;
 		goto IL_009f;
@@ -8591,15 +8611,15 @@ IL_002e:
 
 IL_0040:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:918>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:922>
 		MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* L_14 = V_3;
 		int32_t L_15 = V_1;
 		NullCheck(L_14);
 		int32_t L_16 = L_15;
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
 		V_4 = L_17;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:919>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:920>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:923>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:924>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_18 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_19;
@@ -8658,7 +8678,7 @@ IL_0040:
 
 IL_0093:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:921>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:925>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_33 = V_4;
 		NullCheck(L_33);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_34;
@@ -8674,7 +8694,7 @@ IL_009b:
 
 IL_009f:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:918>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:922>
 		int32_t L_36 = V_1;
 		MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* L_37 = V_3;
 		NullCheck(L_37);
@@ -8684,7 +8704,7 @@ IL_009f:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:922>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:926>
 		return (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL;
 	}
 }
@@ -8700,37 +8720,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileMapTestTeleporter_CollectSpawnChil
 	int32_t V_0 = 0;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:927>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:931>
 		V_0 = 0;
 		goto IL_001e;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:929>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:933>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_root;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
 		L_2 = Transform_GetChild_mE686DF0C7AAC1F7AEF356967B1C04D8B8E240EAF(L_0, L_1, NULL);
 		V_1 = L_2;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:930>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:934>
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_3 = ___1_result;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = V_1;
 		NullCheck(L_3);
 		List_1_Add_m36829EC89855C8C23CEDA8C5F5B12B76ADFE2248_inline(L_3, L_4, List_1_Add_m36829EC89855C8C23CEDA8C5F5B12B76ADFE2248_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:931>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:935>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = V_1;
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_6 = ___1_result;
 		MobileMapTestTeleporter_CollectSpawnChildren_m624E46DEA88428E6372C583FE28A3C49BE32C284(L_5, L_6, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:927>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:931>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_001e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:927>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:931>
 		int32_t L_8 = V_0;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = ___0_root;
 		NullCheck(L_9);
@@ -8742,7 +8762,7 @@ IL_001e:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:933>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:937>
 		return;
 	}
 }
@@ -8758,7 +8778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 	int32_t V_0 = 0;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:937>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:941>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_root;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -8772,21 +8792,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:938>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:942>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___0_root;
 		return L_4;
 	}
 
 IL_0011:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:939>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:943>
 		V_0 = 0;
 		goto IL_0032;
 	}
 
 IL_0015:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:941>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:945>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = ___0_root;
 		int32_t L_6 = V_0;
 		NullCheck(L_5);
@@ -8796,7 +8816,7 @@ IL_0015:
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
 		L_9 = MobileMapTestTeleporter_FindDeep_mE2C374333C02ABB3E4CF83A84DDBE442CDD01BFE(L_7, L_8, NULL);
 		V_1 = L_9;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:942>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:946>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_11;
@@ -8807,21 +8827,21 @@ IL_0015:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:943>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:947>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = V_1;
 		return L_12;
 	}
 
 IL_002e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:939>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:943>
 		int32_t L_13 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 	}
 
 IL_0032:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:939>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:943>
 		int32_t L_14 = V_0;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = ___0_root;
 		NullCheck(L_15);
@@ -8833,7 +8853,7 @@ IL_0032:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:945>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:949>
 		return (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL;
 	}
 }
@@ -8849,8 +8869,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:950>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:951>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:954>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:955>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_point;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
 		L_1 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
@@ -8869,7 +8889,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:952>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:956>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = RaycastHit_get_point_m02B764612562AFE0F998CC7CFB2EEDE41BA47F39((&V_0), NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
@@ -8883,7 +8903,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 
 IL_0046:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:953>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:957>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___0_point;
 		return L_10;
 	}
@@ -8931,7 +8951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CTeleportNextU3Eb__3_0_m73384B
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:845>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:849>
 		((MobileMapTestTeleporter_t6F29DFDB04C3F6E3D9CEC419F31E53A832C3677D_StaticFields*)il2cpp_codegen_static_fields_for(MobileMapTestTeleporter_t6F29DFDB04C3F6E3D9CEC419F31E53A832C3677D_il2cpp_TypeInfo_var))->___sceneLoadInProgress = (bool)0;
 		return;
 	}
@@ -8948,15 +8968,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CTeleportNextU3Eb__3_0_m73384B
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_Configure_mE0E0F681003F66BAE18BAEFB7D0AE3368AB0DD47 (MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* __this, MobileJoystick_tDE048223C1BFDED3495BF43D55785604E942F03E* ___0_joystick, MobileCameraLook_tEA8B2A2EE5B537B5FFEA433F27C669FAB68D8E59* ___1_lookArea, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:977>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:981>
 		MobileJoystick_tDE048223C1BFDED3495BF43D55785604E942F03E* L_0 = ___0_joystick;
 		__this->___moveJoystick = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___moveJoystick), (void*)L_0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:978>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:982>
 		MobileCameraLook_tEA8B2A2EE5B537B5FFEA433F27C669FAB68D8E59* L_1 = ___1_lookArea;
 		__this->___cameraLook = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___cameraLook), (void*)L_1);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:979>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:983>
 		return;
 	}
 }
@@ -8964,7 +8984,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_Configure_mE0E0F681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_SetAttackHeld_mF6DE15E6783BB93D27B20AE8CB2CFBB0A368A98D (MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* __this, bool ___0_held, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:983>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:987>
 		bool L_0 = ___0_held;
 		if (!L_0)
 		{
@@ -8979,18 +8999,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_SetAttackHeld_mF6DE
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:985>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:989>
 		__this->___nextAttackPulse = (0.0f);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:986>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:990>
 		__this->___attackWasQueued = (bool)0;
 	}
 
 IL_001d:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:988>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:992>
 		bool L_2 = ___0_held;
 		__this->___attackHeld = L_2;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:989>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:993>
 		return;
 	}
 }
@@ -8998,12 +9018,12 @@ IL_001d:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_ActivateQuickSlot_m8C98B7ED421FB57D96CD823327C348F603A60A85 (MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:993>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:997>
 		int32_t L_0 = ___0_index;
 		int32_t L_1;
 		L_1 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_0, 0, 7, NULL);
 		__this->___pendingQuickSlot = L_1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:994>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:998>
 		return;
 	}
 }
@@ -9023,7 +9043,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_ActivateMenu_mB57FF
 	int32_t G_B8_0 = 0;
 	MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* G_B8_1 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:998>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1002>
 		bool L_0 = ___0_inventory;
 		if (L_0)
 		{
@@ -9050,13 +9070,13 @@ IL_000f:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:999>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1003>
 		return;
 	}
 
 IL_0017:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1000>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1004>
 		bool L_2 = ___0_inventory;
 		if (L_2)
 		{
@@ -9081,7 +9101,7 @@ IL_0021:
 	{
 		NullCheck(G_B8_1);
 		G_B8_1->___pendingMenuKey = G_B8_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1001>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1005>
 		return;
 	}
 }
@@ -9095,9 +9115,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_ToggleCameraView_m0
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1005>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1009>
 		MobileHUDInputBridge_ResolveGameplayCamera_m08CE57B91DE5091445036DA835052552E22123D9(__this, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1006>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1010>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_0 = __this->___gameplayCamera;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -9117,7 +9137,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_ToggleCameraView_m0
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1007>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1011>
 		MethodInfo_t* L_4 = __this->___cameraToggleViewMethod;
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_5 = __this->___gameplayCamera;
 		NullCheck(L_4);
@@ -9127,7 +9147,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_ToggleCameraView_m0
 
 IL_0035:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1008>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1012>
 		return;
 	}
 }
@@ -9142,9 +9162,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_AdjustCameraZoom_mC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1012>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1016>
 		MobileHUDInputBridge_ResolveGameplayCamera_m08CE57B91DE5091445036DA835052552E22123D9(__this, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1013>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1017>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_0 = __this->___gameplayCamera;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -9164,7 +9184,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_AdjustCameraZoom_mC
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1014>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1018>
 		MethodInfo_t* L_4 = __this->___cameraAdjustZoomMethod;
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_5 = __this->___gameplayCamera;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
@@ -9182,7 +9202,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_AdjustCameraZoom_mC
 
 IL_0043:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1015>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1019>
 		return;
 	}
 }
@@ -9202,11 +9222,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MobileHUDInputBridge_TryInvokeGameplayMe
 	MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* V_2 = NULL;
 	MethodInfo_t* V_3 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1019>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1023>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* L_0;
 		L_0 = Object_FindObjectsByType_TisMonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71_m400C680E89984F9117B680465E67424AD0164BD1(0, 0, Object_FindObjectsByType_TisMonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71_m400C680E89984F9117B680465E67424AD0164BD1_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1020>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1024>
 		V_0 = L_0;
 		V_1 = 0;
 		goto IL_005e;
@@ -9214,14 +9234,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MobileHUDInputBridge_TryInvokeGameplayMe
 
 IL_000c:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1020>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1024>
 		MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_2 = L_4;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1022>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1026>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_5 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -9247,9 +9267,9 @@ IL_000c:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1024>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1025>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1026>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1028>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1029>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1030>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_11 = V_2;
 		NullCheck(L_11);
 		Type_t* L_12;
@@ -9261,7 +9281,7 @@ IL_000c:
 		MethodInfo_t* L_15;
 		L_15 = Type_GetMethod_mF3AF3FA3834D7F99592A4CA715FFD2DE12291562(L_12, L_13, ((int32_t)52), (Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235*)NULL, L_14, (ParameterModifierU5BU5D_t685261AD991B1E6582A0E53243DEE3B745E13364*)NULL, NULL);
 		V_3 = L_15;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1027>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1031>
 		MethodInfo_t* L_16 = V_3;
 		bool L_17;
 		L_17 = MethodInfo_op_Equality_m1466AB76300C9F07856E706E7E914062175189D1(L_16, (MethodInfo_t*)NULL, NULL);
@@ -9271,13 +9291,13 @@ IL_000c:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1029>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1033>
 		MethodInfo_t* L_18 = V_3;
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_19 = V_2;
 		NullCheck(L_18);
 		RuntimeObject* L_20;
 		L_20 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826(L_18, L_19, (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)NULL, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1030>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1034>
 		return (bool)1;
 	}
 
@@ -9289,7 +9309,7 @@ IL_005a:
 
 IL_005e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1020>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1024>
 		int32_t L_22 = V_1;
 		MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* L_23 = V_0;
 		NullCheck(L_23);
@@ -9299,7 +9319,7 @@ IL_005e:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1032>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1036>
 		return (bool)0;
 	}
 }
@@ -9320,7 +9340,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_OnEnable_m7CE569380
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1037>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1041>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
@@ -9352,28 +9372,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_OnEnable_m7CE569380
 
 IL_0021:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1038>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1042>
 		return;
 	}
 
 IL_0022:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1039>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1043>
 		((MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_StaticFields*)il2cpp_codegen_static_fields_for(MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_il2cpp_TypeInfo_var))->___activeBridge = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&((MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_StaticFields*)il2cpp_codegen_static_fields_for(MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_il2cpp_TypeInfo_var))->___activeBridge), (void*)__this);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1040>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1044>
 		il2cpp_codegen_runtime_class_init_inline(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var);
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_5;
 		L_5 = InputSystem_AddDevice_TisKeyboard_t015BD1A6508137D20B4395295F6E002773FAAF43_mFDAE3610EA3A0ED74336C1090BE67CA5E82AF61B(_stringLiteralDC2E5D5613EA4093C3B4980F3D8C89C6CF1E1139, InputSystem_AddDevice_TisKeyboard_t015BD1A6508137D20B4395295F6E002773FAAF43_mFDAE3610EA3A0ED74336C1090BE67CA5E82AF61B_RuntimeMethod_var);
 		__this->___mobileKeyboard = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mobileKeyboard), (void*)L_5);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1041>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1045>
 		__this->___restSent = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1042>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1046>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_6, __this, (intptr_t)((void*)MobileHUDInputBridge_QueueInputState_mBB905FDF64D5F819784276E9BC1DC33F2B12EA88_RuntimeMethod_var), NULL);
 		InputSystem_add_onBeforeUpdate_m022480417EA69F0488F81F112B2D9BED5D65AC5C(L_6, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1043>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1047>
 		return;
 	}
 }
@@ -9391,12 +9411,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_OnDisable_mCDD4DE17
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1047>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1051>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_0, __this, (intptr_t)((void*)MobileHUDInputBridge_QueueInputState_mBB905FDF64D5F819784276E9BC1DC33F2B12EA88_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var);
 		InputSystem_remove_onBeforeUpdate_m4BD541DC1AB9FC6C87FB71B35A39CC75223E530C(L_0, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1048>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1052>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_1 = __this->___mobileKeyboard;
 		if (!L_1)
 		{
@@ -9414,7 +9434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_OnDisable_mCDD4DE17
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1049>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1053>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_4 = __this->___mobileKeyboard;
 		il2cpp_codegen_runtime_class_init_inline(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var);
 		InputSystem_RemoveDevice_mBA895DEE9FCFC53AC9040DE72860D95ABFB5E858(L_4, NULL);
@@ -9422,16 +9442,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_OnDisable_mCDD4DE17
 
 IL_0031:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1050>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1054>
 		__this->___mobileKeyboard = (Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mobileKeyboard), (void*)(Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43*)NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1051>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1055>
 		__this->___attackHeld = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1052>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1056>
 		__this->___pendingQuickSlot = (-1);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1053>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1057>
 		__this->___pendingMenuKey = 0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1054>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1058>
 		MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* L_5 = ((MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_StaticFields*)il2cpp_codegen_static_fields_for(MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_il2cpp_TypeInfo_var))->___activeBridge;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -9442,14 +9462,14 @@ IL_0031:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1055>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1059>
 		((MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_StaticFields*)il2cpp_codegen_static_fields_for(MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_il2cpp_TypeInfo_var))->___activeBridge = (MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_StaticFields*)il2cpp_codegen_static_fields_for(MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714_il2cpp_TypeInfo_var))->___activeBridge), (void*)(MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714*)NULL);
 	}
 
 IL_0060:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1056>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1060>
 		return;
 	}
 }
@@ -9475,7 +9495,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_QueueInputState_mBB
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B6_0;
 	memset((&G_B6_0), 0, sizeof(G_B6_0));
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1060>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1064>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_0 = __this->___mobileKeyboard;
 		if (!L_0)
 		{
@@ -9495,17 +9515,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_QueueInputState_mBB
 
 IL_0015:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1061>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1065>
 		return;
 	}
 
 IL_0016:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1064>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1068>
 		il2cpp_codegen_initobj((&V_1), sizeof(KeyboardState_t0329332A3CC9A0DC406D9E4C59E2C3F1CCCAD28E));
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1064>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1068>
 		(&V_0)->___any = (bool)0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1066>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1070>
 		MobileJoystick_tDE048223C1BFDED3495BF43D55785604E942F03E* L_3 = __this->___moveJoystick;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_4;
@@ -9534,7 +9554,7 @@ IL_003b:
 IL_0046:
 	{
 		V_2 = G_B6_0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1068>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1072>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_2;
 		float L_9 = L_8.___y;
 		if ((!(((float)L_9) > ((float)(0.119999997f)))))
@@ -9543,13 +9563,13 @@ IL_0046:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1068>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1072>
 		MobileHUDInputBridge_U3CQueueInputStateU3Eg__HoldU7C22_0_mF360FF32FB36FF83765BC631610844923A523283((&V_1), ((int32_t)37), (&V_0), NULL);
 	}
 
 IL_005f:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1069>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1073>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10 = V_2;
 		float L_11 = L_10.___y;
 		if ((!(((float)L_11) < ((float)(-0.119999997f)))))
@@ -9558,13 +9578,13 @@ IL_005f:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1069>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1073>
 		MobileHUDInputBridge_U3CQueueInputStateU3Eg__HoldU7C22_0_mF360FF32FB36FF83765BC631610844923A523283((&V_1), ((int32_t)33), (&V_0), NULL);
 	}
 
 IL_0077:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1070>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1074>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12 = V_2;
 		float L_13 = L_12.___x;
 		if ((!(((float)L_13) > ((float)(0.119999997f)))))
@@ -9573,13 +9593,13 @@ IL_0077:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1070>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1074>
 		MobileHUDInputBridge_U3CQueueInputStateU3Eg__HoldU7C22_0_mF360FF32FB36FF83765BC631610844923A523283((&V_1), ((int32_t)18), (&V_0), NULL);
 	}
 
 IL_008f:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1071>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1075>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14 = V_2;
 		float L_15 = L_14.___x;
 		if ((!(((float)L_15) < ((float)(-0.119999997f)))))
@@ -9588,13 +9608,13 @@ IL_008f:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1071>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1075>
 		MobileHUDInputBridge_U3CQueueInputStateU3Eg__HoldU7C22_0_mF360FF32FB36FF83765BC631610844923A523283((&V_1), ((int32_t)15), (&V_0), NULL);
 	}
 
 IL_00a7:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1072>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1076>
 		float L_16;
 		L_16 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&V_2), NULL);
 		if ((!(((float)L_16) > ((float)(0.519999981f)))))
@@ -9603,21 +9623,21 @@ IL_00a7:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1072>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1076>
 		MobileHUDInputBridge_U3CQueueInputStateU3Eg__HoldU7C22_0_mF360FF32FB36FF83765BC631610844923A523283((&V_1), ((int32_t)51), (&V_0), NULL);
 	}
 
 IL_00c0:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1074>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1078>
 		int32_t L_17 = __this->___pendingQuickSlot;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1075>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1079>
 		__this->___pendingQuickSlot = (-1);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1076>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1080>
 		int32_t L_18;
 		L_18 = MobileHUDInputBridge_QuickSlotKey_mA5B9F9A0466488FBE8E463A7DF88ABBE9DEA0B52(L_17, NULL);
 		V_3 = L_18;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1077>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1081>
 		int32_t L_19 = V_3;
 		if (!L_19)
 		{
@@ -9625,19 +9645,19 @@ IL_00c0:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1078>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1082>
 		int32_t L_20 = V_3;
 		MobileHUDInputBridge_U3CQueueInputStateU3Eg__HoldU7C22_0_mF360FF32FB36FF83765BC631610844923A523283((&V_1), L_20, (&V_0), NULL);
 	}
 
 IL_00e0:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1080>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1084>
 		int32_t L_21 = __this->___pendingMenuKey;
 		V_4 = L_21;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1081>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1085>
 		__this->___pendingMenuKey = 0;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1082>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1086>
 		int32_t L_22 = V_4;
 		if (!L_22)
 		{
@@ -9645,14 +9665,14 @@ IL_00e0:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1083>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1087>
 		int32_t L_23 = V_4;
 		MobileHUDInputBridge_U3CQueueInputStateU3Eg__HoldU7C22_0_mF360FF32FB36FF83765BC631610844923A523283((&V_1), L_23, (&V_0), NULL);
 	}
 
 IL_00fe:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1087>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1091>
 		bool L_24 = __this->___attackHeld;
 		if (!L_24)
 		{
@@ -9660,16 +9680,16 @@ IL_00fe:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1087>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1091>
 		MobileHUDInputBridge_U3CQueueInputStateU3Eg__HoldU7C22_0_mF360FF32FB36FF83765BC631610844923A523283((&V_1), 1, (&V_0), NULL);
 	}
 
 IL_0110:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1088>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1092>
 		bool L_25 = __this->___attackHeld;
 		__this->___attackWasQueued = L_25;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1090>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1094>
 		U3CU3Ec__DisplayClass22_0_t845CF379F094ADBB8E94D4A6C12A18B942D29520 L_26 = V_0;
 		bool L_27 = L_26.___any;
 		if (L_27)
@@ -9685,22 +9705,22 @@ IL_0110:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1090>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1094>
 		return;
 	}
 
 IL_012d:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1091>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1095>
 		U3CU3Ec__DisplayClass22_0_t845CF379F094ADBB8E94D4A6C12A18B942D29520 L_29 = V_0;
 		bool L_30 = L_29.___any;
 		__this->___restSent = (bool)((((int32_t)L_30) == ((int32_t)0))? 1 : 0);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1092>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1096>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_31 = __this->___mobileKeyboard;
 		KeyboardState_t0329332A3CC9A0DC406D9E4C59E2C3F1CCCAD28E L_32 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var);
 		InputSystem_QueueStateEvent_TisKeyboardState_t0329332A3CC9A0DC406D9E4C59E2C3F1CCCAD28E_m6066E96D2EE31E5BD0FAE717956AE54386FC7425(L_31, L_32, (-1.0), InputSystem_QueueStateEvent_TisKeyboardState_t0329332A3CC9A0DC406D9E4C59E2C3F1CCCAD28E_m6066E96D2EE31E5BD0FAE717956AE54386FC7425_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1093>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1097>
 		return;
 	}
 }
@@ -9718,7 +9738,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_LateUpdate_m4966D17
 	memset((&V_0), 0, sizeof(V_0));
 	Metin2GameplayCamera_tF8C4CCA5CF5681119B31D6F2892CA85514170B82* V_1 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1097>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1101>
 		MobileCameraLook_tEA8B2A2EE5B537B5FFEA433F27C669FAB68D8E59* L_0 = __this->___cameraLook;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -9729,19 +9749,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_LateUpdate_m4966D17
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1097>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1101>
 		return;
 	}
 
 IL_000f:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1098>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1102>
 		MobileCameraLook_tEA8B2A2EE5B537B5FFEA433F27C669FAB68D8E59* L_2 = __this->___cameraLook;
 		NullCheck(L_2);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
 		L_3 = MobileCameraLook_ConsumeLookDelta_m2A03296E1528DB4656059CE3704BCE76EA8D5AC7(L_2, NULL);
 		V_0 = L_3;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1099>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1103>
 		float L_4;
 		L_4 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&V_0), NULL);
 		if ((!(((float)L_4) < ((float)(9.99999975E-05f)))))
@@ -9750,18 +9770,18 @@ IL_000f:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1099>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1103>
 		return;
 	}
 
 IL_002a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1100>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1104>
 		MobileHUDInputBridge_ResolveGameplayCamera_m08CE57B91DE5091445036DA835052552E22123D9(__this, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1101>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1105>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_5 = __this->___gameplayCamera;
 		V_1 = ((Metin2GameplayCamera_tF8C4CCA5CF5681119B31D6F2892CA85514170B82*)IsInstSealed((RuntimeObject*)L_5, Metin2GameplayCamera_tF8C4CCA5CF5681119B31D6F2892CA85514170B82_il2cpp_TypeInfo_var));
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1102>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1106>
 		Metin2GameplayCamera_tF8C4CCA5CF5681119B31D6F2892CA85514170B82* L_6 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_7;
@@ -9772,7 +9792,7 @@ IL_002a:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1102>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1106>
 		Metin2GameplayCamera_tF8C4CCA5CF5681119B31D6F2892CA85514170B82* L_8 = V_1;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_0;
 		NullCheck(L_8);
@@ -9781,7 +9801,7 @@ IL_002a:
 
 IL_004c:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1103>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1107>
 		return;
 	}
 }
@@ -9804,7 +9824,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_ResolveGameplayCame
 	MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* V_2 = NULL;
 	Type_t* V_3 = NULL;
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1107>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1111>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_0 = __this->___gameplayCamera;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -9815,17 +9835,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_ResolveGameplayCame
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1108>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1112>
 		return;
 	}
 
 IL_000f:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1109>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1113>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* L_2;
 		L_2 = Object_FindObjectsByType_TisMonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71_m400C680E89984F9117B680465E67424AD0164BD1(0, 0, Object_FindObjectsByType_TisMonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71_m400C680E89984F9117B680465E67424AD0164BD1_RuntimeMethod_var);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1110>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1114>
 		V_0 = L_2;
 		V_1 = 0;
 		goto IL_0094;
@@ -9833,14 +9853,14 @@ IL_000f:
 
 IL_001b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1110>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1114>
 		MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_2 = L_6;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1112>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1116>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_7 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_8;
@@ -9866,17 +9886,17 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1114>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1118>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_13 = V_2;
 		__this->___gameplayCamera = L_13;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___gameplayCamera), (void*)L_13);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1115>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1119>
 		MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_14 = V_2;
 		NullCheck(L_14);
 		Type_t* L_15;
 		L_15 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(L_14, NULL);
 		V_3 = L_15;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1117>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1121>
 		Type_t* L_16 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_17 = ((Type_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.systemtype_class))->___EmptyTypes;
@@ -9885,8 +9905,8 @@ IL_001b:
 		L_18 = Type_GetMethod_mF3AF3FA3834D7F99592A4CA715FFD2DE12291562(L_16, _stringLiteral0663AD93411A4E576C984D504BFE4ED91B5F7A18, ((int32_t)52), (Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235*)NULL, L_17, (ParameterModifierU5BU5D_t685261AD991B1E6582A0E53243DEE3B745E13364*)NULL, NULL);
 		__this->___cameraToggleViewMethod = L_18;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___cameraToggleViewMethod), (void*)L_18);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1118>
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1119>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1122>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1123>
 		Type_t* L_19 = V_3;
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_20 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)1);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_21 = L_20;
@@ -9901,7 +9921,7 @@ IL_001b:
 		L_24 = Type_GetMethod_mF3AF3FA3834D7F99592A4CA715FFD2DE12291562(L_19, _stringLiteral16EEAD84289BDB4944F9DABB061C79E84F3EB9DB, ((int32_t)52), (Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235*)NULL, L_21, (ParameterModifierU5BU5D_t685261AD991B1E6582A0E53243DEE3B745E13364*)NULL, NULL);
 		__this->___cameraAdjustZoomMethod = L_24;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___cameraAdjustZoomMethod), (void*)L_24);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1120>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1124>
 		return;
 	}
 
@@ -9913,7 +9933,7 @@ IL_0090:
 
 IL_0094:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1110>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1114>
 		int32_t L_26 = V_1;
 		MonoBehaviourU5BU5D_tEB91860B3CEE2D63A7833A2842EB9CE4547DDBD7* L_27 = V_0;
 		NullCheck(L_27);
@@ -9923,7 +9943,7 @@ IL_0094:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1122>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1126>
 		return;
 	}
 }
@@ -9974,55 +9994,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MobileHUDInputBridge_QuickSlotKey_mA5
 
 IL_0028:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1128>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1132>
 		return (int32_t)(((int32_t)41));
 	}
 
 IL_002b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1129>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1133>
 		return (int32_t)(((int32_t)42));
 	}
 
 IL_002e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1130>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1134>
 		return (int32_t)(((int32_t)43));
 	}
 
 IL_0031:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1131>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1135>
 		return (int32_t)(((int32_t)44));
 	}
 
 IL_0034:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1132>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1136>
 		return (int32_t)(((int32_t)94));
 	}
 
 IL_0037:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1133>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1137>
 		return (int32_t)(((int32_t)95));
 	}
 
 IL_003a:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1134>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1138>
 		return (int32_t)(((int32_t)96));
 	}
 
 IL_003d:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1135>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1139>
 		return (int32_t)(((int32_t)97));
 	}
 
 IL_0040:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1136>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1140>
 		return (int32_t)(0);
 	}
 }
@@ -10030,7 +10050,7 @@ IL_0040:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge__ctor_m5CAA9B9D201A9812B60E4FCD795BAAD1D9987139 (MobileHUDInputBridge_t56D8A46BB6723977801B69173775E5DDB4E25714* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:966>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:970>
 		__this->___pendingQuickSlot = (-1);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -10040,14 +10060,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge__ctor_m5CAA9B9D201A
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHUDInputBridge_U3CQueueInputStateU3Eg__HoldU7C22_0_mF360FF32FB36FF83765BC631610844923A523283 (KeyboardState_t0329332A3CC9A0DC406D9E4C59E2C3F1CCCAD28E* ___0_state, int32_t ___1_key, U3CU3Ec__DisplayClass22_0_t845CF379F094ADBB8E94D4A6C12A18B942D29520* ___2_p, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1065>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1069>
 		KeyboardState_t0329332A3CC9A0DC406D9E4C59E2C3F1CCCAD28E* L_0 = ___0_state;
 		int32_t L_1 = ___1_key;
 		KeyboardState_Set_m0F5B5B6EC7F702F695F0F03B71E19EF450EC3D9C(L_0, L_1, (bool)1, NULL);
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1065>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1069>
 		U3CU3Ec__DisplayClass22_0_t845CF379F094ADBB8E94D4A6C12A18B942D29520* L_2 = ___2_p;
 		L_2->___any = (bool)1;
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1065>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1069>
 		return;
 	}
 }
@@ -10077,7 +10097,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHudRecoveryWatcher_Update_mC34764A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1146>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1150>
 		float L_0;
 		L_0 = Time_get_unscaledTime_mAF4040B858903E1325D1C65B8BF1AC61460B2503(NULL);
 		float L_1 = __this->___nextCheck;
@@ -10087,17 +10107,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobileHudRecoveryWatcher_Update_mC34764A
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1146>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1150>
 		return;
 	}
 
 IL_000e:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1147>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1151>
 		float L_2;
 		L_2 = Time_get_unscaledTime_mAF4040B858903E1325D1C65B8BF1AC61460B2503(NULL);
 		__this->___nextCheck = ((float)il2cpp_codegen_add(L_2, (1.0f)));
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1148>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1152>
 		il2cpp_codegen_runtime_class_init_inline(MobileHUDOnly_tE35CA10D8C7D392D92DFF79B0D1725F6194D4339_il2cpp_TypeInfo_var);
 		bool L_3;
 		L_3 = MobileHUDOnly_get_IsAnyActive_m9170975A1D5E470A1F27B612B36E6DB479C421E0(NULL);
@@ -10107,14 +10127,14 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1148>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1152>
 		il2cpp_codegen_runtime_class_init_inline(MobileHUDOnly_tE35CA10D8C7D392D92DFF79B0D1725F6194D4339_il2cpp_TypeInfo_var);
 		MobileHUDOnly_RecoverMobileHud_mF4219CC20586A571AEBD3A151C5F8CE2D0CEDFA6(NULL);
 	}
 
 IL_002b:
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1149>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Map/Assets/Scripts/UI/MobileHUDOnly.cs:1153>
 		return;
 	}
 }
@@ -28764,7 +28784,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MobRuntimeData__ctor_mD54905B290D97F3FE9
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 48439
+// Method Definition Index: 48753
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline (int32_t ___0_value, int32_t ___1_min, int32_t ___2_max, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -28815,7 +28835,7 @@ IL_001d:
 		return L_9;
 	}
 }
-// Method Definition Index: 83612
+// Method Definition Index: 83928
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* RawImage_get_texture_m84CCFDF78F6886F73EBE5A7C78D6E9C3CA903813_inline (RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28824,7 +28844,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture_t791CBB51219779964E0E8A2E
 		return L_0;
 	}
 }
-// Method Definition Index: 83614
+// Method Definition Index: 83930
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D RawImage_get_uvRect_m83D2C4632C6AE437D1DC775904AC2FA8CB83D823_inline (RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28833,7 +28853,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8
 		return L_0;
 	}
 }
-// Method Definition Index: 46686
+// Method Definition Index: 46974
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_x, float ___1_y, float ___2_width, float ___3_height, const RuntimeMethod* method) 
 {
 	{
@@ -28848,7 +28868,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BE
 		return;
 	}
 }
-// Method Definition Index: 84330
+// Method Definition Index: 84646
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline (PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28857,7 +28877,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 84332
+// Method Definition Index: 84648
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerEventData_get_delta_m7DC87C01EAE1D10282C37842ED215FDBFE2C1C5B_inline (PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28866,7 +28886,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 48425
+// Method Definition Index: 48739
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -28903,7 +28923,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 48347
+// Method Definition Index: 48661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -28929,7 +28949,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 48333
+// Method Definition Index: 48647
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28942,7 +28962,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m4
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
 	}
 }
-// Method Definition Index: 48342
+// Method Definition Index: 48656
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28956,7 +28976,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 48349
+// Method Definition Index: 48663
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -28979,7 +28999,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 48346
+// Method Definition Index: 48660
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -29005,7 +29025,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 48343
+// Method Definition Index: 48657
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29019,7 +29039,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 48498
+// Method Definition Index: 48812
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29042,7 +29062,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 48480
+// Method Definition Index: 48794
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29053,7 +29073,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3))));
 	}
 }
-// Method Definition Index: 48185
+// Method Definition Index: 48499
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) 
 {
 	{
@@ -29063,7 +29083,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 48194
+// Method Definition Index: 48508
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
 {
 	{
@@ -29073,7 +29093,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 48465
+// Method Definition Index: 48779
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -29084,7 +29104,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 48162
+// Method Definition Index: 48476
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, const RuntimeMethod* method) 
 {
 	{
@@ -29098,7 +29118,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_mCD6889CDE39F187
 		return;
 	}
 }
-// Method Definition Index: 48481
+// Method Definition Index: 48795
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29138,7 +29158,7 @@ IL_002e:
 		return L_13;
 	}
 }
-// Method Definition Index: 48187
+// Method Definition Index: 48501
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_clear_m02E023A7D396B973288B3915F6F24FBF7E0DC81D_inline (const RuntimeMethod* method) 
 {
 	{
@@ -29148,7 +29168,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 48423
+// Method Definition Index: 48737
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -29185,7 +29205,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 48420
+// Method Definition Index: 48734
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -29222,7 +29242,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 82732
+// Method Definition Index: 83048
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline (Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29231,7 +29251,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1
 		return L_0;
 	}
 }
-// Method Definition Index: 83796
+// Method Definition Index: 84112
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* Selectable_get_targetGraphic_m659A2940226EC644AAFC2D5CCC326ABEE6384388_inline (Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29240,7 +29260,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Graphic_tCBFCA4585A19E2B75465AECF
 		return L_0;
 	}
 }
-// Method Definition Index: 48500
+// Method Definition Index: 48814
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29254,7 +29274,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 48161
+// Method Definition Index: 48475
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -29269,7 +29289,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 48384
+// Method Definition Index: 48698
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -29287,7 +29307,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_3;
 	}
 }
-// Method Definition Index: 46708
+// Method Definition Index: 46996
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29295,7 +29315,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMin_mE89C40702926
 		return L_0;
 	}
 }
-// Method Definition Index: 46714
+// Method Definition Index: 47002
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29304,7 +29324,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMax_mBC37BEE1CD63
 		return ((float)il2cpp_codegen_add(L_0, L_1));
 	}
 }
-// Method Definition Index: 48309
+// Method Definition Index: 48623
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
@@ -29317,7 +29337,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999E
 		return;
 	}
 }
-// Method Definition Index: 46712
+// Method Definition Index: 47000
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29326,7 +29346,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMax_m2339C7D2FCDA
 		return ((float)il2cpp_codegen_add(L_0, L_1));
 	}
 }
-// Method Definition Index: 48441
+// Method Definition Index: 48755
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -29347,7 +29367,7 @@ IL_0010:
 		return L_5;
 	}
 }
-// Method Definition Index: 46710
+// Method Definition Index: 46998
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29355,7 +29375,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMin_mB19848FB25DE
 		return L_0;
 	}
 }
-// Method Definition Index: 48487
+// Method Definition Index: 48801
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -29376,7 +29396,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 46700
+// Method Definition Index: 46988
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Rect_get_max_m60149158D9A01113214BB417AA48CEF774899167_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29400,7 +29420,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_2;
 	}
 }
-// Method Definition Index: 46702
+// Method Definition Index: 46990
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29408,7 +29428,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D6755137
 		return L_0;
 	}
 }
-// Method Definition Index: 46704
+// Method Definition Index: 46992
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29416,7 +29436,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C72
 		return L_0;
 	}
 }
-// Method Definition Index: 48484
+// Method Definition Index: 48798
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_Min_m2D222BC18ACD4F965981EC93451DDD1D7ADFDDA0_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_rhs, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -29441,7 +29461,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_10;
 	}
 }
-// Method Definition Index: 48497
+// Method Definition Index: 48811
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -29459,7 +29479,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_4;
 	}
 }
-// Method Definition Index: 48486
+// Method Definition Index: 48800
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -29480,7 +29500,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 7160
+// Method Definition Index: 7394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Metin2PlayerState_t0B2F15E774404A19F5E492FDFD88C0A92AA2A63E* Metin2PlayerState_get_Local_mCBE41F3CC4D8B3DC11016EC72B1EA8C212859074_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29495,7 +29515,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Metin2PlayerState_t0B2F15E774404A
 		return L_0;
 	}
 }
-// Method Definition Index: 2770
+// Method Definition Index: 2884
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2GameplaySession_get_Level_mAB1DE7AD160346994B70FD709F5093E5A696E608_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29505,12 +29525,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2GameplaySession_get
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Runtime/Metin2GameplaySession.cs:14>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Runtime/Metin2GameplaySession.cs:15>
 		int32_t L_0 = ((Metin2GameplaySession_tFE14B03025CF67A74D6DC41F1F66DF3FF5E4B348_StaticFields*)il2cpp_codegen_static_fields_for(Metin2GameplaySession_tFE14B03025CF67A74D6DC41F1F66DF3FF5E4B348_il2cpp_TypeInfo_var))->___U3CLevelU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 2777
+// Method Definition Index: 2891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2GameplaySession_get_Vitality_mD84EB0D44511BD01319F6C85AF8260C233723582_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29520,12 +29540,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2GameplaySession_get
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Runtime/Metin2GameplaySession.cs:18>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Runtime/Metin2GameplaySession.cs:19>
 		int32_t L_0 = ((Metin2GameplaySession_tFE14B03025CF67A74D6DC41F1F66DF3FF5E4B348_StaticFields*)il2cpp_codegen_static_fields_for(Metin2GameplaySession_tFE14B03025CF67A74D6DC41F1F66DF3FF5E4B348_il2cpp_TypeInfo_var))->___U3CVitalityU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 2779
+// Method Definition Index: 2893
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2GameplaySession_get_Intelligence_mAF64DB7F984661165855D754E85770567367FCC6_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29535,12 +29555,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2GameplaySession_get
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Runtime/Metin2GameplaySession.cs:19>
+		//<source_info:D:/Metin4/Metin3 Test/Assets/Metin2/Runtime/Metin2GameplaySession.cs:20>
 		int32_t L_0 = ((Metin2GameplaySession_tFE14B03025CF67A74D6DC41F1F66DF3FF5E4B348_StaticFields*)il2cpp_codegen_static_fields_for(Metin2GameplaySession_tFE14B03025CF67A74D6DC41F1F66DF3FF5E4B348_il2cpp_TypeInfo_var))->___U3CIntelligenceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 7181
+// Method Definition Index: 7415
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_MaxHp_m9FB9E2589E22DFC8A034F0012DEFCCE6C1BD4217_inline (Metin2PlayerState_t0B2F15E774404A19F5E492FDFD88C0A92AA2A63E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29549,7 +29569,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_Max
 		return L_0;
 	}
 }
-// Method Definition Index: 7183
+// Method Definition Index: 7417
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_MaxSp_m7609A97EE12DCEDBBDB50823C47755D0B10431F5_inline (Metin2PlayerState_t0B2F15E774404A19F5E492FDFD88C0A92AA2A63E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29558,7 +29578,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_Max
 		return L_0;
 	}
 }
-// Method Definition Index: 7180
+// Method Definition Index: 7414
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_CurrentHp_m1C4C58A2B9313AF95C4626B896B1EA3947772E4E_inline (Metin2PlayerState_t0B2F15E774404A19F5E492FDFD88C0A92AA2A63E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29567,7 +29587,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 7182
+// Method Definition Index: 7416
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_CurrentSp_m8C82FA59B7E79B1753D0C19300AE8DBE6CB314FD_inline (Metin2PlayerState_t0B2F15E774404A19F5E492FDFD88C0A92AA2A63E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29576,7 +29596,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 7185
+// Method Definition Index: 7419
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_MaxStamina_m1476818344C8B6FB8D83462EDF84B37D10BD85C0_inline (Metin2PlayerState_t0B2F15E774404A19F5E492FDFD88C0A92AA2A63E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29585,7 +29605,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_Max
 		return L_0;
 	}
 }
-// Method Definition Index: 7184
+// Method Definition Index: 7418
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_CurrentStamina_m7D90CECDFD686ACAF026B3FD3ECFBFFF6EEBAD22_inline (Metin2PlayerState_t0B2F15E774404A19F5E492FDFD88C0A92AA2A63E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29594,7 +29614,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Metin2PlayerState_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 48434
+// Method Definition Index: 48748
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_CeilToInt_mF2BF9F4261B3431DC20E10A46CFEEED103C48963_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29619,7 +29639,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 48510
+// Method Definition Index: 48824
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -29630,7 +29650,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2Int__ctor_mC20D131213
 		return;
 	}
 }
-// Method Definition Index: 48521
+// Method Definition Index: 48835
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2Int_op_Inequality_m6E8FEFBBDB0583853DEF06871C804F7A683682CD_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_lhs, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -29641,7 +29661,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2Int_op_Inequality_m6E
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 48506
+// Method Definition Index: 48820
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29649,7 +29669,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_x_mA2CACB1
 		return L_0;
 	}
 }
-// Method Definition Index: 48508
+// Method Definition Index: 48822
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29657,7 +29677,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m4845416
 		return L_0;
 	}
 }
-// Method Definition Index: 7179
+// Method Definition Index: 7413
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t Metin2PlayerState_get_NextExperience_m7E59CB23E37A98DCE52D3643ACC9AB4C60DC8333_inline (Metin2PlayerState_t0B2F15E774404A19F5E492FDFD88C0A92AA2A63E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29666,7 +29686,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t Metin2PlayerState_get_Nex
 		return L_0;
 	}
 }
-// Method Definition Index: 7178
+// Method Definition Index: 7412
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t Metin2PlayerState_get_Experience_m70B555BFCFDE1F1E7C32841498F3D4A3329DE560_inline (Metin2PlayerState_t0B2F15E774404A19F5E492FDFD88C0A92AA2A63E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29675,7 +29695,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t Metin2PlayerState_get_Exp
 		return L_0;
 	}
 }
-// Method Definition Index: 48440
+// Method Definition Index: 48754
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -29723,7 +29743,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 48316
+// Method Definition Index: 48630
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_Equals_mEDEAF86793D229455BBF9BA5B30DDF438D6CABC1_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_other, const RuntimeMethod* method) 
 {
 	int32_t G_B4_0 = 0;
@@ -29763,7 +29783,7 @@ IL_002d:
 		return (bool)G_B4_0;
 	}
 }
-// Method Definition Index: 46691
+// Method Definition Index: 46979
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29771,7 +29791,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_x_mB267B718E0D067F
 		return L_0;
 	}
 }
-// Method Definition Index: 46693
+// Method Definition Index: 46981
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29779,7 +29799,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_y_mC733E8D49F3CE21
 		return L_0;
 	}
 }
-// Method Definition Index: 48436
+// Method Definition Index: 48750
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29804,7 +29824,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 63379
+// Method Definition Index: 63695
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniversalAdditionalCameraData_set_renderShadows_m435F35FAAF4700DC51E6A806D2BEF8A01A3A010B_inline (UniversalAdditionalCameraData_t57B5D0F93C2D506E618E23187302C0FADE813B93* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -29814,7 +29834,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniversalAdditionalCameraDat
 		return;
 	}
 }
-// Method Definition Index: 63406
+// Method Definition Index: 63722
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniversalAdditionalCameraData_set_renderPostProcessing_mDECCE7AC172D0C20AC42E6393A24D4841AA4E0F6_inline (UniversalAdditionalCameraData_t57B5D0F93C2D506E618E23187302C0FADE813B93* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -29824,7 +29844,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniversalAdditionalCameraDat
 		return;
 	}
 }
-// Method Definition Index: 48499
+// Method Definition Index: 48813
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29838,7 +29858,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 42617
+// Method Definition Index: 42905
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* Touchscreen_get_current_m6D9CD2446B30224D18E695DF0ECC3A00E4F7B708_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29854,7 +29874,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Touchscreen_t5A3B494C10A53A822AED
 		return L_0;
 	}
 }
-// Method Definition Index: 42613
+// Method Definition Index: 42901
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadOnlyArray_1_t1AB67C13630F5ECC78559C8BCEFFC00C4457333E Touchscreen_get_touches_mEFA7C5B2A80963C7947BCBDBE6258F5083B1CE66_inline (Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29863,7 +29883,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadOnlyArray_1_t1AB67C13630F5ECC
 		return L_0;
 	}
 }
-// Method Definition Index: 45107
+// Method Definition Index: 45395
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TouchPressControl_tD5BD68D9FDEAC889591DD7A499864893A43C7CEB* TouchControl_get_press_mFE6656905CFF085E99AE78F24FF71C0CA5DC5E81_inline (TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29872,7 +29892,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TouchPressControl_tD5BD68D9FDEAC8
 		return L_0;
 	}
 }
-// Method Definition Index: 45111
+// Method Definition Index: 45399
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IntegerControl_tA24544EFF42204852F638FF5147F754962C997AB* TouchControl_get_touchId_m9ACEFE6CD131049B309B85D2F15E58732B4D1036_inline (TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29881,7 +29901,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IntegerControl_tA24544EFF42204852
 		return L_0;
 	}
 }
-// Method Definition Index: 41903
+// Method Definition Index: 42191
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* Mouse_get_current_m410C1F9ABC5AA77353574E8815F7E63289707986_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29896,7 +29916,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Mouse_t9A9CC4636FA9CDBAD7FB7A02DB
 		return L_0;
 	}
 }
-// Method Definition Index: 41891
+// Method Definition Index: 42179
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* Mouse_get_leftButton_m1015BCBE6BE30B1D1D2702736A4E64120F6B5DFB_inline (Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29905,7 +29925,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonControl_t85949109B98AAF5B7A
 		return L_0;
 	}
 }
-// Method Definition Index: 43386
+// Method Definition Index: 43674
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ExtendedPointerEventData_get_touchId_m4075E3BA77BCDF85F9B0D2B1027422179C9BB9F2_inline (ExtendedPointerEventData_t164B462A9B123B2EE69B7DEC4F33F6AA3DE7937F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29914,7 +29934,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ExtendedPointerEventData_
 		return L_0;
 	}
 }
-// Method Definition Index: 84328
+// Method Definition Index: 84644
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PointerEventData_get_pointerId_m81DDB468147FE75C1474C9C6C35753BB53A21275_inline (PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29923,7 +29943,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PointerEventData_get_poin
 		return L_0;
 	}
 }
-// Method Definition Index: 46706
+// Method Definition Index: 46994
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Rect_get_size_mFB990FFC0FE0152179C8C74A59E4AC258CB44267_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -29938,7 +29958,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_2;
 	}
 }
-// Method Definition Index: 48491
+// Method Definition Index: 48805
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -29957,7 +29977,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_6;
 	}
 }
-// Method Definition Index: 48479
+// Method Definition Index: 48793
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29977,7 +29997,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59
 		return ((float)L_4);
 	}
 }
-// Method Definition Index: 48470
+// Method Definition Index: 48784
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2_Normalize_m56DABCAB5967DF37A6B96710477D3660D800C652_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30015,7 +30035,7 @@ IL_004c:
 		return;
 	}
 }
-// Method Definition Index: 48471
+// Method Definition Index: 48785
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30024,7 +30044,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 48451
+// Method Definition Index: 48765
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_InverseLerp_mBD7EC6A7173CE082226077E1557D5BC2D2AE0D9D_inline (float ___0_a, float ___1_b, float ___2_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -30072,7 +30092,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MobileJoystick_set_Direction
 		return;
 	}
 }
-// Method Definition Index: 41895
+// Method Definition Index: 42183
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* Mouse_get_rightButton_mFA0FD700624C0DE1B858F9516426414767F09D98_inline (Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30081,7 +30101,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonControl_t85949109B98AAF5B7A
 		return L_0;
 	}
 }
-// Method Definition Index: 41940
+// Method Definition Index: 42228
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* Pointer_get_position_m4286004169788483EEDA6AF833CEFDB04FEDF3D8_inline (Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30099,7 +30119,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 48438
+// Method Definition Index: 48752
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -30150,7 +30170,7 @@ IL_001d:
 		return L_9;
 	}
 }
-// Method Definition Index: 48330
+// Method Definition Index: 48644
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_ClampMagnitude_mF83675F19744F58E97CF24D8359A810634DC031F_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, float ___1_maxLength, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30228,7 +30248,7 @@ IL_0065:
 		return L_24;
 	}
 }
-// Method Definition Index: 41876
+// Method Definition Index: 42164
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* Keyboard_get_current_mDE773B54C9975CEFEAA469AD091C49E150A3FEC3_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30252,7 +30272,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MobRuntimeData_get_IsDead_m2
 		return L_0;
 	}
 }
-// Method Definition Index: 48331
+// Method Definition Index: 48645
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30274,7 +30294,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		return ((float)L_6);
 	}
 }
-// Method Definition Index: 48322
+// Method Definition Index: 48636
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30283,7 +30303,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 48372
+// Method Definition Index: 48686
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mDB2CCA75B8E1AB98104F2A6E1A1EA57D0D1298D7_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30297,7 +30317,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_1;
 	}
 }
-// Method Definition Index: 48387
+// Method Definition Index: 48701
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_RotateTowards_m50EF9D609C80CD423CDA856EA3481DE2004633A3_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_from, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_to, float ___2_maxDegreesDelta, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30340,7 +30360,7 @@ IL_0034:
 		return L_8;
 	}
 }
-// Method Definition Index: 48383
+// Method Definition Index: 48697
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Quaternion_get_eulerAngles_m2DB5158B5C3A71FD60FC8A6EE43D3AAA1CFED122_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30353,7 +30373,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_2;
 	}
 }
-// Method Definition Index: 48321
+// Method Definition Index: 48635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30395,7 +30415,7 @@ IL_0065:
 		return;
 	}
 }
-// Method Definition Index: 48339
+// Method Definition Index: 48653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30409,7 +30429,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 46634
+// Method Definition Index: 46922
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m7C70C382B9380A8C962074C78E189B53CE8F7A22_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___0_bounds, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30428,7 +30448,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m7C70C382
 		return;
 	}
 }
-// Method Definition Index: 46618
+// Method Definition Index: 46906
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30436,7 +30456,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 46620
+// Method Definition Index: 46908
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30456,7 +30476,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_6;
 	}
 }
-// Method Definition Index: 11133
+// Method Definition Index: 11421
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30464,7 +30484,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 		return L_0;
 	}
 }
-// Method Definition Index: 12900
+// Method Definition Index: 13188
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StringComparer_t6268F19CA34879176651429C0D8A3D0002BB8E06* StringComparer_get_OrdinalIgnoreCase_m071AA1B1747345CCA058A3879EBDEBBA2EA4B169_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30479,7 +30499,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StringComparer_t6268F19CA34879176
 		return L_0;
 	}
 }
-// Method Definition Index: 83325
+// Method Definition Index: 83641
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_uiScaleMode_m064C83FFA35E2AED4E9FA7D5EC1AD19630D8FC2A_inline (CanvasScaler_t3BC095205EAD308CF3EAC27136A73387AC32FC3B* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -30490,7 +30510,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_uiScaleMode
 		return;
 	}
 }
-// Method Definition Index: 83333
+// Method Definition Index: 83649
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_screenMatchMode_m926C437B408D2F2CA4900723BEEEE09504A6768F_inline (CanvasScaler_t3BC095205EAD308CF3EAC27136A73387AC32FC3B* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -30501,7 +30521,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_screenMatch
 		return;
 	}
 }
-// Method Definition Index: 83335
+// Method Definition Index: 83651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_matchWidthOrHeight_m44635DC3E4424255C312814C325A48E37E6B6E30_inline (CanvasScaler_t3BC095205EAD308CF3EAC27136A73387AC32FC3B* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -30512,7 +30532,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CanvasScaler_set_matchWidthO
 		return;
 	}
 }
-// Method Definition Index: 21537
+// Method Definition Index: 21825
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30520,7 +30540,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mF590592
 		return L_0;
 	}
 }
-// Method Definition Index: 21537
+// Method Definition Index: 21825
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30528,7 +30548,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 21548
+// Method Definition Index: 21836
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) 
 {
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_0 = NULL;
@@ -30566,7 +30586,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 21548
+// Method Definition Index: 21836
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
@@ -30604,7 +30624,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 21602
+// Method Definition Index: 21890
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30612,7 +30632,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 21445
+// Method Definition Index: 21733
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3 Enumerator_get_Current_m90160D324DA0D9F5624A345F47D8E226A118911A_gshared_inline (Enumerator_tE92C1AC40A104A179B94F8A013728FD9314CFBD3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30620,7 +30640,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tDC26B09C26BA829DD
 		return L_0;
 	}
 }
-// Method Definition Index: 21528
+// Method Definition Index: 21816
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t KeyValuePair_2_get_Key_mF0E6A8A455FA71BC8EA94E39C8848FB35A836841_gshared_inline (KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30628,7 +30648,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t KeyValuePair_2_get_Key_mF
 		return L_0;
 	}
 }
-// Method Definition Index: 21602
+// Method Definition Index: 21890
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Enumerator_get_Current_mB49912FF111A954F2C326BF4FA29A53C1027187B_gshared_inline (Enumerator_t9DBCD072C72E44AB8959D9884EF7F528028F20EC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30636,7 +30656,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Enumerator_get_Current_mB
 		return L_0;
 	}
 }
-// Method Definition Index: 48520
+// Method Definition Index: 48834
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2Int_op_Equality_mD80F6ED22EA1200C4F408440D02FE61388C7D6BA_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_lhs, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_rhs, const RuntimeMethod* method) 
 {
 	int32_t G_B3_0 = 0;
@@ -30669,7 +30689,7 @@ IL_001f:
 		return (bool)G_B3_0;
 	}
 }
-// Method Definition Index: 48320
+// Method Definition Index: 48634
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30733,7 +30753,7 @@ IL_0050:
 		return L_14;
 	}
 }
-// Method Definition Index: 48381
+// Method Definition Index: 48695
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Quaternion_Angle_m6F61044E1B167471D24A2B26A85AF2C064F46BC9_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30782,7 +30802,7 @@ IL_003c:
 		return L_9;
 	}
 }
-// Method Definition Index: 48364
+// Method Definition Index: 48678
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_SlerpUnclamped_m6EE729E421AF8BF8672942540951427AF8AC856C_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	{
@@ -30794,7 +30814,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_3;
 	}
 }
-// Method Definition Index: 46624
+// Method Definition Index: 46912
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30820,7 +30840,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 46626
+// Method Definition Index: 46914
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30846,7 +30866,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 46633
+// Method Definition Index: 46921
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m96221CB8E1B1226A2D066DF6F7F7B84CB5B9BF70_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_point, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30874,7 +30894,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m96221CB8
 		return;
 	}
 }
-// Method Definition Index: 48380
+// Method Definition Index: 48694
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Quaternion_Dot_m80E67A0F9F1FD9EAD0C8EEF7D5396ADF612FA105_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -30897,7 +30917,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Quaternion_Dot_m80E67A0F9F1
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11)))), ((float)il2cpp_codegen_multiply(L_13, L_15))));
 	}
 }
-// Method Definition Index: 48379
+// Method Definition Index: 48693
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_IsEqualUsingDot_m9C672201C918C2D1E739F559DBE4406F95997CBD_inline (float ___0_dot, const RuntimeMethod* method) 
 {
 	{
@@ -30905,7 +30925,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_IsEqualUsingDot_m
 		return (bool)((((float)L_0) > ((float)(0.999998987f)))? 1 : 0);
 	}
 }
-// Method Definition Index: 48335
+// Method Definition Index: 48649
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Min_m8E66B8A553166603505B72F5011ED9E0A2CB1413_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30937,7 +30957,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_15;
 	}
 }
-// Method Definition Index: 48337
+// Method Definition Index: 48651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Max_m60E53C4131016B84E7E592A8D950DADA96F526EC_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30969,7 +30989,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_15;
 	}
 }
-// Method Definition Index: 46631
+// Method Definition Index: 46919
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_SetMinMax_m42AF5C7723187A09BACEB4AF46292F8BDEFFDE56_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_min, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_max, const RuntimeMethod* method) 
 {
 	{
